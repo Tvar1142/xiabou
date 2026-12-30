@@ -100,6 +100,10 @@ export function itemById(id: string): Item | undefined {
   return undefined
 }
 
+const MEN = new Set(['大衛', '老闆', '阿明', '阿傑', '站員', '小宇'])
+/** Who gets the man's voice in a conversation. Where nobody's part says so, the second person does, so the two are easy to tell apart. */
+export const isMan = (who: string, people: string[]): boolean => MEN.has(who) || (!people.some((p) => MEN.has(p)) && people.indexOf(who) % 2 === 1)
+
 export const allSentences: Sentence[] = sentenceGroups.flatMap((g) => g.sentences)
 
 /** Every full sentence in the app, used for example lookups. */

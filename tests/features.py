@@ -20,6 +20,7 @@ with sync_playwright() as p:
     def page(v=None, sw="block", **k):
         c = b.new_context(viewport={"width": 390, "height": 844}, service_workers=sw, reduced_motion="reduce", **k); pg = c.new_page()
         pg.errs = []; pg.on("pageerror", lambda e: pg.errs.append(str(e)))
+        c.route('**/audio/index.json', lambda r: r.fulfill(status=404)) # these checks are about the device's own voice
         if v is not None: pg.add_init_script(voice(v))
         pg.goto(URL); pg.wait_for_timeout(700); return pg
     # --- voices
@@ -44,7 +45,7 @@ with sync_playwright() as p:
     pg.get_by_role("radio", name="Tingting").click(); pg.wait_for_timeout(400); ok("picking a voice plays it at once and warns if it isn’t Taiwanese", pg.evaluate("__said.at(-1)[1]") == "Tingting" and pg.get_by_text("isn’t Taiwanese").count() == 1)
     ok("Cantonese is never offered", pg.get_by_role("radio", name="Sinji").count() == 0)
     pg.get_by_role("radio", name="Let my device choose").click(); pg.wait_for_timeout(400); ok("device’s choice names only the language", pg.evaluate("__said.at(-1).slice(1, 3)") == ["", "zh-TW"], pg.evaluate("__said.at(-1)"))
-    pg.get_by_role("radio", name="Best Taiwanese voice").click(); pg.wait_for_timeout(400); ok("back to the best Taiwanese voice", pg.evaluate("__said.at(-1)[1]") == "Meijia")
+    pg.get_by_role("radio", name="Best Taiwanese voice on this device").click(); pg.wait_for_timeout(400); ok("back to the best Taiwanese voice", pg.evaluate("__said.at(-1)[1]") == "Meijia")
     t.click(); pg.wait_for_timeout(20); ok("asks to be heard in silent mode", pg.evaluate("navigator.audioSession.type") == "playback"); pg.wait_for_timeout(200)
     pg.get_by_role("button", name="Can’t hear it?").click(); pg.wait_for_timeout(200); ok("sound check names the voice and what happened", pg.get_by_text("Meijia (Taiwan)").count() == 1 and pg.get_by_text("says it played").count() == 1)
     pg.evaluate("speechSynthesis.speak = () => {}"); pg.get_by_role("button", name="Play a test sentence").click(); pg.wait_for_timeout(2600); ok("sound check admits when the phone refuses", pg.get_by_text("refused to play").count() == 1)

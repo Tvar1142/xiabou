@@ -1,7 +1,7 @@
 import { useEffect, useRef, type ButtonHTMLAttributes, type ReactNode } from 'react'
 import { Snail, Volume2, X } from 'lucide-react'
 import iconsJson from '../content/icons.gen.json'
-import { say, useVoice } from '../lib/speech'
+import { canSay, say, useVoice } from '../lib/speech'
 
 const icons = iconsJson as Record<string, string>
 
@@ -22,7 +22,7 @@ export function Btn({ look = 'main', className = '', ...p }: ButtonHTMLAttribute
 
 export function Speak({ text, label, big, slow, className = '' }: { text: string; label?: string; big?: boolean; slow?: boolean; className?: string }) {
   const { status, speaking } = useVoice()
-  if (status === 'none') return null
+  if (status === 'none' || !canSay(text)) return null
   const on = speaking === text
   return (
     <span className={`inline-flex items-center gap-1 ${className}`}>

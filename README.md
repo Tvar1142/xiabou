@@ -22,7 +22,7 @@ The site has to be served over https before a phone will install it. GitHub Page
 3. Every push now checks the content, runs the tests, builds and publishes. The address appears in the Actions tab.
 4. On an iPhone, open that address in Safari, tap Share, then Add to Home Screen. On Android, use Install app in Chrome's menu.
 
-After the first visit it works offline: lessons, fonts and stroke order are all stored on the device. Speech works offline when the phone's own Taiwanese voice is installed.
+After the first visit it works offline: lessons, fonts, stroke order and the recorded voice are all stored on the device. The recordings arrive in the background during that first visit, so give it a minute on wifi. Pasted text is read by the phone's own Taiwanese voice, which works offline when it is installed.
 
 ## What is inside
 
@@ -75,6 +75,16 @@ npm test           # builds every exercise many times and checks each has one ri
 
 New characters display right away in the device's own font. To give them the app's fonts and stroke order, follow the notes at the top of `scripts/build-assets.py`.
 
+## The voice
+
+Lessons are read by recordings in `public/audio`, made in advance with [BreezyVoice](https://github.com/mtkresearch/BreezyVoice), a Taiwanese Mandarin speech model from MediaTek Research. The voices are synthetic, not copies of real people. Conversations use a woman and a man.
+
+To record words and sentences you have added, open the repository's Actions tab, choose **Record the voice**, and press Run workflow. Only new ones are recorded, and the site is published again afterwards.
+
+- `scripts/voice/clips.mjs` lists everything the app says, with its exact reading.
+- `scripts/voice/record.py` records each one several times. It keeps a take only if a speech recognizer hears the right syllables and, for a single character, its pitch has the shape of the right tone.
+- `scripts/voice/merge.py` packs them. `scripts/voice/report.json` lists what was recorded and what is missing. Anything missing is read by the phone's own voice.
+
 ## The big dictionary
 
 `public/data/dict.json` holds about 31,000 words for pasted text and for searches beyond the course. It is built by `scripts/build-dictionary.mjs` (the notes at the top say from what). To correct a reading or a meaning, or to add a word, edit `scripts/reference/dictionary-fixes.tsv` and build it again. `src/lib/context.ts` chooses between readings by the words around a character, and `tests/reader-cases.txt` lists sentences it must get right.
@@ -84,8 +94,8 @@ New characters display right away in the device's own font. To give them the app
 - `src/lib/exercises.ts` builds questions. A wrong option is checked against the answer in whatever is being tested (meaning, sound or shape) before it can appear.
 - `src/lib/srs.ts` is the review scheduler, modeled on Anki's: Again, Hard, Good, Easy, with learning steps, ease and lapses.
 - `src/lib/store.ts` and `storage.ts` keep progress in the browser's local storage. Settings has export and import. A place in an unfinished lesson and pasted text stay on the device and are not exported.
-- `src/lib/speech.ts` uses the browser's speech voices. It picks a Taiwanese voice, falls back to another Mandarin voice with a notice, never uses Cantonese, and turns listening questions into reading ones when there is no voice.
-- `tests/walk.py` and `tests/features.py` play the whole app in a real browser (Python with Playwright).
+- `src/lib/speech.ts` plays a recording when there is one (`src/lib/clips.ts` finds it) and otherwise uses the device's speech voices. There it picks a Taiwanese voice, falls back to another Mandarin voice with a notice, never uses Cantonese, and turns listening questions into reading ones when there is no voice.
+- `tests/walk.py`, `tests/features.py` and `tests/voice.py` play the whole app in a real browser (Python with Playwright).
 
 ## Pronunciation choices
 

@@ -4,7 +4,7 @@ import { chatNotes, loadBig, prepare, type Big } from '../lib/bigdict'
 import { findCodes, keptNotes, openNote } from '../lib/note'
 import { cardId, charBy, itemById, lexicon, shortGloss } from '../lib/content'
 import { go } from '../lib/route'
-import { sayAll, stop, useVoice } from '../lib/speech'
+import { canSay, sayAll, stop, useVoice } from '../lib/speech'
 import { knownIds } from '../lib/stats'
 import { useStore } from '../lib/store'
 import { Dock, useStudyTimer } from '../components/session'
@@ -54,7 +54,7 @@ type Help = 'all' | 'new' | 'none'
 const NONE = {}
 export function ReadText({ text, big, fixes = NONE, title, onBack, onEdit }: { text: string; big: Big; fixes?: Record<number, string>; title: string; onBack: () => void; onEdit?: () => void }) {
   const { paras, words, unknown } = useMemo(() => prepare(text, big, fixes), [text, big, fixes]), slang = chatNotes(text)
-  const cards = useStore((s) => s.cards), add = useStore((s) => s.addCards), voice = useVoice((s) => s.status), open = useWord()
+  const cards = useStore((s) => s.cards), add = useStore((s) => s.addCards), voice = useVoice((s) => s.device), open = useWord()
   const [help, setHelp] = useState<Help>('all'), [list, setList] = useState(false), [now, setNow] = useState(-1)
   const busy = useRef(false)
   useEffect(() => () => stop(), [])
@@ -79,7 +79,7 @@ export function ReadText({ text, big, fixes = NONE, title, onBack, onEdit }: { t
         <div className="mt-1"><Segmented label="Zhuyin help" value={help} onChange={setHelp} options={[{ v: 'all', label: 'Zhuyin' }, { v: 'new', label: 'New only' }, { v: 'none', label: 'None' }]} /></div>
       </header>
       <main className="flex flex-col gap-5 pt-3">
-        {paras.map((p, pi) => <div key={pi} className="flex flex-col gap-1.5">{p.map((s) => { const i = ++n; return <p key={i} className={`rounded-xl transition-colors ${now === i ? 'bg-blush' : ''}`}><Zh src={s.text} tokens={s.tokens} size={1.9} zhuyin={zy} pinyin={help === 'none' ? false : undefined} onWord={open} />{voice !== 'none' && <button type="button" className="icon-btn -my-2.5 align-middle" aria-label="Listen to this sentence" onClick={() => void play(i, true)}><Volume2 size={19} /></button>}</p> })}</div>)}
+        {paras.map((p, pi) => <div key={pi} className="flex flex-col gap-1.5">{p.map((s) => { const i = ++n; return <p key={i} className={`rounded-xl transition-colors ${now === i ? 'bg-blush' : ''}`}><Zh src={s.text} tokens={s.tokens} size={1.9} zhuyin={zy} pinyin={help === 'none' ? false : undefined} onWord={open} />{canSay(s.text) && <button type="button" className="icon-btn -my-2.5 align-middle" aria-label="Listen to this sentence" onClick={() => void play(i, true)}><Volume2 size={19} /></button>}</p> })}</div>)}
         {slang.length > 0 && <div className="rounded-2xl bg-mist px-4 py-3"><p className="font-bold">Chat shorthand here</p><ul>{slang.map((x) => <li key={x.k}><span className="zh mr-1.5 text-[1.15rem]">{x.k}</span>{x.en}</li>)}</ul></div>}
         {unknown.length > 0 && <p className="rounded-2xl bg-blush px-4 py-3">Not in the dictionary: <span className="zh text-[1.2rem]">{unknown.slice(0, 20).join(' ')}</span>. If there are many, the text may be in Simplified characters.</p>}
         <p className="border-t border-line pt-4 text-[.98rem] text-soft">Zhuyin is added word by word, so a character with several readings can come out wrong now and then. Tap a word to see its other readings. Meanings come from CC-CEDICT (CC BY-SA 4.0), readings from McBopomofo.</p>

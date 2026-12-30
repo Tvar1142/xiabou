@@ -9,7 +9,9 @@ export default defineConfig(({ mode }) => ({
   plugins: [react(), tailwindcss(), VitePWA({
     disable: mode === 'artifact', registerType: 'autoUpdate', injectRegister: false,
     includeAssets: ['icon.svg', 'apple-touch-icon.png', 'fonts/*.woff2', 'data/strokes.json'],
-    workbox: { globPatterns: ['**/*.{js,css,html,woff2,json,svg,png}'], maximumFileSizeToCacheInBytes: 6_000_000, navigateFallback: 'index.html' },
+    workbox: { globPatterns: ['**/*.{js,css,html,woff2,json,svg,png}'], maximumFileSizeToCacheInBytes: 6_000_000, navigateFallback: 'index.html',
+      // Recordings are large and never change under one name, so each is kept the first time it arrives.
+      runtimeCaching: [{ urlPattern: ({ url }) => /\/audio\/.+\.mp3$/.test(url.pathname), handler: 'CacheFirst', options: { cacheName: 'voice', cacheableResponse: { statuses: [200] } } }] },
     manifest: {
       name: '小步 Xiǎobù: read Taiwanese Mandarin', short_name: '小步', description: 'Learn to read Taiwanese Mandarin, one little step at a time.', lang: 'en', dir: 'ltr',
       start_url: './', scope: './', display: 'standalone', background_color: '#f5efdf', theme_color: '#f5efdf', categories: ['education'],

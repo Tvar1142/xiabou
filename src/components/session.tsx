@@ -4,7 +4,7 @@ import { lexicon, shortGloss, symbolBy, tones } from '../lib/content'
 import { checkArrange, gradeBuild, sylText, type ArrangeQ, type BuildQ, type Face, type MatchQ, type McQ, type Question, type Step } from '../lib/exercises'
 import { zhuyinWord, type Tone } from '../lib/phonetics'
 import { sfx } from '../lib/sfx'
-import { say, stop, useVoice } from '../lib/speech'
+import { canSay, say, stop, useVoice } from '../lib/speech'
 import { useStore, type SessionResult } from '../lib/store'
 import { plain } from '../lib/tokens'
 import { Strokes } from './strokes'
@@ -70,7 +70,8 @@ export function Session({ steps, title, onExit, onDone, noRetry, timed, from, on
   const [left, setLeft] = useState(timed ?? 0)
   const finished = useRef(false)
   const step = queue[i]
-  const silent = mute || voice === 'none'
+  const heard = step?.kind !== 'ask' ? undefined : step.q.kind === 'mc' ? step.q.prompt.audio : step.q.kind === 'build' ? step.q.audio : undefined
+  const silent = mute || voice === 'none' || (!!heard && !canSay(heard))
   const q = useMemo<Question | null>(() => (step?.kind === 'ask' ? (silent && step.q.kind === 'mc' && step.q.silent ? step.q.silent : step.q) : null), [step, silent])
 
   const finish = useCallback(() => { if (finished.current) return; finished.current = true; stop(); onDone(score.current) }, [onDone])

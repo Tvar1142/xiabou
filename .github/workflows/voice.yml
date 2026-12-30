@@ -1,0 +1,94 @@
+# Records the lesson voice. Run it from the Actions tab after adding words or sentences: it records only what is new.
+name: Record the voice
+on:
+  workflow_dispatch:
+    inputs:
+      everything:
+        description: Record every clip again, not only the new ones
+        type: boolean
+        default: false
+      voice:
+        description: Main voice
+        type: choice
+        options: [female_zh, male_zh]
+        default: female_zh
+  push:
+    branches: [record-voice]
+permissions:
+  contents: read
+concurrency:
+  group: voice
+  cancel-in-progress: false
+env:
+  VOICE_MODELS: ${{ github.workspace }}/voice-models
+  MODELS_KEY: voice-models-v1
+  PIP: numpy onnx==1.24.0 onnxruntime==1.29.0 tiktoken==0.14.0 faster-whisper==1.2.1 pypinyin==0.56.0 praat-parselmouth==0.4.7
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.list.outputs.shards }}
+      of: ${{ steps.list.outputs.of }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - id: list
+        run: |
+          node scripts/voice/clips.mjs ${{ inputs.everything && ' ' || '--new' }} > clips.json
+          node -e "const n = JSON.parse(require('fs').readFileSync('clips.json')).length, of = Math.min(18, Math.ceil(n / 12)); console.log('shards=' + JSON.stringify([...Array(of).keys()])); console.log('of=' + of)" | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: list, path: clips.json }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - id: cache
+        uses: actions/cache@v4
+        with: { path: voice-models, key: '${{ env.MODELS_KEY }}' }
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: pip install -q $PIP && python scripts/voice/record.py models
+  record:
+    needs: prepare
+    if: needs.prepare.outputs.of != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.prepare.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q $PIP && (which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
+      - uses: actions/cache/restore@v4
+        with: { path: voice-models, key: '${{ env.MODELS_KEY }}', fail-on-cache-miss: true }
+      - uses: actions/download-artifact@v4
+        with: { name: list }
+      - run: python -u scripts/voice/record.py run clips.json recorded --shard ${{ matrix.shard }} --of ${{ needs.prepare.outputs.of }} --voice ${{ inputs.voice || 'female_zh' }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'recorded-${{ matrix.shard }}', path: recorded }
+  publish:
+    needs: record
+    if: ${{ !cancelled() && needs.record.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with: { path: recorded, pattern: 'recorded-*' }
+      - run: |
+          node scripts/voice/clips.mjs > clips.json
+          python3 scripts/voice/merge.py clips.json recorded public/audio
+          rm -rf clips.json recorded
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add public/audio scripts/voice/report.json && git commit -m "Record the voice" && git push
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

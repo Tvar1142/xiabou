@@ -1,6 +1,6 @@
 import { ArrowRight, Pause, Play, Volume2 } from 'lucide-react'
 import { useMemo, useRef, useState } from 'react'
-import { conversations, itemById, lessonById, lessonItems, lessons, levelOf, readings, symbolBy } from '../lib/content'
+import { conversations, isMan, itemById, lessonById, lessonItems, lessons, levelOf, readings, symbolBy } from '../lib/content'
 import { buildLesson } from '../lib/exercises'
 import { clearPlace, loadPlace, savePlace } from '../lib/place'
 import { go } from '../lib/route'
@@ -78,7 +78,6 @@ function Result({ lesson, res, onAgain, onExit }: { lesson: Lesson; res: { passe
   )
 }
 
-const PITCH = [1.08, 0.9, 1, 0.96]
 function Talk({ c, onExit, onNext }: { c: Conversation; onExit: () => void; onNext: () => void }) {
   useStudyTimer()
   const set = useStore((s) => s.settings), voice = useVoice((s) => s.status), open = useWord()
@@ -86,12 +85,11 @@ function Talk({ c, onExit, onNext }: { c: Conversation; onExit: () => void; onNe
   const [now, setNow] = useState(-1)
   const playing = useRef(false)
   const people = [...new Set(c.lines.map((l) => l.who))]
-  const pitch = (w: string) => PITCH[people.indexOf(w) % PITCH.length]
   const mine = (w: string, me?: boolean) => me ?? people.indexOf(w) % 2 === 1
   const play = async (from = 0, one = false) => {
     if (playing.current && !one) { playing.current = false; stop(); setNow(-1); return }
     playing.current = true
-    await sayAll(c.lines.slice(from, one ? from + 1 : undefined).map((l) => ({ text: plain(l.zh), pitch: pitch(l.who) })), (i) => setNow(i < 0 ? -1 : from + i))
+    await sayAll(c.lines.slice(from, one ? from + 1 : undefined).map((l) => ({ text: plain(l.zh), man: isMan(l.who, people) })), (i) => setNow(i < 0 ? -1 : from + i))
     playing.current = false
   }
   return (

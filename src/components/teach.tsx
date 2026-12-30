@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { charBy, componentBy, grammar, itemById, joined, lexicon, shortGloss, symbolBy, tones, vocabItems, characters } from '../lib/content'
 import type { Teach } from '../lib/exercises'
-import { canSpeak, say, sayAll, useVoice } from '../lib/speech'
+import { canSpeak, hasRecording, say, sayAll, useVoice } from '../lib/speech'
 import { useStore } from '../lib/store'
 import { plain, tokenize } from '../lib/tokens'
 import type { Episode, MiniStory, Sentence, ToneInfo } from '../lib/types'
@@ -36,11 +36,12 @@ export function TeachCard({ what }: { what: Teach }) {
 
 export function SymbolCard({ s }: { s: string }) {
   const x = symbolBy.get(s)!, pinyin = useStore((q) => q.settings.pinyin)
-  useAuto(x.solo ? x.say : x.ex)
+  const alone = x.solo || hasRecording(x.say)
+  useAuto(alone ? x.say : x.ex)
   return (
     <div className="flex flex-col items-center gap-5">
       <Cell c={s} size={148} />
-      {x.solo ? <Speak text={x.say} big label={`Hear ${s}`} /> : <p className="text-center text-soft">This sound is hard to say alone. Listen to it in the word below.</p>}
+      {alone ? <Speak text={x.say} big label={`Hear ${s}`} /> : <p className="text-center text-soft">This sound is hard to say alone. Listen to it in the word below.</p>}
       <div className="max-w-[36ch] text-center"><p className="text-[1.5rem] font-extrabold leading-tight">{x.like}</p><p className="mt-1.5 text-[1.1rem]">{x.sound}</p></div>
       <div className="w-full border-y border-line py-4"><ExampleWord s={s} /></div>
       <p className="self-stretch"><b>Memory aid. </b>{x.tip}</p>

@@ -120,7 +120,7 @@ export function SoundHelp() {
           <li>Open this page in Safari or Chrome instead of inside another app.</li>
         </ol>
         <Btn className="mt-4 w-full" disabled={status === 'none'} onClick={() => void sayAloud('你好，很高興認識你。')}>Play a test sentence</Btn>
-        <div className="mt-4 rounded-2xl bg-mist px-4 py-3" aria-live="polite"><p className="font-bold">Sound check</p><p>Voice: {status === 'none' ? 'no Mandarin voice found' : status === 'unknown' || status === 'checking' ? 'the phone doesn’t say' : name}{status === 'taiwan' ? ' (Taiwan)' : ''}</p><p>{said}</p></div>
+        <div className="mt-4 rounded-2xl bg-mist px-4 py-3" aria-live="polite"><p className="font-bold">Sound check</p><p className="first-letter:uppercase">{status === 'none' ? 'no Mandarin voice found' : status === 'unknown' || status === 'checking' ? 'the phone doesn’t say' : name}{status === 'taiwan' ? ' (Taiwan)' : ''}</p><p>{said}</p></div>
         <p className="mt-3 text-soft">You can still study without sound. Choose “Can’t listen now” in a listening question and it becomes a reading one.</p>
       </Sheet>
     </>

@@ -5,7 +5,7 @@ import type { Step } from '../lib/exercises'
 import { buildPractice, decks, type Mode } from '../lib/practice'
 import { shuffle } from '../lib/rng'
 import { go } from '../lib/route'
-import { say, canSpeak } from '../lib/speech'
+import { canSpeak, hasRecording, say } from '../lib/speech'
 import { newCard, preview, type Rating } from '../lib/srs'
 import { knownIds, todayPlan, totals } from '../lib/stats'
 import { useStore, type SessionResult } from '../lib/store'
@@ -138,7 +138,7 @@ export function Cards({ deck }: { deck: string }) {
     const key = (e: KeyboardEvent) => { if (e.key === ' ' || e.key === 'Enter') { if (!flip) { e.preventDefault(); show() } } else if (flip && /^[1-4]$/.test(e.key)) answer(Number(e.key) as Rating) }
     window.addEventListener('keydown', key); return () => window.removeEventListener('keydown', key)
   })
-  const show = () => { setFlip(true); if (auto && it && canSpeak() && (it.solo || !'zk'.includes(it.kind))) void say(it.say) }
+  const show = () => { setFlip(true); if (auto && it && canSpeak() && (it.solo || !'zk'.includes(it.kind) || (it.kind === 'z' && hasRecording(it.say)))) void say(it.say) }
   if (!it) return (
     <main className="mx-auto max-w-[520px] px-5 pb-40 pt-24">
       <h1 className="text-[2rem] font-extrabold leading-tight">{total ? 'Review finished' : 'Nothing is due'}</h1>
@@ -161,7 +161,7 @@ export function Cards({ deck }: { deck: string }) {
           {ex && <span className="mt-1 w-full border-t border-line pt-3"><Zh src={ex.zh} size={1.5} /><En className="text-soft">{ex.en}</En></span>}
         </span>}
       </button>
-      {flip && <div className="flex justify-between pt-1">{it.kind === 'k' ? <span /> : <Speak text={it.kind === 'z' && !it.solo ? symbolBy.get(it.zh)!.ex : it.say} slow />}{card && <button type="button" className="icon-btn" aria-label="Remove this card from my reviews" onClick={() => { remove(id); setQueue((q) => q.slice(1)); setFlip(false) }}><Trash2 size={20} /></button>}</div>}
+      {flip && <div className="flex justify-between pt-1">{it.kind === 'k' ? <span /> : <Speak text={it.kind === 'z' && !it.solo && !hasRecording(it.say) ? symbolBy.get(it.zh)!.ex : it.say} slow />}{card && <button type="button" className="icon-btn" aria-label="Remove this card from my reviews" onClick={() => { remove(id); setQueue((q) => q.slice(1)); setFlip(false) }}><Trash2 size={20} /></button>}</div>}
       <Dock>{!flip ? <Btn data-primary="" className="w-full" onClick={show}>Show answer</Btn> : <div className="grid grid-cols-4 gap-2" role="group" aria-label="How well did you know it?">{([[1, 'Again', 'bg-blush text-terra'], [2, 'Hard', 'bg-mist text-jade-deep'], [3, 'Good', 'bg-jade text-on-jade'], [4, 'Easy', 'bg-mist text-jade-deep']] as const).map(([r, l, c]) => <button key={r} type="button" onClick={() => answer(r)} className={`flex min-h-[64px] flex-col items-center justify-center rounded-[16px] font-bold leading-tight ${c}`}>{l}<span className="text-[.88rem] font-medium opacity-85">{p[r]}</span></button>)}</div>}</Dock>
     </div>
   )

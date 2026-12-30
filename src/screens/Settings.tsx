@@ -1,7 +1,7 @@
 import { ArrowLeft, Check, Download, RefreshCw, Trash2, Upload, Volume2 } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { go } from '../lib/route'
-import { pickVoice, say, recheckVoices, useVoice } from '../lib/speech'
+import { clipRate, pickVoice, say, recheckVoices, TEST, useVoice } from '../lib/speech'
 import { exportProgress, importProgress, localStorageWorks, useSavedIn } from '../lib/storage'
 import { useStore, type Settings as S } from '../lib/store'
 import { Btn, Segmented, Sheet, Toggle } from '../components/ui'
@@ -32,12 +32,12 @@ export function Settings() {
       <H>Sound</H>
       <VoiceNotice />
       {voice.status === 'taiwan' && <p className="rounded-2xl bg-mist px-4 py-3">Taiwanese voice ready: <b>{voice.name}</b></p>}
-      {voice.choices.length > 0 && <div className="mt-4"><p className="font-medium">Voice</p><p className="text-soft">Tap one to hear it. Each device offers its own.</p>
-        <ul className="mt-2 flex flex-col gap-2" role="radiogroup" aria-label="Voice">{[{ id: 'auto', name: 'Best Taiwanese voice', tw: true }, { id: 'phone', name: 'Let my device choose', tw: true }, ...voice.choices].map((v) => { const on = v.id === s.voice || (v.id === 'auto' && s.voice !== 'phone' && !voice.choices.some((c) => c.id === s.voice)); return (
+      {(voice.recorded || voice.choices.length > 0) && <div className="mt-4"><p className="font-medium">Voice</p><p className="text-soft">Tap one to hear it.{voice.recorded && ' The recorded voice is a computer-made Taiwanese one, and says every lesson. Text you paste in is read by your device’s own voice.'}</p>
+        <ul className="mt-2 flex flex-col gap-2" role="radiogroup" aria-label="Voice">{[...(voice.recorded ? [{ id: 'recorded', name: 'Recorded Taiwanese voice', tw: true }] : []), ...(voice.device === 'none' ? [] : [{ id: 'auto', name: 'Best Taiwanese voice on this device', tw: true }, { id: 'phone', name: 'Let my device choose', tw: true }]), ...voice.choices].map((v) => { const mine = v.id === s.voice || (v.id === 'auto' && s.voice !== 'phone' && !voice.choices.some((c) => c.id === s.voice)), on = v.id === 'recorded' ? s.recorded : mine && !(voice.recorded && s.recorded); return (
           <li key={v.id}><button type="button" role="radio" aria-checked={on} onClick={() => pickVoice(v.id)} className={`flex min-h-[52px] w-full items-center gap-3 rounded-2xl border-2 px-4 py-2 text-left ${on ? 'border-jade bg-mist' : 'border-line bg-paper'}`}><Volume2 size={20} className="flex-none text-jade-deep" /><span className="min-w-0 flex-1 font-medium leading-tight">{v.name}</span>{!v.tw && <span className="flex-none text-[.95rem] text-soft">Not Taiwanese</span>}{on && <Check size={20} className="flex-none text-jade-deep" />}</button></li>) })}</ul></div>}
-      <label htmlFor="set-rate" className="mt-3 flex items-center justify-between font-medium"><span>Speed</span><span className="text-soft tabular-nums">{Math.round(s.rate * 100)}%</span></label>
+      <label htmlFor="set-rate" className="mt-3 flex items-center justify-between font-medium"><span>Speed</span><span className="text-soft tabular-nums">{Math.round((voice.recorded && s.recorded ? clipRate(s.rate) : s.rate) * 100)}%</span></label>
       <input id="set-rate" type="range" min={0.5} max={1.2} step={0.05} value={s.rate} onChange={(e) => set({ rate: Number(e.target.value) })} className="h-11 w-full" />
-      <div className="flex flex-wrap gap-2"><Btn look="plain" disabled={voice.status === 'none'} onClick={() => void say('你好，很高興認識你。')}>Test the voice</Btn><Btn look="line" onClick={recheckVoices}><RefreshCw size={18} /> Check again</Btn></div>
+      <div className="flex flex-wrap gap-2"><Btn look="plain" disabled={voice.status === 'none'} onClick={() => void say(TEST)}>Test the voice</Btn><Btn look="line" onClick={recheckVoices}><RefreshCw size={18} /> Check again</Btn></div>
       <SoundHelp />
       <div className="mt-2 divide-y divide-line"><Toggle on={s.autoplay} onChange={(autoplay) => set({ autoplay })} label="Say things automatically" hint="New words and listening questions" /><Toggle on={s.sounds} onChange={(sounds) => set({ sounds })} label="Sound effects" /></div>
       <H>Daily goal</H>
@@ -54,7 +54,7 @@ export function Settings() {
       </div>
       <p role="status" className="mt-2 min-h-6 font-bold text-jade-deep">{msg}</p>
       <H>About</H>
-      <p className="text-soft">Readings are checked against Taiwan’s Ministry of Education dictionary and follow everyday speech in Taiwan. The big dictionary uses meanings from CC-CEDICT (CC BY-SA 4.0) and readings from McBopomofo (MIT). Stroke order comes from AnimCJK’s Taiwan set (Arphic Public License). Type: Noto Sans TC, Iansui (a school-book hand that follows Taiwan’s standard forms) and Alegreya Sans (Open Font License). Pictograms: Microsoft Fluent Emoji (MIT).</p>
+      <p className="text-soft">Readings are checked against Taiwan’s Ministry of Education dictionary and follow everyday speech in Taiwan. The big dictionary uses meanings from CC-CEDICT (CC BY-SA 4.0) and readings from McBopomofo (MIT). Stroke order comes from AnimCJK’s Taiwan set (Arphic Public License). Type: Noto Sans TC, Iansui (a school-book hand that follows Taiwan’s standard forms) and Alegreya Sans (Open Font License). Pictograms: Microsoft Fluent Emoji (MIT).{voice.recorded && ' Recorded voice: made by a computer with BreezyVoice from MediaTek Research (Apache 2.0), not a recording of a person.'}</p>
       <Sheet open={wipe} onClose={() => setWipe(false)} title="Reset progress">
         <h2 className="pr-12 text-[1.5rem] font-extrabold leading-tight">Erase all progress?</h2><p className="mt-2">Lessons, reviews, streak and badges will be deleted{place === 'account' ? ' on all your devices' : ''}. This can’t be undone. Your settings stay.</p>
         <div className="mt-5 flex flex-col gap-2"><Btn look="line" onClick={() => setWipe(false)}>Keep my progress</Btn><button type="button" className="btn bg-terra text-on-terra" onClick={() => { reset(); setWipe(false); go('home') }}>Erase everything</button></div>

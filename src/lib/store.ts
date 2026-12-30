@@ -12,7 +12,9 @@ export interface Settings {
   english: boolean
   rate: number
   autoplay: boolean
-  /** 'auto', 'phone' (name only the language and let the device decide), or a voice id from this device */
+  /** Hear lessons in the recorded Taiwanese voice, when this copy of the app has it */
+  recorded: boolean
+  /** The device's voice, for everything else: 'auto', 'phone' (name only the language and let the device decide), or a voice id from this device */
   voice: string
   size: number
   face: 'sans' | 'kai'
@@ -46,7 +48,7 @@ export interface Progress {
 
 export const PASS = 0.8
 export const defaultSettings: Settings = {
-  zhuyin: true, pinyin: false, english: true, rate: 0.85, autoplay: true, voice: 'auto', size: 1, face: 'sans', goal: 10, sounds: true, theme: 'system',
+  zhuyin: true, pinyin: false, english: true, rate: 0.85, autoplay: true, recorded: true, voice: 'auto', size: 1, face: 'sans', goal: 10, sounds: true, theme: 'system',
 }
 export const emptyProgress = (): Progress => ({
   v: 1, settings: { ...defaultSettings }, started: false, days: {}, lessons: {}, cards: {}, misses: {}, badges: {}, best: { timed: 0 }, ear: {}, mine: {}, tales: {}, updatedAt: 0, resetAt: 0,

@@ -4,7 +4,7 @@ import syllJson from '../content/syllables.json'
 import { symbolBy, symbols, tones } from '../lib/content'
 import { TONE_MARK, type Tone } from '../lib/phonetics'
 import { goBack } from '../lib/route'
-import { say, useVoice } from '../lib/speech'
+import { hasRecording, say, useVoice } from '../lib/speech'
 import { useStore } from '../lib/store'
 import { ExampleWord } from '../components/word'
 import { Segmented, Sheet, Speak } from '../components/ui'
@@ -29,7 +29,7 @@ export function Chart() {
         <section><h2 className="mb-2 text-[1.25rem] font-extrabold">Tones</h2><ul className="grid grid-cols-2 gap-3 min-[560px]:grid-cols-5">{tones.map((t) => <li key={t.n} className="flex flex-col items-center gap-1 rounded-[18px] bg-paper p-3 text-center shadow-[var(--shadow)]"><Cell c={t.ex} py={'ma' + t.n} size={64} zhuyin /><ToneCurve t={t} w={70} /><b className="leading-tight">{t.name}</b><span className="text-[.95rem] leading-tight text-soft">{t.shape}</span><Speak text={t.n === 5 ? '好嗎' : t.ex} /></li>)}</ul></section>
       </div> : <Builder />}
       <Sheet open={!!s} onClose={() => setSel(null)} title={`Symbol ${sel ?? ''}`}>{s && <div className="flex flex-col items-center gap-4 pt-6 text-center">
-        <Cell c={s.s} size={124} /><div className="flex items-center gap-2"><span className="text-[1.5rem] font-extrabold leading-tight">{s.like}</span>{s.solo && <Speak text={s.say} slow />}</div><p className="max-w-[36ch] text-[1.1rem] leading-snug">{s.sound}{pinyin && <> In Pinyin: <b>{s.py}</b>.</>}</p><div className="w-full border-y border-line py-3 text-left"><ExampleWord s={s.s} /></div><p className="self-stretch text-left"><b>Memory aid. </b>{s.tip}</p></div>}</Sheet>
+        <Cell c={s.s} size={124} /><div className="flex items-center gap-2"><span className="text-[1.5rem] font-extrabold leading-tight">{s.like}</span>{(s.solo || hasRecording(s.say)) && <Speak text={s.say} slow />}</div><p className="max-w-[36ch] text-[1.1rem] leading-snug">{s.sound}{pinyin && <> In Pinyin: <b>{s.py}</b>.</>}</p><div className="w-full border-y border-line py-3 text-left"><ExampleWord s={s.s} /></div><p className="self-stretch text-left"><b>Memory aid. </b>{s.tip}</p></div>}</Sheet>
     </div>
   )
 }
@@ -41,7 +41,7 @@ function Builder() {
   const [a, setA] = useState('ㄇ'), [m, setM] = useState(''), [f, setF] = useState('ㄚ'), [t, setT] = useState<Tone>(1)
   const voice = useVoice((s) => s.status)
   const z = a + m + f, hit = syll[z + t], any = [1, 2, 3, 4].filter((n) => syll[z + n]) as Tone[]
-  const pick = (na: string, nm: string, nf: string, nt: Tone) => { setA(na); setM(nm); setF(nf); setT(nt); const c = syll[na + nm + nf + nt]; if (c && voice !== 'none') void say(c) }
+  const pick = (na: string, nm: string, nf: string, nt: Tone) => { setA(na); setM(nm); setF(nf); setT(nt); const c = syll[na + nm + nf + nt]; if (c && voice !== 'none') void say(c, { sound: na + nm + nf + nt }) }
   const canBe = (na: string, nm: string, nf: string) => [1, 2, 3, 4].some((n) => syll[na + nm + nf + n])
   const Row = ({ g, v, on }: { g: string; v: string; on: (s: string) => void }) => (
     <div className="flex flex-wrap gap-1.5">{['', ...symbols.filter((x) => x.group === g).map((x) => x.s)].map((s) => { const ok = g === 'initial' ? canBe(s, m, f) : g === 'medial' ? canBe(a, s, f) : canBe(a, m, s); return <button key={s || 'none'} type="button" aria-pressed={v === s} onClick={() => on(s)} aria-label={s || 'none'} className={`zh grid h-12 min-w-11 place-items-center rounded-xl border-2 px-1 text-[1.35rem] leading-none ${v === s ? 'border-jade bg-jade text-on-jade' : ok ? 'border-line bg-paper' : 'border-transparent bg-transparent text-soft opacity-60'}`}>{s || '–'}</button> })}</div>
@@ -51,7 +51,7 @@ function Builder() {
       <p className="text-soft">Mix any initial, medial and final. Faded symbols don’t join with what you’ve chosen.</p>
       <div className="flex items-center gap-5 rounded-[24px] bg-paper p-5 shadow-[var(--shadow)]">
         <span className="cell" style={{ '--c': '124px' } as React.CSSProperties}><span className="cell-box"><span className={`zh ${hit ? '' : 'text-line'}`}>{hit ?? '？'}</span></span><span className="cell-side">{z ? <Zhuyin s={{ z, tone: t, base: '' }} /> : null}</span></span>
-        <div className="min-w-0 flex-1" aria-live="polite">{hit ? <><p className="text-[1.3rem] font-extrabold leading-tight"><span className="zh">{z}{TONE_MARK[t]}</span> is a real syllable</p><p className="text-soft">For example <span className="zh text-ink">{hit}</span>.</p>{voice !== 'none' && <button type="button" className="btn btn-plain mt-2" onClick={() => void say(hit)}><Volume2 size={20} /> Listen</button>}</>
+        <div className="min-w-0 flex-1" aria-live="polite">{hit ? <><p className="text-[1.3rem] font-extrabold leading-tight"><span className="zh">{z}{TONE_MARK[t]}</span> is a real syllable</p><p className="text-soft">For example <span className="zh text-ink">{hit}</span>.</p>{voice !== 'none' && <button type="button" className="btn btn-plain mt-2" onClick={() => void say(hit, { sound: z + t })}><Volume2 size={20} /> Listen</button>}</>
           : <><p className="text-[1.2rem] font-extrabold leading-tight">{any.length ? 'Not in this tone' : 'No common word sounds like this'}</p><p className="text-soft">{any.length ? `Try the ${any.map((n) => ['1st', '2nd', '3rd', '4th'][n - 1]).join(', ')} tone.` : 'Try a symbol that isn’t faded.'}</p></>}</div>
       </div>
       <div><h2 className="mb-1.5 font-bold">Initial</h2><Row g="initial" v={a} on={(s) => pick(s, m, f, t)} /></div>
