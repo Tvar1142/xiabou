@@ -1,0 +1,228 @@
+[
+  {"id":"my-cat","level":7,"kind":"Short story","en":"My cat","zh":"我的貓","blurb":"Three sentences about a sleepy cat.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"我 有 一 隻 貓。","en":"I have a cat."},
+      {"zh":"牠 是 白色 的，眼睛 很 大。","en":"It is white and has big eyes."},
+      {"zh":"牠 每天 都 在 我 的 椅子 上 睡覺。","en":"Every day it sleeps on my chair."}]}],
+   "questions":[
+    {"q":"What color is the cat?","options":["White","Black","Orange"],"a":0,"why":"白色 means white."},
+    {"q":"Where does the cat sleep?","options":["On the chair","On the bed","On the table"],"a":0,"why":"在我的椅子上 means “on my chair”."},
+    {"q":"What is big?","options":["Its eyes","Its ears","Its feet"],"a":0,"why":"眼睛很大 means “the eyes are big”."}]},
+
+  {"id":"morning","level":7,"kind":"Everyday experience","en":"My morning","zh":"我的早上","blurb":"From getting up to getting on the MRT.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"我 每天 七 點 起床。","en":"I get up at seven every day."},
+      {"zh":"我 先 洗 臉，再 去 買 早餐。","en":"I wash my face first, then go buy breakfast."},
+      {"zh":"早餐店 在 我 家 旁邊，走路 一 分鐘 就 到 了。","en":"The breakfast shop is next to my home, just one minute on foot."},
+      {"zh":"我 常常 吃 蛋餅，喝 豆漿。","en":"I often have an egg crepe and soy milk."},
+      {"zh":"吃 飽 以後，我 坐 捷運 去 上班。","en":"After eating, I take the MRT to work."}]}],
+   "questions":[
+    {"q":"What does the writer do first after getting up?","options":["Wash their face","Buy breakfast","Take the MRT"],"a":0,"why":"先洗臉 means “first wash the face”."},
+    {"q":"Where is the breakfast shop?","options":["Next to home","Next to the office","In the MRT station"],"a":0,"why":"在我家旁邊 means “next to my home”."},
+    {"q":"How does the writer get to work?","options":["By MRT","By bus","On foot"],"a":0,"why":"坐捷運 means “take the MRT”."}]},
+
+  {"id":"signs","level":7,"kind":"Street signs","en":"Signs on the street","zh":"街上的標誌","blurb":"Ten signs you will see on any walk in Taiwan.",
+   "blocks":[
+    {"t":"signs","s":[
+      {"zh":"出口","en":"Exit","tone":"green"},
+      {"zh":"入口","en":"Entrance","tone":"green"},
+      {"zh":"廁所","en":"Restroom","tone":"blue"},
+      {"zh":"推","en":"Push","tone":"plain"},
+      {"zh":"拉","en":"Pull","tone":"plain"},
+      {"zh":"營業中","en":"Open for business","tone":"plain"},
+      {"zh":"休息中","en":"Closed for now (on a break)","tone":"plain"},
+      {"zh":"禁止 停車","en":"No parking","tone":"red"},
+      {"zh":"禁止 吸菸","en":"No smoking","tone":"red"},
+      {"zh":"小心 地 滑","en":"Caution: wet floor","tone":"yellow"}]}],
+   "questions":[
+    {"q":"You want to leave the MRT station. Which sign do you follow?","options":["出口","入口","廁所"],"a":0,"zh":true,"why":"出 means “go out”. 出口 is the exit."},
+    {"q":"A shop door says 休息中. What does it mean?","options":["The shop is not serving right now","The shop is open","The door is broken"],"a":0,"why":"休息 means “rest”. 營業中 would mean it is open."},
+    {"q":"What do signs starting with 禁止 tell you?","options":["You may not do it","You must do it","Be careful doing it"],"a":0,"why":"禁止 means “forbidden”."}]},
+
+  {"id":"menu","level":7,"kind":"Restaurant menu","en":"A small eatery’s menu","zh":"小吃店菜單","blurb":"Read a real-looking menu and work out the bill.",
+   "blocks":[
+    {"t":"h","zh":"飯 麵","en":"Rice and noodles"},
+    {"t":"menu","s":[
+      {"zh":"滷肉飯","en":"Braised pork over rice","price":40},
+      {"zh":"雞肉飯","en":"Shredded chicken over rice","price":45},
+      {"zh":"牛肉麵","en":"Beef noodle soup","price":150},
+      {"zh":"水餃","en":"Dumplings (ten)","price":70}]},
+    {"t":"h","zh":"小菜 湯","en":"Sides and soup"},
+    {"t":"menu","s":[
+      {"zh":"燙青菜","en":"Blanched greens","price":40},
+      {"zh":"滷蛋","en":"Braised egg","price":15},
+      {"zh":"貢丸湯","en":"Pork ball soup","price":35}]},
+    {"t":"h","zh":"飲料","en":"Drinks"},
+    {"t":"menu","s":[
+      {"zh":"紅茶","en":"Black tea","price":20},
+      {"zh":"豆漿","en":"Soy milk","price":25}]}],
+   "questions":[
+    {"q":"How much is a 滷肉飯 and a 貢丸湯 together?","options":["NT$75","NT$55","NT$190"],"a":0,"why":"滷肉飯 is 40 and 貢丸湯 is 35. 40 + 35 = 75."},
+    {"q":"Which dish has beef?","options":["牛肉麵","雞肉飯","滷肉飯"],"a":0,"zh":true,"why":"牛 is cow, so 牛肉 is beef."},
+    {"q":"What is the cheapest thing on the menu?","options":["滷蛋","紅茶","豆漿"],"a":0,"zh":true,"why":"滷蛋 is NT$15, less than anything else."}]},
+
+  {"id":"dinner-chat","level":7,"kind":"Text messages","en":"What’s for dinner?","zh":"晚上吃什麼？","blurb":"A family group chat decides on dinner.",
+   "blocks":[
+    {"t":"chat","s":[
+      {"who":"媽媽","zh":"今天 晚上 想 吃 什麼？","en":"What do you want to eat tonight?"},
+      {"who":"弟弟","zh":"火鍋！","en":"Hot pot!"},
+      {"who":"我","me":true,"zh":"昨天 才 吃 過 火鍋。","en":"We just had hot pot yesterday."},
+      {"who":"爸爸","zh":"我 會 晚 一點 到 家，你們 先 吃。","en":"I’ll be home a bit late. You eat first."},
+      {"who":"媽媽","zh":"那 我 做 牛肉麵，好 嗎？","en":"Then I’ll make beef noodles, okay?"},
+      {"who":"我","me":true,"zh":"太 好 了！要不要 我 買 青菜？","en":"Great! Should I buy some greens?"},
+      {"who":"媽媽","zh":"好，也 買 一點 水果。","en":"Yes, and get some fruit too."}]}],
+   "questions":[
+    {"q":"What will they eat tonight?","options":["Beef noodles","Hot pot","Dumplings"],"a":0,"why":"Mom says 我做牛肉麵."},
+    {"q":"Who will come home late?","options":["Dad","Mom","The little brother"],"a":0,"why":"爸爸 writes 我會晚一點到家."},
+    {"q":"What does “I” need to buy?","options":["Greens and fruit","Beef and noodles","Only fruit"],"a":0,"why":"青菜 are greens, and Mom adds 水果 (fruit)."}]},
+
+  {"id":"rainy-diary","level":7,"kind":"Diary","en":"Diary: a rainy day","zh":"日記：下雨天","blurb":"Plans change when the rain comes.",
+   "blocks":[
+    {"t":"h","zh":"五月 三 日 星期六 雨","en":"Saturday, May 3. Rain."},
+    {"t":"p","s":[
+      {"zh":"今天 我 本來 想 去 爬山，可是 一 早 就 下雨 了。","en":"I had planned to go hiking today, but it was raining from early morning."},
+      {"zh":"我 有 一點 難過。","en":"I was a little sad."}]},
+    {"t":"p","s":[
+      {"zh":"後來 朋友 打電話 給 我，說 她 在 我 家 樓下。","en":"Later a friend called me and said she was downstairs at my place."},
+      {"zh":"她 帶 了 蛋糕 和 咖啡。","en":"She had brought cake and coffee."},
+      {"zh":"我們 一起 聽 音樂、看 電影，外面 的 雨 很 大，家 裡 很 溫暖。","en":"We listened to music and watched a movie together. It rained hard outside, and it was warm at home."}]},
+    {"t":"p","s":[
+      {"zh":"沒有 去 爬山，也 是 很 好 的 一 天。","en":"Even without hiking, it was a very good day."}]}],
+   "questions":[
+    {"q":"Why didn’t the writer go hiking?","options":["It was raining","A friend was sick","It was too hot"],"a":0,"why":"一早就下雨了 means “it was raining from early on”."},
+    {"q":"What did the friend bring?","options":["Cake and coffee","An umbrella","Hot pot"],"a":0,"why":"她帶了蛋糕和咖啡."},
+    {"q":"How does the writer feel about the day in the end?","options":["It was a very good day","It was a boring day","It was a sad day"],"a":0,"why":"也是很好的一天 means “also a very good day”."}]},
+
+  {"id":"umbrella","level":7,"kind":"Short story","en":"One umbrella","zh":"一把傘","blurb":"A small kindness outside a convenience store.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"晚上 九 點，小雨 下班 了。","en":"At nine in the evening, Xiaoyu got off work."},
+      {"zh":"外面 下 著 大雨，可是 她 沒有 帶 傘。","en":"It was raining hard outside, but she had no umbrella with her."},
+      {"zh":"她 站 在 便利商店 門口 等。","en":"She stood waiting at the entrance of a convenience store."}]},
+    {"t":"p","s":[
+      {"zh":"一 位 老 先生 走 過來，問 她：「你 沒 帶 傘 嗎？」","en":"An old man walked over and asked her, “Didn’t you bring an umbrella?”"},
+      {"zh":"小雨 說：「對，我 忘 了。」","en":"Xiaoyu said, “Right, I forgot.”"},
+      {"zh":"老 先生 把 他 的 傘 給 了 她，說：「我 家 就 在 樓上，你 拿 去 用 吧。」","en":"The old man gave her his umbrella and said, “I live right upstairs. Take it.”"}]},
+    {"t":"p","s":[
+      {"zh":"第二 天，小雨 帶 著 傘 和 一 盒 蛋糕，回到 那 家 便利商店。","en":"The next day, Xiaoyu went back to that convenience store with the umbrella and a box of cake."},
+      {"zh":"從 那 天 開始，他們 變成 了 好 朋友。","en":"From that day on, they became good friends."}]}],
+   "questions":[
+    {"q":"Why was Xiaoyu waiting at the store?","options":["She had no umbrella","She was waiting for the bus","She wanted to buy cake"],"a":0,"why":"她沒有帶傘 means “she hadn’t brought an umbrella”."},
+    {"q":"Why could the old man give his umbrella away?","options":["He lived upstairs","It had stopped raining","He had two umbrellas"],"a":0,"why":"我家就在樓上 means “my home is right upstairs”."},
+    {"q":"What did Xiaoyu bring the next day?","options":["The umbrella and a cake","Only the umbrella","Two umbrellas"],"a":0,"why":"帶著傘和一盒蛋糕."}]},
+
+  {"id":"garbage-truck","level":7,"kind":"Taiwanese culture","en":"The musical garbage truck","zh":"垃圾車來了","blurb":"Why people run outside when they hear music.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"在 台灣，如果 你 晚上 聽到 音樂，不 一定 是 有 人 在 唱歌。","en":"In Taiwan, if you hear music in the evening, it isn’t always someone singing."},
+      {"zh":"那 可能 是 垃圾車！","en":"It might be the garbage truck!"}]},
+    {"t":"p","s":[
+      {"zh":"很多 地方 的 垃圾車 會 放 音樂，告訴 大家 它 來 了。","en":"In many places the garbage truck plays music to tell everyone it has arrived."},
+      {"zh":"聽到 音樂，大家 就 拿 著 垃圾 走 到 路 邊 等。","en":"When they hear the music, people take their trash and wait by the road."},
+      {"zh":"垃圾車 後面 常常 還有 一 台 車，是 收 回收 的。","en":"Behind the garbage truck there is often another truck that collects recycling."}]},
+    {"t":"p","s":[
+      {"zh":"等 垃圾車 的 時候，鄰居 會 一起 聊天。","en":"While waiting for the truck, neighbors chat with each other."},
+      {"zh":"所以 對 很多 人 來說，倒 垃圾 也 是 見 朋友 的 時間。","en":"So for many people, taking out the trash is also a time to see friends."}]}],
+   "questions":[
+    {"q":"Why does the garbage truck play music?","options":["To tell people it has arrived","Because the driver likes singing","To celebrate a holiday"],"a":0,"why":"告訴大家它來了 means “to tell everyone it has come”."},
+    {"q":"What does the second truck collect?","options":["Recycling","Food","Old furniture"],"a":0,"why":"回收 means recycling."},
+    {"q":"What do neighbors do while waiting?","options":["Chat","Sing","Exercise"],"a":0,"why":"聊天 means to chat."}]},
+
+  {"id":"mid-autumn","level":7,"kind":"Taiwanese culture","en":"Mid-Autumn Festival","zh":"中秋節","blurb":"Moon cakes, pomelos and a lot of barbecue.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"中秋節 是 農曆 八月 十五 日。","en":"Mid-Autumn Festival is on the fifteenth day of the eighth lunar month."},
+      {"zh":"這 一 天 的 月亮 又 大 又 圓，大家 都 想 回家 和 家人 一起 吃飯。","en":"The moon that day is big and round, and everyone wants to go home and eat with their family."}]},
+    {"t":"p","s":[
+      {"zh":"中秋節 要 吃 月餅 和 柚子。","en":"At Mid-Autumn Festival people eat moon cakes and pomelos."},
+      {"zh":"小朋友 喜歡 把 柚子 的 皮 戴 在 頭 上，看 起來 像 一 頂 帽子。","en":"Children like to wear the pomelo peel on their heads. It looks like a hat."}]},
+    {"t":"p","s":[
+      {"zh":"在 台灣，很多 人 還 會 烤肉。","en":"In Taiwan, many people also have a barbecue."},
+      {"zh":"那 天 晚上，走 在 路 上 都 可以 聞到 烤肉 的 味道。","en":"That evening, you can smell barbecue everywhere as you walk down the street."},
+      {"zh":"大家 一邊 吃 肉，一邊 看 月亮，非常 熱鬧。","en":"Everyone eats meat and looks at the moon. It is very lively."}]}],
+   "questions":[
+    {"q":"What do children do with pomelo peel?","options":["Wear it as a hat","Eat it","Give it to Grandma"],"a":0,"why":"戴在頭上 means “wear on the head”, like 一頂帽子 (a hat)."},
+    {"q":"What do many people in Taiwan do that evening?","options":["Have a barbecue","Go to work","Go hiking"],"a":0,"why":"烤肉 means barbecue."},
+    {"q":"What is the moon like that day?","options":["Big and round","Small and red","You can’t see it"],"a":0,"why":"又大又圓 means “both big and round”."}]},
+
+  {"id":"news-weather","level":7,"kind":"Beginner news","en":"News: a typhoon is coming","zh":"新聞：颱風要來了","blurb":"A practice article in the style of a weather report.",
+   "note":"Practice article written for this app. It is not a real forecast.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"颱風 明天 晚上 會 到 台灣。","en":"The typhoon will reach Taiwan tomorrow evening."},
+      {"zh":"從 明天 下午 開始，北部 和 東部 會 下 大雨，風 也 會 很 大。","en":"From tomorrow afternoon, there will be heavy rain in the north and east, and strong wind too."}]},
+    {"t":"p","s":[
+      {"zh":"請 大家 今天 先 買 好 水 和 食物，也 要 準備 手電筒。","en":"Please buy water and food today, and have a flashlight ready."},
+      {"zh":"颱風 來 的 時候，不要 去 海邊，也 不要 去 爬山。","en":"When the typhoon comes, do not go to the seaside and do not go hiking."}]},
+    {"t":"p","s":[
+      {"zh":"明天 晚上 八 點 以前，各 縣市 會 告訴 大家 後天 要不要 上班 上課。","en":"Before eight tomorrow evening, each city and county will announce whether there is work and school the day after tomorrow."},
+      {"zh":"請 看 新聞 或 上網 看 最新 的 消息。","en":"Please watch the news or go online for the latest information."}]}],
+   "questions":[
+    {"q":"When will the typhoon reach Taiwan?","options":["Tomorrow evening","This evening","The day after tomorrow"],"a":0,"why":"明天晚上會到台灣."},
+    {"q":"What should people prepare today?","options":["Water, food and a flashlight","Umbrellas and hats","Train tickets"],"a":0,"why":"水, 食物 and 手電筒."},
+    {"q":"What should people not do during the typhoon?","options":["Go to the seaside or hiking","Watch the news","Stay at home"],"a":0,"why":"不要去海邊，也不要去爬山."}]},
+
+  {"id":"first-night-market","level":8,"kind":"Longer story","en":"The first night market","zh":"第一次去夜市","blurb":"A student who just moved to Taiwan gets lost, then fed.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"馬克 是 從 加拿大 來 的 學生，上個月 才 搬 到 台灣。","en":"Mark is a student from Canada who moved to Taiwan only last month."},
+      {"zh":"他 的 中文 還 不 太 好，所以 他 不 敢 一個人 去 夜市。","en":"His Chinese isn’t very good yet, so he didn’t dare go to the night market alone."}]},
+    {"t":"p","s":[
+      {"zh":"星期五 晚上，他 的 同學 小文 說：「走 吧，我 帶 你 去！」","en":"On Friday evening his classmate Xiaowen said, “Come on, I’ll take you!”"},
+      {"zh":"夜市 裡 的 人 非常 多。","en":"The night market was packed."},
+      {"zh":"馬克 停 下來 看 一 家 賣 帽子 的 店，回頭 的 時候，小文 不見 了。","en":"Mark stopped to look at a shop selling hats. When he turned around, Xiaowen was gone."}]},
+    {"t":"p","s":[
+      {"zh":"他 的 手機 也 沒電 了。","en":"His phone was out of battery too."},
+      {"zh":"馬克 很 緊張，可是 他 記得 小文 說 過：「我 最 喜歡 的 是 門口 那 家 雞排。」","en":"Mark was nervous, but he remembered Xiaowen had said, “My favorite is the fried chicken place at the entrance.”"},
+      {"zh":"他 抬頭 看 招牌，一個字 一個字 慢慢 讀：「出口」、「水果」、「雞排」！","en":"He looked up at the signs and slowly read them one character at a time: “Exit”, “Fruit”, “Fried chicken”!"}]},
+    {"t":"p","s":[
+      {"zh":"小文 就 站 在 那裡，手 上 拿 著 兩 份 雞排。","en":"Xiaowen was standing right there, holding two pieces of fried chicken."},
+      {"zh":"「你 怎麼 找到 我 的？」她 問。","en":"“How did you find me?” she asked."},
+      {"zh":"馬克 笑 著 說：「因為 我 看得懂 中文 了。」","en":"Mark smiled and said, “Because I can read Chinese now.”"}]}],
+   "questions":[
+    {"q":"馬克 為什麼 不 敢 一個人 去 夜市？","en":"Why didn’t Mark dare go to the night market alone?","options":["他 的 中文 不 太 好","他 沒有 錢","他 不 喜歡 人 多"],"a":0,"zh":true,"why":"他的中文還不太好，所以他不敢一個人去夜市。"},
+    {"q":"馬克 怎麼 找到 小文？","en":"How did Mark find Xiaowen?","options":["他 看 招牌 上 的 字","他 打電話 給 她","他 問 老闆"],"a":0,"zh":true,"why":"他抬頭看招牌，一個字一個字慢慢讀。"},
+    {"q":"小文 在 哪裡 等 他？","en":"Where was Xiaowen waiting for him?","options":["雞排 店","帽子 店","水果 店"],"a":0,"zh":true,"why":"她站在那裡，手上拿著兩份雞排。"}]},
+
+  {"id":"water-notice","level":8,"kind":"Everyday notice","en":"A notice in the elevator","zh":"停水通知","blurb":"The kind of notice taped up in apartment buildings.",
+   "note":"Practice notice written for this app.",
+   "blocks":[
+    {"t":"h","zh":"停水 通知","en":"Water shut-off notice"},
+    {"t":"p","s":[
+      {"zh":"各位 住戶 您好：","en":"Dear residents,"},
+      {"zh":"因為 要 修理 水管，本 大樓 下 星期二 會 停水。","en":"Because the water pipes need repair, water to this building will be shut off next Tuesday."},
+      {"zh":"時間 是 早上 九 點 到 下午 五 點。","en":"The time is 9 a.m. to 5 p.m."}]},
+    {"t":"p","s":[
+      {"zh":"請 大家 前 一 天 先 把 水 準備 好。","en":"Please prepare water the day before."},
+      {"zh":"停水 的 時候，請 不要 打開 水龍頭。","en":"While the water is off, please do not open the taps."},
+      {"zh":"如果 有 問題，請 到 一樓 找 管理員。","en":"If you have questions, please see the building manager on the first floor."}]},
+    {"t":"p","s":[
+      {"zh":"造成 不便，敬請 見諒。謝謝！","en":"We apologize for the inconvenience. Thank you!"}]}],
+   "questions":[
+    {"q":"哪 一 天 會 停水？","en":"Which day will the water be off?","options":["下 星期二","下 星期一","這 個 星期二"],"a":0,"zh":true,"why":"本大樓下星期二會停水。"},
+    {"q":"幾 點 以後 會 有 水？","en":"After what time will there be water again?","options":["下午 五 點","早上 九 點","中午 十二 點"],"a":0,"zh":true,"why":"時間是早上九點到下午五點。"},
+    {"q":"有 問題 要 找 誰？","en":"Who do you go to with questions?","options":["管理員","老闆","老師"],"a":0,"zh":true,"why":"請到一樓找管理員。"}]},
+
+  {"id":"little-steps","level":8,"kind":"Longer story","en":"Little steps","zh":"小步","blurb":"A long climb, one step at a time.",
+   "blocks":[
+    {"t":"p","s":[
+      {"zh":"阿公 今年 七十八 歲，他 每 個 星期天 都 去 爬山。","en":"Grandpa is seventy-eight this year. He goes hiking every Sunday."},
+      {"zh":"有 一 天，我 跟 他 一起 去。","en":"One day I went with him."}]},
+    {"t":"p","s":[
+      {"zh":"我 走 得 很 快，一下子 就 走 到 前面 去 了。","en":"I walked fast and was soon far ahead."},
+      {"zh":"可是 過 了 二十 分鐘，我 就 累 得 走 不 動 了。","en":"But after twenty minutes I was too tired to move."},
+      {"zh":"我 坐 在 石頭 上 休息，看見 阿公 慢慢 地/de 走 上來。","en":"I sat on a rock to rest and saw Grandpa slowly walking up."},
+      {"zh":"他 沒有 停，一 步 一 步，走 到 我 前面 去 了。","en":"He didn’t stop. Step by step, he passed me."}]},
+    {"t":"p","s":[
+      {"zh":"到 了 山 上，我 問 阿公：「你 為什麼 不 會 累？」","en":"At the top I asked Grandpa, “Why don’t you get tired?”"},
+      {"zh":"阿公 喝 了 一 口 茶，說：「我 也 會 累。可是 我 的 步 很 小，所以 可以 走 很 遠。」","en":"Grandpa took a sip of tea and said, “I get tired too. But my steps are small, so I can go far.”"}]},
+    {"t":"p","s":[
+      {"zh":"後來 我 學 新 的 東西 的 時候，常常 想起 這 句 話。","en":"Later, whenever I was learning something new, I often thought of those words."},
+      {"zh":"不 用 急，每天 走 一 小 步 就 好。","en":"No need to rush. One small step a day is enough."}]}],
+   "questions":[
+    {"q":"「我」為什麼 坐 在 石頭 上？","en":"Why was “I” sitting on the rock?","options":["他 走 得 太 快，累 了","他 在 等 公車","他 想 喝 茶"],"a":0,"zh":true,"why":"過了二十分鐘，我就累得走不動了。"},
+    {"q":"阿公 為什麼 可以 走 很 遠？","en":"Why can Grandpa walk so far?","options":["他 的 步 很 小","他 走 得 很 快","他 不 會 累"],"a":0,"zh":true,"why":"我的步很小，所以可以走很遠。"},
+    {"q":"這 個 故事 想 告訴 我們 什麼？","en":"What does this story want to tell us?","options":["每天 做 一點，慢慢來","要 跑 得 很 快","不要 去 爬山"],"a":0,"zh":true,"why":"不用急，每天走一小步就好。"}]}
+]

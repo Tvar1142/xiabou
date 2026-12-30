@@ -1,0 +1,494 @@
+[
+ {
+  "id": 1,
+  "after": "c22",
+  "zh": "門口 的 貓",
+  "en": "The cat at the door",
+  "pic": "house-with-garden",
+  "lines": [
+   {
+    "zh": "今天 晚上 很 冷，山 上 下 大 雨。",
+    "en": "It’s cold tonight, and it’s pouring in the hills."
+   },
+   {
+    "zh": "小雨 在 家 看 書。",
+    "en": "Xiaoyu is at home, reading."
+   },
+   {
+    "zh": "「小雨，你 聽！」媽 說。",
+    "en": "“Xiaoyu, listen!” says Mom."
+   },
+   {
+    "zh": "門口 有 小 貓！是 黑 貓。",
+    "en": "There’s a little cat at the door! It’s a black cat."
+   },
+   {
+    "zh": "「這 是 誰 的 貓？」",
+    "en": "“Whose cat is this?”"
+   },
+   {
+    "zh": "「不 是 我們 的。今天 晚上，小 貓 在 我們 家。」",
+    "en": "“Not ours. Tonight, the little cat stays with us.”"
+   }
+  ],
+  "q": "Why does the cat stay?",
+  "options": [
+   "It belongs to Mom",
+   "It’s a cold, rainy night",
+   "Xiaoyu bought it"
+  ],
+  "a": 1,
+  "why": "今天晚上很冷，山上下大雨。"
+ },
+ {
+  "id": 2,
+  "after": "w-family-3",
+  "zh": "小黑",
+  "en": "Little Black",
+  "pic": "cat",
+  "lines": [
+   {
+    "zh": "早上，小 貓 吃 了 很 多 魚。",
+    "en": "In the morning, the little cat eats a lot of fish."
+   },
+   {
+    "zh": "弟弟 說：「小 貓 是 黑色 的。是 小黑！」",
+    "en": "Her little brother says, “The cat is black. It’s Xiaohei!”"
+   },
+   {
+    "zh": "阿公 說：「小黑 的 手 是 白色 的。」",
+    "en": "Grandpa says, “Xiaohei’s hands are white.”"
+   },
+   {
+    "zh": "阿嬤 說：「我 不 要 貓！我們 家 很 多 人 了！」",
+    "en": "Grandma says, “I don’t want a cat! There are enough people in this house!”"
+   },
+   {
+    "zh": "晚上，阿嬤 看 小黑，小黑 看 阿嬤。",
+    "en": "In the evening, Grandma looks at Xiaohei, and Xiaohei looks at Grandma."
+   },
+   {
+    "zh": "「好，好。」阿嬤 說。「小黑 是 家人 了。」",
+    "en": "“All right, all right,” says Grandma. “Xiaohei is family now.”"
+   }
+  ],
+  "q": "What does Grandma decide in the end?",
+  "options": [
+   "Xiaohei is family",
+   "Xiaohei has to leave",
+   "Xiaohei eats too much"
+  ],
+  "a": 0,
+  "why": "小黑是家人了。"
+ },
+ {
+  "id": 3,
+  "after": "w-food-3",
+  "zh": "小黑 不 在 家",
+  "en": "Xiaohei isn’t home",
+  "pic": "cooked-rice",
+  "lines": [
+   {
+    "zh": "小黑 愛 吃 魚，不 吃 青菜。",
+    "en": "Xiaohei loves fish and won’t eat vegetables."
+   },
+   {
+    "zh": "小雨 的 便當 有 雞肉，小黑 想 吃。",
+    "en": "There’s chicken in Xiaoyu’s lunch box, and Xiaohei wants it."
+   },
+   {
+    "zh": "「不 要 看 我！」小雨 說。「這 是 我 的 便當。」",
+    "en": "“Stop looking at me!” says Xiaoyu. “This is my lunch.”"
+   },
+   {
+    "zh": "今天，小黑 沒有 吃飯。",
+    "en": "Today, Xiaohei hasn’t eaten."
+   },
+   {
+    "zh": "水 沒有 少，魚 沒有 少。",
+    "en": "No water is gone. No fish is gone."
+   },
+   {
+    "zh": "小雨 開門 看：路 上 沒有 貓。",
+    "en": "Xiaoyu opens the door and looks. There’s no cat on the street."
+   }
+  ],
+  "q": "How do they know Xiaohei is gone?",
+  "options": [
+   "The lunch box is empty",
+   "Mom sees her leave",
+   "The food and water are untouched"
+  ],
+  "a": 2,
+  "why": "水沒有少，魚沒有少。"
+ },
+ {
+  "id": 4,
+  "after": "w-time-2",
+  "zh": "晚上 六 點",
+  "en": "Six in the evening",
+  "pic": "mantelpiece-clock",
+  "lines": [
+   {
+    "zh": "昨天 晚上 六 點，小黑 回家 了。",
+    "en": "Yesterday at six in the evening, Xiaohei came home."
+   },
+   {
+    "zh": "小黑 不 想 吃 魚，不 想 喝 水。",
+    "en": "She didn’t want fish. She didn’t want water."
+   },
+   {
+    "zh": "「小黑 去 哪 了？」弟弟 說。",
+    "en": "“Where did Xiaohei go?” says the little brother."
+   },
+   {
+    "zh": "今天 中午，小黑 不 在 床 上，不 在 椅子 上。",
+    "en": "At noon today, Xiaohei isn’t on the bed or on the chair."
+   },
+   {
+    "zh": "晚上 六 點，門 開 了。小黑 回來 了！",
+    "en": "At six in the evening, the door opens. Xiaohei is back!"
+   },
+   {
+    "zh": "「中午 走，晚上 回家。」小雨 說。「小黑 是 學生 嗎？」",
+    "en": "“Leaves at noon, home in the evening,” says Xiaoyu. “Is Xiaohei a student?”"
+   }
+  ],
+  "q": "When does Xiaohei come back each day?",
+  "options": [
+   "At noon",
+   "At six in the evening",
+   "In the morning"
+  ],
+  "a": 1,
+  "why": "晚上六點，門開了。"
+ },
+ {
+  "id": 5,
+  "after": "w-weather-2",
+  "zh": "下雨天",
+  "en": "A rainy day",
+  "pic": "umbrella-with-rain-drops",
+  "lines": [
+   {
+    "zh": "星期六 下 大 雨，風 很 大。",
+    "en": "On Saturday it rains hard and the wind is strong."
+   },
+   {
+    "zh": "小雨 想：「今天 小黑 會 在 家。貓 不 愛 水。」",
+    "en": "Xiaoyu thinks, “Xiaohei will stay home today. Cats don’t love water.”"
+   },
+   {
+    "zh": "十二 點，小黑 不 在 家 了！",
+    "en": "At twelve o’clock, Xiaohei is gone!"
+   },
+   {
+    "zh": "晚上 六 點，小黑 回家 了。",
+    "en": "At six in the evening, Xiaohei comes home."
+   },
+   {
+    "zh": "小黑 不 冷，頭 上 沒有 雨水。",
+    "en": "She isn’t cold, and there’s no rain on her head."
+   },
+   {
+    "zh": "「小黑 有 家！」小雨 說。「是 誰 的 家？」",
+    "en": "“Xiaohei has a home!” says Xiaoyu. “Whose home is it?”"
+   }
+  ],
+  "q": "What is the clue?",
+  "options": [
+   "Xiaohei is hungry",
+   "Xiaohei is late",
+   "Xiaohei is dry"
+  ],
+  "a": 2,
+  "why": "小黑不冷，頭上沒有雨水。"
+ },
+ {
+  "id": 6,
+  "after": "w-verbs-3",
+  "zh": "小雨 去 找 小黑",
+  "en": "Following Xiaohei",
+  "pic": "locomotive",
+  "lines": [
+   {
+    "zh": "星期天，小雨 問 阿公：「小黑 去 哪？我 想 知道。」",
+    "en": "On Sunday, Xiaoyu asks Grandpa, “Where does Xiaohei go? I want to know.”"
+   },
+   {
+    "zh": "中午，他們 在 門口 等 小黑。",
+    "en": "At noon, they wait for Xiaohei at the door."
+   },
+   {
+    "zh": "小黑 走，他們 走。小黑 看 車，他們 看 車。",
+    "en": "Xiaohei walks, they walk. Xiaohei looks for cars, they look for cars."
+   },
+   {
+    "zh": "小黑 去 了 車站！",
+    "en": "Xiaohei goes to the station!"
+   },
+   {
+    "zh": "「小黑 要 去 台北 上班 嗎？」阿公 說。",
+    "en": "“Is Xiaohei going to work in Taipei?” says Grandpa."
+   },
+   {
+    "zh": "沒有。小黑 走 去 一 家 小 店。",
+    "en": "No. Xiaohei walks to a little shop."
+   }
+  ],
+  "q": "Where does Xiaohei stop?",
+  "options": [
+   "At a little shop",
+   "On the train",
+   "In Taipei"
+  ],
+  "a": 0,
+  "why": "小黑走去一家小店。"
+ },
+ {
+  "id": 7,
+  "after": "w-emotions-2",
+  "zh": "紅色 的 門",
+  "en": "The red door",
+  "pic": "door",
+  "lines": [
+   {
+    "zh": "小 店 有 紅色 的 門，很 舊，很 漂亮。",
+    "en": "The little shop has a red door. It’s old and beautiful."
+   },
+   {
+    "zh": "有人 說：「豆漿！你 來 了！」",
+    "en": "Someone says, “Doujiang! You’re here!”"
+   },
+   {
+    "zh": "小雨 很 緊張。「誰 是 豆漿？」",
+    "en": "Xiaoyu is nervous. “Who is Doujiang?”"
+   },
+   {
+    "zh": "小黑 很 開心。小黑 是 豆漿！",
+    "en": "Xiaohei is happy. Xiaohei is Doujiang!"
+   },
+   {
+    "zh": "「你好，這 是 我 的 貓。」小雨 說。",
+    "en": "“Hello, this is my cat,” says Xiaoyu."
+   },
+   {
+    "zh": "「你 的 貓？」小 店 的 先生 說。「這 是 我 的 貓！」",
+    "en": "“Your cat?” says the man in the shop. “This is my cat!”"
+   }
+  ],
+  "q": "What does the man call Xiaohei?",
+  "options": [
+   "Xiaoyu (little rain)",
+   "Doujiang (soy milk)",
+   "Mianbao (bread)"
+  ],
+  "a": 1,
+  "why": "有人說：「豆漿！你來了！」"
+ },
+ {
+  "id": 8,
+  "after": "w-places-3",
+  "zh": "兩 個 家",
+  "en": "Two homes",
+  "pic": "houses",
+  "lines": [
+   {
+    "zh": "他 是 大明。他 的 店 賣 豆漿。",
+    "en": "He is Daming. His shop sells soy milk."
+   },
+   {
+    "zh": "「小 貓 每天 中午 來。」大明 說。「我們 在 店 後面 吃飯。」",
+    "en": "“The cat comes every day at noon,” says Daming. “We eat behind the shop.”"
+   },
+   {
+    "zh": "「小黑 晚上 在 我們 家。」小雨 說。",
+    "en": "“Xiaohei spends the evenings at our house,” says Xiaoyu."
+   },
+   {
+    "zh": "「晚上 六 點，我 下班，豆漿 回 你們 家。我 很 難過。」",
+    "en": "“At six I finish work, and Doujiang goes back to your house. It makes me sad.”"
+   },
+   {
+    "zh": "阿公 說：「小黑 有 兩 個 家！」",
+    "en": "Grandpa says, “Xiaohei has two homes!”"
+   },
+   {
+    "zh": "大家 看 小黑。小黑 在 看 旁邊 的 鳥。",
+    "en": "Everyone looks at Xiaohei. Xiaohei is looking at the bird beside her."
+   }
+  ],
+  "q": "Why is Daming sad every day at six?",
+  "options": [
+   "The soy milk is sold out",
+   "The bird flies away",
+   "The cat goes home"
+  ],
+  "a": 2,
+  "why": "晚上六點，我下班，豆漿回你們家。"
+ },
+ {
+  "id": 9,
+  "after": "p-everyday",
+  "zh": "不 用 錢",
+  "en": "No charge",
+  "pic": "glass-of-milk",
+  "lines": [
+   {
+    "zh": "「對不起。」小雨 說。「我 不 知道 小黑 有 兩 個 家。」",
+    "en": "“I’m sorry,” says Xiaoyu. “I didn’t know Xiaohei had two homes.”"
+   },
+   {
+    "zh": "「沒關係！」大明 說。「你們 要 喝 豆漿 嗎？」",
+    "en": "“That’s okay!” says Daming. “Would you like some soy milk?”"
+   },
+   {
+    "zh": "「好 啊！多少 錢？」",
+    "en": "“Sure! How much is it?”"
+   },
+   {
+    "zh": "「不用 錢！」",
+    "en": "“No charge!”"
+   },
+   {
+    "zh": "阿公 喝 了 三 杯。「很 好喝！」",
+    "en": "Grandpa drinks three cups. “Delicious!”"
+   },
+   {
+    "zh": "小黑 想：「我 的 魚 在 哪裡？」",
+    "en": "Xiaohei thinks, “Where is my fish?”"
+   }
+  ],
+  "q": "How much does the soy milk cost them?",
+  "options": [
+   "Nothing",
+   "Three dollars",
+   "The price of a fish"
+  ],
+  "a": 0,
+  "why": "「不用錢！」"
+ },
+ {
+  "id": 10,
+  "after": "s-small-talk",
+  "zh": "星期六 的 晚上",
+  "en": "Saturday evening",
+  "pic": "pot-of-food",
+  "lines": [
+   {
+    "zh": "星期六 晚上，大明 去 小雨 家 吃飯。",
+    "en": "On Saturday evening, Daming goes to Xiaoyu’s house for dinner."
+   },
+   {
+    "zh": "阿嬤 做 了 很 多 菜，有 魚，也 有 湯。",
+    "en": "Grandma has made lots of dishes. There’s fish, and soup too."
+   },
+   {
+    "zh": "「太 好吃 了！」大明 說。「辛苦 了！」",
+    "en": "“This is so good!” says Daming. “Thank you for all the work!”"
+   },
+   {
+    "zh": "阿嬤 很 開心。她 給 大明 一 個 便當。",
+    "en": "Grandma is delighted. She gives Daming a lunch box to take home."
+   },
+   {
+    "zh": "外面 在 下雨。「你 要不要 等 一下？」媽媽 問。",
+    "en": "It’s raining outside. “Do you want to wait a little?” asks Mom."
+   },
+   {
+    "zh": "小黑 坐 在 門口。誰 要 走？誰 不 走？",
+    "en": "Xiaohei sits at the door. Who is leaving? Who is staying?"
+   }
+  ],
+  "q": "What does Daming take home?",
+  "options": [
+   "An umbrella",
+   "A lunch box",
+   "Xiaohei"
+  ],
+  "a": 1,
+  "why": "她給大明一個便當。"
+ },
+ {
+  "id": 11,
+  "after": "s-longer",
+  "zh": "颱風天",
+  "en": "Typhoon day",
+  "pic": "tornado",
+  "lines": [
+   {
+    "zh": "因為 有 颱風，所以 大明 沒有 開 店。",
+    "en": "Because there’s a typhoon, Daming hasn’t opened the shop."
+   },
+   {
+    "zh": "風 很 大，他 走路 去 小雨 家 找 豆漿。",
+    "en": "The wind is strong. He walks to Xiaoyu’s house to look for Doujiang."
+   },
+   {
+    "zh": "「小黑 不 在 這裡！」小雨 說。大家 很 緊張。",
+    "en": "“Xiaohei isn’t here!” says Xiaoyu. Everyone is worried."
+   },
+   {
+    "zh": "床 上 沒有，椅子 上 沒有，冰箱 裡 也 沒有！",
+    "en": "Not on the bed, not on the chair, and not in the fridge either!"
+   },
+   {
+    "zh": "弟弟 說：「你們 聽！」",
+    "en": "The little brother says, “Listen!”"
+   },
+   {
+    "zh": "小黑 在 阿公 的 袋子 裡 睡覺。",
+    "en": "Xiaohei is asleep in Grandpa’s bag."
+   }
+  ],
+  "q": "Where do they find Xiaohei?",
+  "options": [
+   "In the fridge",
+   "At the shop",
+   "In Grandpa’s bag"
+  ],
+  "a": 2,
+  "why": "小黑在阿公的袋子裡睡覺。"
+ },
+ {
+  "id": 12,
+  "after": "s-real-life",
+  "zh": "小黑 的 生日",
+  "en": "Xiaohei’s birthday",
+  "pic": "birthday-cake",
+  "lines": [
+   {
+    "zh": "今天 是 小黑 的 生日。沒有 人 知道 是不是 真的，但是 大家 很 開心。",
+    "en": "Today is Xiaohei’s birthday. No one knows if that’s true, but everyone is happy."
+   },
+   {
+    "zh": "小雨 在 門 上 寫 了 字：「小黑 的 家」。",
+    "en": "Xiaoyu writes on the door: “Xiaohei’s home”."
+   },
+   {
+    "zh": "大明 也 在 店 門 上 寫 了 字：「豆漿 的 家」。",
+    "en": "Daming writes on the shop door too: “Doujiang’s home”."
+   },
+   {
+    "zh": "每天 中午，小黑 走路 去 大明 的 店。每天 晚上，小黑 走路 回 小雨 家。",
+    "en": "Every day at noon, Xiaohei walks to Daming’s shop. Every evening, she walks back to Xiaoyu’s house."
+   },
+   {
+    "zh": "「小黑，你 喜歡 哪個 家？」小雨 問。",
+    "en": "“Xiaohei, which home do you like?” asks Xiaoyu."
+   },
+   {
+    "zh": "小黑 想 了 一下，吃 了 一 口 魚。",
+    "en": "Xiaohei thinks for a moment, then takes a bite of fish."
+   }
+  ],
+  "q": "What is Xiaohei’s answer?",
+  "options": [
+   "She just eats her fish",
+   "She likes the shop more",
+   "She walks away"
+  ],
+  "a": 0,
+  "why": "小黑想了一下，吃了一口魚。"
+ }
+]

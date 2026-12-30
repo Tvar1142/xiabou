@@ -1,0 +1,793 @@
+杯子	bei1 zi5	n	cup
+蘋果	ping2 guo3	n	apple
+貓	mao1	n	cat
+飛機	fei1 ji1	n	airplane
+蛋	dan4	n	egg
+太陽	tai4 yang2	n	sun
+牛奶	niu2 nai3	n	milk
+鹿	lu4	n	deer
+狗	gou3	n	dog
+咖啡	ka1 fei1	n	coffee
+花	hua1	n	flower
+雞	ji1	n	chicken
+球	qiu2	n	ball
+西瓜	xi1 gua1	n	watermelon
+豬	zhu1	n	pig
+車	che1	n	car, vehicle
+書	shu1	n	book
+肉	rou4	n	meat
+嘴巴	zui3 ba1	n	mouth
+草莓	cao3 mei2	n	strawberry
+傘	san3	n	umbrella
+衣服	yi1 fu2	n	clothes
+烏龜	wu1 gui1	n	turtle
+魚	yu2	n	fish
+沙發	sha1 fa1	n	sofa
+菠菜	bo1 cai4	n	spinach
+鵝	e2	n	goose
+葉子	ye4 zi5	n	leaf
+海	hai3	n	sea
+妹妹	mei4 mei5	n	younger sister
+帽子	mao4 zi5	n	hat
+手	shou3	n	hand
+山	shan1	n	mountain
+門	men2	n	door
+糖	tang2	n	candy, sugar
+燈	deng1	n	light, lamp
+耳朵	er3 duo1	n	ear
+媽	ma1	n	mom
+麻	ma2	n	hemp
+馬	ma3	n	horse
+罵	ma4	v	to scold
+嗎	ma5	part	(makes a yes/no question)
+我	wo3	pron	I, me
+我們	wo3 men5	pron	we, us
+你	ni3	pron	you
+你好	ni3 hao3	ph	hello
+他	ta1	pron	he, him
+他們	ta1 men5	pron	they, them
+她	ta1	pron	she, her
+她們	ta1 men5	pron	they, them (all female)
+人	ren2	n	person, people
+家人	jia1 ren2	n	family members
+日	ri4	n	sun, day
+生日	sheng1 ri4	n	birthday
+日記	ri4 ji4	n	diary
+月	yue4	n	moon, month
+月亮	yue4 liang4	n	the moon
+一月	yi1 yue4	t	January
+水	shui3	n	water
+水果	shui3 guo3	n	fruit
+火	huo3	n	fire
+火車	huo3 che1	n	train
+火鍋	huo3 guo1	n	hot pot
+爬山	pa2 shan1	v	to go hiking
+一	yi1	num	one
+第一	di4 yi1	num	first
+二	er4	num	two
+十二	shi2 er4	num	twelve
+星期二	xing1 qi2 er4	t	Tuesday
+三	san1	num	three
+三月	san1 yue4	t	March
+星期三	xing1 qi2 san1	t	Wednesday
+四	si4	num	four
+四月	si4 yue4	t	April
+星期四	xing1 qi2 si4	t	Thursday
+五	wu3	num	five
+五月	wu3 yue4	t	May
+星期五	xing1 qi2 wu3	t	Friday
+六	liu4	num	six
+六月	liu4 yue4	t	June
+星期六	xing1 qi2 liu4	t	Saturday
+七	qi1	num	seven
+七月	qi1 yue4	t	July
+十七	shi2 qi1	num	seventeen
+八	ba1	num	eight
+八月	ba1 yue4	t	August, eighth month
+十八	shi2 ba1	num	eighteen
+九	jiu3	num	nine
+九月	jiu3 yue4	t	September
+十九	shi2 jiu3	num	nineteen
+十	shi2	num	ten
+十月	shi2 yue4	t	October
+二十	er4 shi2	num	twenty
+大	da4	adj	big
+大學	da4 xue2	n	university
+小	xiao3	adj	small
+小心	xiao3 xin1	ph	be careful
+上	shang4	n	up, on, above
+早上	zao3 shang4	t	morning
+上班	shang4 ban1	v	to go to work
+下	xia4	n	down, under, below; next
+下午	xia4 wu3	t	afternoon
+下雨	xia4 yu3	v	to rain
+中	zhong1	n	middle
+中午	zhong1 wu3	t	noon
+中文	zhong1 wen2	n	Chinese language
+爸	ba4	n	dad
+爸爸	ba4 ba5	n	dad, father
+媽媽	ma1 ma5	n	mom, mother
+哥	ge1	n	older brother
+哥哥	ge1 ge5	n	older brother
+姐	jie3	n	miss (polite, for women)
+小姐	xiao3 jie3	n	Miss, young lady
+家	jia1	n	home, family; (counter for shops)
+回家	hui2 jia1	v	to go home
+口	kou3	n	mouth, opening; mouthful
+出口	chu1 kou3	n	exit
+入口	ru4 kou3	n	entrance
+手機	shou3 ji1	n	mobile phone
+心	xin1	n	heart
+開心	kai1 xin1	adj	happy
+頭	tou2	n	head
+頭髮	tou2 fa3	n	hair
+耳	er3	n	ear
+好	hao3	adj	good; so, very
+好吃	hao3 chi1	adj	delicious (food)
+愛	ai4	v	to love
+可愛	ke3 ai4	adj	cute
+很	hen3	adv	very
+很多	hen3 duo1	adj	many, a lot
+不	bu4	adv	not, no
+不客氣	bu4 ke4 qi4	ph	you’re welcome
+是	shi4	v	to be (is, am, are)
+是不是	shi4 bu4 shi4	ph	is it or not?
+木	mu4	n	tree, wood
+木頭	mu4 tou5	n	wood, log
+木瓜	mu4 gua1	n	papaya
+土	tu3	n	earth, soil
+土地	tu3 di4	n	land
+土司	tu3 si1	n	toast, sliced bread
+天	tian1	n	sky, day
+今天	jin1 tian1	t	today
+天氣	tian1 qi4	n	weather
+雨	yu3	n	rain
+雨傘	yu3 san3	n	rain umbrella
+花蓮	hua1 lian2	name	Hualien (city on Taiwan’s east coast)
+吃	chi1	v	to eat
+喝	he1	v	to drink
+好喝	hao3 he1	adj	tasty (drinks)
+飯	fan4	n	cooked rice, meal
+吃飯	chi1 fan4	v	to have a meal
+滷肉飯	lu3 rou4 fan4	n	braised pork over rice
+茶	cha2	n	tea
+珍珠奶茶	zhen1 zhu1 nai3 cha2	n	bubble tea
+牛肉麵	niu2 rou4 mian4	n	beef noodle soup
+釣魚	diao4 yu2	v	to fish
+鳥	niao3	n	bird
+牛	niu2	n	cow, ox
+今	jin1	t	now, this
+今年	jin1 nian2	t	this year
+明	ming2	adj	bright; next
+明天	ming2 tian1	t	tomorrow
+明年	ming2 nian2	t	next year
+年	nian2	n	year
+新年	xin1 nian2	n	New Year
+早	zao3	adj	early
+早安	zao3 an1	ph	good morning
+早餐	zao3 can1	n	breakfast
+晚	wan3	adj	late; evening
+晚安	wan3 an1	ph	good night
+晚上	wan3 shang4	t	evening, night
+來	lai2	v	to come
+起來	qi3 lai2	v	to get up; (when you…, it seems)
+去	qu4	v	to go
+去年	qu4 nian2	t	last year
+走	zou3	v	to walk; to leave
+走路	zou3 lu4	v	to walk, go on foot
+回	hui2	v	to return
+回來	hui2 lai2	v	to come back
+公車	gong1 che1	n	bus
+有	you3	v	to have; there is
+沒有	mei2 you3	v	don’t have; there isn’t; did not
+沒	mei2	adv	not (past), without
+沒關係	mei2 guan1 xi4	ph	it’s okay, never mind
+的	de5	part	’s; (links description to noun)
+我的	wo3 de5	pron	my, mine
+你的	ni3 de5	pron	your, yours
+在	zai4	v	at, in; (is doing)
+現在	xian4 zai4	t	now
+這	zhe4	pron	this
+這個	zhe4 ge5	pron	this one
+這裡	zhe4 li3	pron	here
+看	kan4	v	to look, watch, read
+好看	hao3 kan4	adj	good-looking
+聽	ting1	v	to listen, hear
+好聽	hao3 ting1	adj	nice to listen to
+說	shuo1	v	to say, speak
+小說	xiao3 shuo1	n	novel
+讀	du2	v	to read, study
+讀書	du2 shu1	v	to study
+寫	xie3	v	to write
+寫字	xie3 zi4	v	to write characters
+好嗎	hao3 ma5	ph	okay?
+什	shen2	pron	what (first half of the word)
+什麼	shen2 me5	pron	what
+麼	me5	part	(second half of “what” and “how”)
+怎麼	zen3 me5	pron	how
+誰	shei2	pron	who
+哪	na3	pron	which
+哪裡	na3 li3	pron	where
+哪個	na3 ge5	pron	which one
+學	xue2	v	to learn, study
+學生	xue2 sheng1	n	student
+學校	xue2 xiao4	n	school
+生	sheng1	v	to be born; life; raw
+字	zi4	n	character, written word
+名字	ming2 zi4	n	name
+文	wen2	n	writing, language
+英文	ying1 wen2	n	English language
+國	guo2	n	country
+外國	wai4 guo2	n	foreign country
+國家	guo2 jia1	n	nation, country
+台	tai2	m	(counter for machines); stage
+台灣	tai2 wan1	name	Taiwan
+台北	tai2 bei3	name	Taipei
+北	bei3	n	north
+北邊	bei3 bian1	n	north side
+路	lu4	n	road
+馬路	ma3 lu4	n	street, main road
+店	dian4	n	shop
+便利商店	bian4 li4 shang1 dian4	n	convenience store
+書店	shu1 dian4	n	bookstore
+買	mai3	v	to buy
+買單	mai3 dan1	ph	the bill, please; to pay the bill
+賣	mai4	v	to sell
+錢	qian2	n	money
+多少錢	duo1 shao3 qian2	ph	how much (money)
+多	duo1	adj	many, much, more
+多少	duo1 shao3	pron	how much, how many
+少	shao3	adj	few, little, less
+很少	hen3 shao3	adv	rarely; very few
+白	bai2	adj	white
+白色	bai2 se4	n	white (color)
+白天	bai2 tian1	t	daytime
+黑	hei1	adj	black
+黑色	hei1 se4	n	black (color)
+黑板	hei1 ban3	n	blackboard
+紅	hong2	adj	red
+紅色	hong2 se4	n	red (color)
+紅茶	hong2 cha2	n	black tea
+冷	leng3	adj	cold
+冷氣	leng3 qi4	n	air conditioning
+熱	re4	adj	hot
+熱水	re4 shui3	n	hot water
+想	xiang3	v	to want to; to think
+想要	xiang3 yao4	v	to want
+要	yao4	v	to want; will; need to
+不要	bu4 yao4	v	don’t want; don’t
+會	hui4	v	can, know how to; will
+不會	bu4 hui4	v	cannot; will not
+們	men5	part	(makes people plural)
+個	ge4	m	(general counter)
+一個	yi1 ge5	num	one (of something)
+了	le5	part	(done, or a change)
+好了	hao3 le5	ph	ready, done
+吃飽了	chi1 bao3 le5	ph	finished eating, full
+電	dian4	n	electricity
+電話	dian4 hua4	n	telephone, phone call
+電視	dian4 shi4	n	television
+話	hua4	n	speech, words
+說話	shuo1 hua4	v	to talk
+門口	men2 kou3	n	entrance, doorway
+開	kai1	v	to open; to turn on
+零	ling2	num	zero
+度	du4	m	degree
+兩	liang3	num	two (of something)
+一百	yi1 bai3	num	one hundred
+元	yuan2	m	dollar (in print)
+一千	yi1 qian1	num	one thousand
+一萬	yi1 wan4	num	ten thousand
+一半	yi1 ban4	num	half
+名	ming2	m	(counter for rank or people)
+幾	ji3	pron	how many, which number
+數字	shu4 zi4	n	number, digit
+號碼	hao4 ma3	n	number (phone, room)
+顏色	yan2 se4	n	color
+喜歡	xi3 huan1	v	to like
+黃色	huang2 se4	n	yellow
+計程車	ji4 cheng2 che1	n	taxi
+藍色	lan2 se4	n	blue
+天空	tian1 kong1	n	sky
+綠色	lü4 se4	n	green
+樹	shu4	n	tree
+那	na4	pron	that; then
+隻	zhi1	m	(counter for animals)
+穿	chuan1	v	to wear, put on
+鞋子	xie2 zi5	n	shoes
+橘色	ju2 se4	n	orange (color)
+橘子	ju2 zi5	n	tangerine
+紫色	zi3 se4	n	purple
+葡萄	pu2 tao2	n	grape
+粉紅色	fen3 hong2 se4	n	pink
+咖啡色	ka1 fei1 se4	n	brown
+灰色	hui1 se4	n	gray
+做	zuo4	v	to do, make
+菜	cai4	n	dish, vegetable
+姊姊	jie3 jie5	n	older sister
+弟弟	di4 di5	n	younger brother
+歲	sui4	m	years old
+阿公	a1 gong1	n	grandpa
+每天	mei3 tian1	t	every day
+公園	gong1 yuan2	n	park
+阿嬤	a1 ma1	n	grandma
+兒子	er2 zi5	n	son
+高	gao1	adj	tall, high
+女兒	nü3 er2	n	daughter
+先生	xian1 sheng1	n	Mr., gentleman; husband
+老師	lao3 shi1	n	teacher
+太太	tai4 tai5	n	Mrs.; wife
+睡覺	shui4 jiao4	v	to sleep, go to bed
+裡	li3	n	inside
+胖	pang4	adj	fat, chubby
+草	cao3	n	grass
+兔子	tu4 zi5	n	rabbit
+長	chang2	adj	long
+老虎	lao3 hu3	n	tiger
+動物園	dong4 wu4 yuan2	n	zoo
+猴子	hou2 zi5	n	monkey
+熊	xiong2	n	bear
+大象	da4 xiang4	n	elephant
+鼻子	bi2 zi5	n	nose
+有名	you3 ming2	adj	famous
+冰箱	bing1 xiang1	n	refrigerator
+杯	bei1	m	(counter for cups)
+豆漿	dou4 jiang1	n	soy milk
+麵	mian4	n	noodles
+碗	wan3	m	bowl; (counter for bowls)
+麵包	mian4 bao1	n	bread
+青菜	qing1 cai4	n	leafy vegetables
+甜	tian2	adj	sweet
+便當	bian4 dang1	n	boxed meal
+湯	tang1	n	soup
+燙	tang4	adj	burning hot (to touch)
+桌子	zhuo1 zi5	n	table, desk
+椅子	yi3 zi5	n	chair
+床	chuang2	n	bed
+舒服	shu1 fu2	adj	comfortable, feeling well
+請	qing3	v	please
+窗戶	chuang1 hu4	n	window
+關	guan1	v	to close; to turn off
+東西	dong1 xi5	n	thing, stuff
+吧	ba5	part	(let’s…, suggestion)
+漂亮	piao4 liang4	adj	pretty, beautiful
+筷子	kuai4 zi5	n	chopsticks
+用	yong4	v	to use; need to
+鑰匙	yao4 shi5	n	key
+找	zhao3	v	to look for; to give change
+衛生紙	wei4 sheng1 zhi3	n	tissue, toilet paper
+廁所	ce4 suo3	n	restroom
+星期一	xing1 qi2 yi1	t	Monday
+昨天	zuo2 tian1	t	yesterday
+夜市	ye4 shi4	n	night market
+星期天	xing1 qi2 tian1	t	Sunday
+週末	zhou1 mo4	t	weekend
+三十	san1 shi2	num	thirty
+號	hao4	m	day of the month; number
+點	dian3	m	o’clock
+見	jian4	v	to see, meet
+起床	qi3 chuang2	v	to get out of bed
+分鐘	fen1 zhong1	m	minute
+等	deng3	v	to wait
+小時	xiao3 shi2	n	hour
+睡	shui4	v	to sleep
+半	ban4	num	half past; half
+等一下	deng3 yi1 xia4	adv	in a little while
+常常	chang2 chang2	adv	often
+外面	wai4 mian4	n	outside
+風	feng1	n	wind
+颱風	tai2 feng1	n	typhoon
+雲	yun2	n	cloud
+涼快	liang2 kuai4	adj	pleasantly cool
+秋天	qiu1 tian1	t	autumn
+夏天	xia4 tian1	t	summer
+海邊	hai3 bian1	n	seaside
+冬天	dong1 tian1	t	winter
+捷運	jie2 yun4	n	MRT, metro
+坐	zuo4	v	to sit; to ride
+高鐵	gao1 tie3	n	high-speed rail
+快	kuai4	adj	fast; quickly
+機車	ji1 che1	n	scooter, motorcycle
+腳踏車	jiao3 ta4 che1	n	bicycle
+騎	qi2	v	to ride (bike, scooter)
+到	dao4	v	to arrive; to, until
+船	chuan2	n	boat, ship
+車站	che1 zhan4	n	station
+票	piao4	n	ticket
+張	zhang1	m	(counter for flat things)
+痛	tong4	adj	painful
+臉	lian3	n	face
+眼睛	yan3 jing1	n	eye
+張開	zhang1 kai1	v	to open wide
+牙齒	ya2 chi3	n	tooth, teeth
+以前	yi3 qian2	t	before
+洗	xi3	v	to wash
+腳	jiao3	n	foot, leg
+痠	suan1	adj	sore, aching
+肚子	du4 zi5	n	belly
+餓	e4	adj	hungry
+下班	xia4 ban1	v	to get off work
+工作	gong1 zuo4	v	to work; job
+洗澡	xi3 zao3	v	to shower, bathe
+先	xian1	adv	first
+一下	yi1 xia4	adv	a moment, briefly
+問	wen4	v	to ask
+可以	ke3 yi3	v	may, can (be allowed to)
+幫忙	bang1 mang2	v	to help
+謝謝	xie4 xie5	ph	thank you
+知道	zhi1 dao4	v	to know
+新	xin1	adj	new
+舊	jiu4	adj	old (things)
+雙	shuang1	m	pair; (counter for pairs)
+棟	dong4	m	(counter for buildings)
+大樓	da4 lou2	n	tall building
+條	tiao2	m	(counter for long things)
+短	duan3	adj	short (length)
+太	tai4	adv	too, too much
+慢	man4	adj	slow
+一點	yi1 dian3	adv	a little
+蛋餅	dan4 bing3	n	Taiwanese egg crepe
+便宜	pian2 yi2	adj	cheap
+貴	gui4	adj	expensive
+件	jian4	m	(counter for clothes)
+遠	yuan3	adj	far
+近	jin4	adj	near
+捷運站	jie2 yun4 zhan4	n	MRT station
+難過	nan2 guo4	adj	sad
+為什麼	wei4 shen2 me5	pron	why
+生氣	sheng1 qi4	adj	angry
+累	lei4	adj	tired
+以後	yi3 hou4	t	after, later
+飽	bao3	adj	full (from eating)
+渴	ke3	adj	thirsty
+害怕	hai4 pa4	v	to be afraid of
+緊張	jin3 zhang1	adj	nervous
+無聊	wu2 liao2	adj	boring, bored
+部	bu4	m	(counter for films)
+電影	dian4 ying3	n	movie
+旁邊	pang2 bian1	n	next to, beside
+公司	gong1 si1	n	company
+醫院	yi1 yuan4	n	hospital
+前面	qian2 mian4	n	in front, ahead
+銀行	yin2 hang2	n	bank
+運動	yun4 dong4	v	to exercise; sport
+請問	qing3 wen4	ph	excuse me, may I ask
+餐廳	can1 ting1	n	restaurant
+後面	hou4 mian4	n	behind
+左邊	zuo3 bian1	n	left side
+右邊	you4 bian1	n	right side
+往	wang3	prep	toward
+再見	zai4 jian4	ph	goodbye
+好久不見	hao3 jiu3 bu4 jian4	ph	long time no see
+對不起	dui4 bu4 qi3	ph	I’m sorry
+不好意思	bu4 hao3 yi4 si5	ph	excuse me, sorry to bother you
+麻煩	ma2 fan2	v	to trouble; troublesome
+辛苦	xin1 ku3	adj	hard, tiring (work)
+懂	dong3	v	to understand
+美國人	mei3 guo2 ren2	n	American (person)
+叫	jiao4	v	to be called; to call
+刷卡	shua1 ka3	v	to pay by card
+真的	zhen1 de5	adv	really
+內用	nei4 yong4	v	to eat in
+還是	hai2 shi4	conj	or (in questions)
+外帶	wai4 dai4	v	takeout, to go
+菜單	cai4 dan1	n	menu
+袋子	dai4 zi5	n	bag
+一共	yi1 gong4	adv	altogether
+加油	jia1 you2	ph	keep going, you can do it
+問題	wen4 ti2	n	question, problem
+慢慢來	man4 man4 lai2	ph	take your time
+啊	a5	part	(warm, relaxed ending)
+快樂	kuai4 le4	adj	happy, joyful
+要不要	yao4 bu4 yao4	ph	do you want (to)?
+本	ben3	m	(counter for books); this
+呢	ne5	part	(and you? what about…?)
+喔	o5	part	(gentle reminder)
+一起	yi1 qi3	adv	together
+記得	ji4 de5	v	to remember
+帶	dai4	v	to bring, take along
+也	ye3	adv	also, too
+給	gei3	v	to give; to, for
+正在	zheng4 zai4	adv	right now (doing)
+又	you4	adv	both…and…; again
+對面	dui4 mian4	n	across from, opposite
+比	bi3	prep	than, compared to
+因為	yin1 wei4	conj	because
+所以	suo3 yi3	conj	so, therefore
+一邊	yi1 bian1	conj	while (doing two things)
+音樂	yin1 yue4	n	music
+過	guo4	part	(have done before); to pass
+臭豆腐	chou4 dou4 fu3	n	stinky tofu
+如果	ru2 guo3	conj	if
+就	jiu4	adv	then, right away; just
+拍照	pai1 zhao4	v	to take photos
+再	zai4	adv	again; then
+打電話	da3 dian4 hua4	v	to make a phone call
+老闆	lao3 ban3	n	boss, shop owner
+份	fen4	m	portion, serving
+和	han4	conj	and, with
+雖然	sui1 ran2	conj	although
+但是	dan4 shi4	conj	but
+一步一步	yi1 bu4 yi1 bu4	adv	step by step
+小美	xiao3 mei3	name	Xiaomei (name)
+大衛	da4 wei4	name	David (name)
+台灣人	tai2 wan1 ren2	n	Taiwanese (person)
+住	zhu4	v	to live (in a place)
+台中	tai2 zhong1	name	Taichung
+高興	gao1 xing4	adj	glad, pleased
+認識	ren4 shi4	v	to meet, know (a person)
+啦	la5	part	(casual emphasis)
+還	hai2	adv	still, also
+冰	bing1	adj	iced; ice
+六十五	liu4 shi2 wu3	num	sixty-five
+三十五	san1 shi2 wu3	num	thirty-five
+客人	ke4 ren2	n	customer, guest
+歡迎	huan1 ying2	v	welcome
+光臨	guang1 lin2	v	to visit (polite, for customers)
+加熱	jia1 re4	v	to heat up
+八十九	ba1 shi2 jiu3	num	eighty-nine
+店員	dian4 yuan2	n	shop clerk
+發票	fa1 piao4	n	receipt, invoice
+哇	wa1	part	wow
+那個	na4 ge5	pron	that one
+臭	chou4	adj	stinky
+看看	kan4 kan4	v	(try it and see)
+辣	la4	adj	spicy
+一點點	yi1 dian3 dian3	adv	just a little bit
+可是	ke3 shi4	conj	but, however
+小安	xiao3 an1	name	Xiao’an (name)
+阿明	a1 ming2	name	A-Ming (name)
+藍線	lan2 xian4	n	Blue Line
+忠孝復興站	zhong1 xiao4 fu4 xing1 zhan4	name	Zhongxiao Fuxing Station
+然後	ran2 hou4	conj	and then
+換	huan4	v	to change, switch
+線	xian4	n	line
+最後	zui4 hou4	adj	last
+站	zhan4	n	station, stop; to stand
+多久	duo1 jiu3	pron	how long
+大概	da4 gai4	adv	about, probably
+四十	si4 shi2	num	forty
+路上	lu4 shang4	n	on the way
+旅客	lü3 ke4	n	traveler
+站員	zhan4 yuan2	n	station staff
+附近	fu4 jin4	n	nearby
+直走	zhi2 zou3	v	to go straight
+路口	lu4 kou3	n	intersection
+左轉	zuo3 zhuan3	v	to turn left
+路人	lu4 ren2	n	passerby
+進來	jin4 lai2	v	to come in
+還沒	hai2 mei2	adv	not yet
+都	dou1	adv	all, both
+瘦	shou4	adj	thin
+最	zui4	adv	most, -est
+下次	xia4 ci4	t	next time
+小宇	xiao3 yu3	name	Xiaoyu (name)
+大杯	da4 bei1	n	large cup
+中杯	zhong1 bei1	n	medium cup
+甜度	tian2 du4	n	sweetness level
+冰塊	bing1 kuai4	n	ice cubes
+半糖	ban4 tang2	n	half sugar
+少冰	shao3 bing1	n	less ice
+六十	liu4 shi2	num	sixty
+馬上	ma3 shang4	adv	right away
+喂	wei2	ph	hello (on the phone)
+空	kong4	n	free time
+電影院	dian4 ying3 yuan4	n	movie theater
+完	wan2	v	to finish
+掰掰	bai1 bai1	ph	bye-bye
+小玲	xiao3 ling2	name	Xiaoling (name)
+阿傑	a1 jie2	name	A-Jie (name)
+牠	ta1	pron	it (animal)
+早餐店	zao3 can1 dian4	n	breakfast shop
+推	tui1	v	to push
+拉	la1	v	to pull
+營業中	ying2 ye4 zhong1	ph	open for business
+休息中	xiu1 xi2 zhong1	ph	closed for a break
+禁止	jin4 zhi3	v	to forbid
+停車	ting2 che1	v	to park, stop a car
+吸菸	xi1 yan1	v	to smoke
+地	di4	n	ground, floor
+地/de	de5	part	(turns a description into “-ly”)
+滑	hua2	adj	slippery
+雞肉飯	ji1 rou4 fan4	n	shredded chicken over rice
+水餃	shui3 jiao3	n	boiled dumplings
+小菜	xiao3 cai4	n	side dish
+燙青菜	tang4 qing1 cai4	n	blanched greens
+滷蛋	lu3 dan4	n	braised egg
+貢丸湯	gong4 wan2 tang1	n	pork ball soup
+飲料	yin3 liao4	n	drinks
+才	cai2	adv	only just
+你們	ni3 men5	pron	you (plural)
+本來	ben3 lai2	adv	originally
+後來	hou4 lai2	t	later, afterwards
+朋友	peng2 you3	n	friend
+樓下	lou2 xia4	n	downstairs
+蛋糕	dan4 gao1	n	cake
+溫暖	wen1 nuan3	adj	warm, cozy
+小雨	xiao3 yu3	name	Xiaoyu (name); light rain
+著	zhe5	part	(ongoing state)
+大雨	da4 yu3	n	heavy rain
+位	wei4	m	(polite counter for people)
+老	lao3	adj	old (people)
+過來	guo4 lai2	v	to come over
+對	dui4	adj	right, correct; for, to
+忘	wang4	v	to forget
+把	ba3	prep	(moves the object before the verb)
+樓上	lou2 shang4	n	upstairs
+拿	na2	v	to take, hold
+第二	di4 er4	num	second
+盒	he2	m	box (of)
+回到	hui2 dao4	v	to return to
+從	cong2	prep	from
+開始	kai1 shi3	v	to begin
+變成	bian4 cheng2	v	to become
+聽到	ting1 dao4	v	to hear
+一定	yi1 ding4	adv	definitely
+唱歌	chang4 ge1	v	to sing
+可能	ke3 neng2	adv	maybe, possibly
+垃圾車	le4 se4 che1	n	garbage truck
+地方	di4 fang1	n	place
+放	fang4	v	to play (music); to put
+告訴	gao4 su4	v	to tell
+大家	da4 jia1	pron	everyone
+它	ta1	pron	it (thing)
+垃圾	le4 se4	n	trash
+邊	bian1	n	side, edge
+還有	hai2 you3	conj	there is also
+收	shou1	v	to collect
+回收	hui2 shou1	n	recycling
+時候	shi2 hou4	n	time, moment (when…)
+鄰居	lin2 ju1	n	neighbor
+聊天	liao2 tian1	v	to chat
+來說	lai2 shuo1	ph	(for…, as far as … goes)
+倒	dao4	v	to dump, pour
+時間	shi2 jian1	n	time
+中秋節	zhong1 qiu1 jie2	n	Mid-Autumn Festival
+農曆	nong2 li4	n	lunar calendar
+十五	shi2 wu3	num	fifteen
+圓	yuan2	adj	round
+月餅	yue4 bing3	n	moon cake
+柚子	you4 zi5	n	pomelo
+小朋友	xiao3 peng2 you3	n	children, kids
+皮	pi2	n	skin, peel
+戴	dai4	v	to wear (hat, glasses)
+像	xiang4	v	to look like
+頂	ding3	m	(counter for hats)
+烤肉	kao3 rou4	v	to barbecue; grilled meat
+聞到	wen2 dao4	v	to smell
+味道	wei4 dao4	n	smell, taste
+非常	fei1 chang2	adv	extremely
+熱鬧	re4 nao4	adj	lively, bustling
+北部	bei3 bu4	n	the north
+東部	dong1 bu4	n	the east
+食物	shi2 wu4	n	food
+準備	zhun3 bei4	v	to prepare
+手電筒	shou3 dian4 tong3	n	flashlight
+各	ge4	pron	each, every
+縣市	xian4 shi4	n	counties and cities
+後天	hou4 tian1	t	the day after tomorrow
+上課	shang4 ke4	v	to go to class
+新聞	xin1 wen2	n	news
+或	huo4	conj	or
+上網	shang4 wang3	v	to go online
+最新	zui4 xin1	adj	latest, newest
+消息	xiao1 xi2	n	information, news
+馬克	ma3 ke4	name	Mark (name)
+加拿大	jia1 na2 da4	name	Canada
+上個月	shang4 ge5 yue4	t	last month
+搬	ban1	v	to move (home); to carry
+敢	gan3	v	to dare
+一個人	yi1 ge5 ren2	adv	alone; one person
+同學	tong2 xue2	n	classmate
+小文	xiao3 wen2	name	Xiaowen (name)
+停	ting2	v	to stop
+下來	xia4 lai2	v	down; to come down
+回頭	hui2 tou2	v	to turn around
+不見	bu4 jian4	v	to be gone, missing
+沒電	mei2 dian4	v	out of battery
+雞排	ji1 pai2	n	fried chicken cutlet
+抬頭	tai2 tou2	v	to look up
+招牌	zhao1 pai2	n	shop sign
+一個字	yi1 ge5 zi4	n	one character
+慢慢	man4 man4	adv	slowly
+那裡	na4 li3	pron	there
+找到	zhao3 dao4	v	to find
+笑	xiao4	v	to smile, laugh
+看得懂	kan4 de5 dong3	v	can read and understand
+停水	ting2 shui3	v	water shut-off
+通知	tong1 zhi1	n	notice
+各位	ge4 wei4	pron	everyone (polite)
+住戶	zhu4 hu4	n	resident
+您好	nin2 hao3	ph	hello (polite)
+修理	xiu1 li3	v	to repair
+水管	shui3 guan3	n	water pipe
+前	qian2	n	before, previous; front
+打開	da3 kai1	v	to open, turn on
+水龍頭	shui3 long2 tou2	n	faucet, tap
+一樓	yi1 lou2	n	first floor
+管理員	guan3 li3 yuan2	n	building manager
+造成	zao4 cheng2	v	to cause
+不便	bu4 bian4	n	inconvenience
+敬請	jing4 qing3	v	(very polite) please
+見諒	jian4 liang4	v	to forgive, understand
+七十八	qi1 shi2 ba1	num	seventy-eight
+每	mei3	pron	every
+跟	gen1	prep	with
+得	de5	part	(links a verb to how it is done)
+一下子	yi1 xia4 zi5	adv	in no time
+動	dong4	v	to move
+石頭	shi2 tou5	n	stone, rock
+休息	xiu1 xi2	v	to rest
+看見	kan4 jian4	v	to see
+上來	shang4 lai2	v	to come up
+步	bu4	n	step
+想起	xiang3 qi3	v	to recall
+句	ju4	m	(counter for sentences)
+急	ji2	adj	in a hurry, anxious
+跑	pao3	v	to run
+故事	gu4 shi4	n	story
+午安	wu3 an1	ph	good afternoon
+姊	jie3	n	older sister
+塊	kuai4	m	dollar (when speaking); lump, piece
+二月	er4 yue4	t	February
+十一月	shi2 yi1 yue4	t	November
+十二月	shi2 er4 yue4	t	December
+火山	huo3 shan1	n	volcano
+山水	shan1 shui3	n	landscape, scenery
+大人	da4 ren2	n	adult, grown-up
+上山	shang4 shan1	v	to go up the mountain
+下山	xia4 shan1	v	to come down the mountain
+大火	da4 huo3	n	big fire; high heat
+好人	hao3 ren2	n	good person
+春天	chun1 tian1	t	spring (season)
+一般	yi1 ban1	adj	general, ordinary
+今日	jin1 ri4	t	today (in writing)
+停車場	ting2 che1 chang3	n	parking lot
+公休	gong1 xiu1	v	to be closed for the day
+博愛座	bo2 ai4 zuo4	n	priority seat
+售完	shou4 wan2	v	sold out
+售票處	shou4 piao4 chu4	n	ticket office
+女廁	nü3 ce4	n	women’s restroom
+急診	ji2 zhen3	n	emergency room
+手扶梯	shou3 fu2 ti1	n	escalator
+打	da3	v	to hit; to make (a call, a discount)
+折	zhe2	m	tenths of the price (八折 is 80% of it)
+排隊	pai2 dui4	v	to line up
+提款機	ti2 kuan3 ji1	n	ATM, cash machine
+收銀台	shou1 yin2 tai2	n	checkout, cashier
+故障	gu4 zhang4	adj	out of order
+施工中	shi1 gong1 zhong1	ph	under construction
+月台	yue4 tai2	n	platform
+服務台	fu2 wu4 tai2	n	information desk
+樓梯	lou2 ti1	n	stairs
+男廁	nan2 ce4	n	men’s restroom
+緊急	jin3 ji2	adj	urgent, emergency
+藥局	yao4 ju2	n	pharmacy
+請勿	qing3 wu4	ph	please do not (on signs)
+警察局	jing3 cha2 ju2	n	police station
+資源	zi1 yuan2	n	resources
+送	song4	v	to give as a present; to deliver
+進入	jin4 ru4	v	to enter
+郵局	you2 ju2	n	post office
+電梯	dian4 ti1	n	elevator
+飲水機	yin3 shui3 ji1	n	water dispenser
+飲食	yin3 shi2	n	food and drink
+三明治	san1 ming2 zhi4	n	sandwich
+下雨天	xia4 yu3 tian1	n	rainy day
+不用	bu4 yong4	v	no need to
+公告	gong1 gao4	n	public notice
+大明	da4 ming2	name	Daming (a name)
+奶茶	nai3 cha2	n	milk tea
+小黑	xiao3 hei1	name	Xiaohei, “Little Black” (a pet’s name)
+有人	you3 ren2	pron	someone
+淡水	dan4 shui3	name	Tamsui, at the end of the red MRT line
+火腿	huo3 tui3	n	ham
+起司	qi3 si1	n	cheese
+轉乘	zhuan3 cheng2	v	to change trains or lines
+開門	kai1 men2	v	to open the door; to open for business
+間隙	jian4 xi4	n	gap
+雞肉	ji1 rou4	n	chicken (meat)
+雨水	yu3 shui3	n	rainwater
+颱風天	tai2 feng1 tian1	n	typhoon day
+台鐵	tai2 tie3	name	Taiwan Railway, the regular trains
+營業	ying2 ye4	v	to be open for business

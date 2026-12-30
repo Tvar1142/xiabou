@@ -1,0 +1,675 @@
+# Corrections and additions for scripts/build-dictionary.mjs.
+# word<TAB>reading or -<TAB>meaning or -. A word that is not in the source files is added.
+被	-	by (shows who did it); quilt
+不是	-	is not, am not; no
+不過	-	but, however; only
+就是	-	that’s exactly it; just, simply
+後	-	after, later; back
+時	-	when, at the time of; hour
+所	-	that which (before a verb); place; (counter for schools)
+經	-	through, by way of; classic text
+然	-	so, like this; but
+別	-	don’t; other; to say goodbye
+利	-	benefit, profit; sharp
+望	-	to look; to hope
+亞	-	Asia; second
+剛	-	just now; hard
+讓	-	to let, to make; to give way
+項	-	item; (counter for items, tasks)
+領	-	to lead; to pick up, to receive; collar
+一次	-	once, one time
+一直	-	all the time; straight on
+大陸	-	Mainland China; continent
+妳	-	you (to a woman or girl)
+過來	-	to come over here
+血	-	blood
+以	-	with, using; in order to
+為	-	to be, to act as; for
+可	-	can, may
+之	-	of (in writing)
+成	-	to become; to finish; tenth (九成 is 90%)
+而	-	and, but (in writing)
+自	-	self; from, since
+作	-	to do, to make; to write
+於	-	at, in, on (in writing)
+行	-	okay; to go, to travel
+與	-	and, with (in writing)
+發	-	to send out; to give out
+子	-	child; (ending of many nouns)
+現	-	now; to appear
+方	-	(surname) Fang; side; square
+分	-	minute; to divide, to share; point
+因	-	because; cause
+公	-	public; male (animals)
+如	-	like, as; if
+主	-	main; owner, host
+其	-	its, their; that (in writing)
+當	-	to be, to work as; when
+但	-	but
+同	-	same; with
+定	-	to set, to decide; calm
+實	-	real, true
+及	-	and (in writing); in time
+員	-	member, staff
+理	-	reason; to pay attention to; to tidy
+樣	-	kind, way; appearance
+將	-	will; (moves the object forward, like 把)
+間	-	(counter for rooms and shops); between
+體	-	body; style
+種	-	kind, type
+些	-	some, a few
+意	-	meaning; wish
+市	-	city; market
+重	-	heavy; important
+只	-	only
+全	-	all, whole
+由	-	by; from
+應	-	should; to answer
+果	-	fruit; result
+內	-	inside, within
+道	-	road, way; to say; (counter for dishes)
+起	-	to get up; to start
+已	-	already
+情	-	feeling; situation
+加	-	to add; plus
+化	-	to change; -ize, -ification
+合	-	to fit; to close; to join
+正	-	just, right now; correct; straight
+相	-	each other
+第	-	(makes a number an order: 第一 is first)
+提	-	to carry; to mention
+無	-	without, not have
+常	-	often
+此	-	this (in writing)
+並	-	and; (not) at all
+使	-	to make, to cause; to use
+期	-	period, term; (counter for issues)
+更	-	even more
+代	-	to replace; generation
+次	-	time (as in “three times”); next
+原	-	original
+通	-	to go through; open, connected
+報	-	newspaper; to report
+受	-	to receive; to suffer
+特	-	special, especially
+接	-	to pick up; to answer (a call); to connect
+解	-	to untie; to solve; to explain
+任	-	to appoint; duty
+程	-	(surname) Cheng; journey
+至	-	to, until
+身	-	body
+結	-	to tie; to finish; knot
+則	-	but, then (in writing)
+變	-	to change, to become
+光	-	light; only; used up
+權	-	right, power
+總	-	always; total; chief
+平	-	flat; equal; calm
+何	-	(surname) Ho; what, which
+視	-	to look at, to regard
+辦	-	to handle, to hold (an event)
+向	-	toward
+樂	le4	happy; music
+非	-	not, non-
+交	-	to hand in; to make (friends)
+許	-	(surname) Hsu; to allow; perhaps
+共	-	together, in total
+反	-	opposite; against
+信	-	letter; to believe
+指	-	finger; to point at
+未	-	not yet (in writing)
+系	-	department (at a university)
+團	-	group, team
+卻	-	but, yet
+強	-	strong
+難	-	difficult
+除	-	except; to divide; to remove
+決	-	to decide; definitely
+且	-	and, also (in writing)
+連	-	(surname) Lien; even; to connect
+容	-	to hold, to contain; to allow
+始	-	to begin
+達	-	to reach
+局	-	office, bureau; (counter for games)
+際	-	border; at the time of
+講	-	to speak, to tell
+包	-	(surname) Pao; to wrap; bag
+便	-	convenient; then
+算	-	to count; to be considered
+即	-	that is; at once
+濟	-	to help, to relieve
+投	-	to throw; to vote; to post
+訊	-	message; news
+照	-	to shine; to take (a photo); according to
+項目	-	item, project
+夠	-	enough
+轉	-	to turn; to forward
+約	-	to invite, to arrange to meet; about
+命	-	life; fate
+預	-	in advance
+滿	-	full; quite
+另	-	other, another
+念	-	to study, to read aloud; to miss
+修	-	to repair; to study (a course)
+支	-	(counter for pens, phones, videos); to support
+曾	-	once, before; (surname, said ㄗㄥ) Tseng
+況	-	situation; besides
+廣	-	wide
+興	-	to be popular; excitement
+存	-	to save, to deposit; to exist
+星	-	star
+落	-	to fall
+底	-	bottom; end
+低	-	low
+級	-	grade, level
+稱	-	to call, to be called; to weigh
+歷	-	to go through; history
+越	-	more and more (越來越); to cross
+透	-	to come through; thoroughly
+斯	-	(used for sound in foreign names)
+否	-	no; or not
+似	-	to seem like
+甚	-	very; what
+般	-	kind, sort; like
+依	-	according to; to depend on
+足	-	foot; enough
+克	-	gram; to overcome
+仍	-	still
+排	-	row; to line up
+拍	-	to take (a photo or video); to pat
+差	-	bad, poor; to lack; difference
+留	-	to stay; to leave behind, to keep
+適	-	to suit
+故	-	so, therefore; reason; old
+假	-	fake; holiday
+息	-	breath; to rest; interest (money)
+負	-	to carry; negative
+阿	-	(put before names and family words: 阿明, 阿姨)
+青	-	green; young
+令	-	to make, to order
+注	-	to pour; to pay attention
+切	qie1	to cut
+屬	-	to belong to
+爾	-	you (old); (used for sound in names)
+初	-	beginning, first
+股	-	share (stock); (counter for a smell or force)
+卡	-	card; stuck
+層	-	floor; layer
+待	-	to wait; to treat; to stay
+若	-	if (in writing)
+省	-	to save (money, time); province
+那麼	-	so, that much; in that case
+戲	-	play, show; game
+款	-	kind, model; money
+掉	-	to fall; to drop; (finished, gone)
+您	-	you (polite)
+味	-	taste, smell
+剛剛	-	just now
+剛才	-	a moment ago
+對於	-	about, as for
+部分	-	part; portion
+一樣	-	the same
+一些	-	some, a few
+出來	-	to come out
+進行	-	to carry out; to be under way
+的話	-	if (at the end of the condition)
+活動	-	event, activity
+孩子	-	child
+小孩	-	child, kid
+只是	-	just, only; but
+使用	-	to use
+成為	-	to become
+關係	-	relationship; connection
+影響	-	to influence; effect
+無法	-	unable to, can’t
+未來	-	future
+計畫	-	plan; to plan
+目前	-	at present, now
+表示	-	to express, to show
+認為	-	to think, to believe
+發現	-	to find out, to notice
+希望	-	to hope; hope
+結果	-	result; in the end
+提供	-	to provide
+所有	-	all
+其他	-	other
+其實	-	actually
+因此	-	so, therefore
+比較	-	quite, more; to compare
+而且	-	and also, besides
+除了	-	besides, except for
+以及	-	and, as well as (in writing)
+如何	-	how (in writing)
+必須	-	must, have to
+需要	-	to need
+能夠	-	to be able to
+不同	-	different
+不能	-	can’t, must not
+不會	-	won’t; don’t know how to; you’re welcome
+不用	-	no need to
+不錯	-	not bad, pretty good
+不行	-	not okay, no way
+不可以	-	not allowed, may not
+不一定	-	not necessarily
+不管	-	no matter; to ignore
+不但	-	not only
+不然	-	otherwise, or else
+不對	-	wrong, not right
+不必	-	no need to
+不只	-	not only
+不少	-	quite a lot
+不見	-	gone, missing; not to see
+一定	-	surely; must
+一般	-	ordinary, usually
+一種	-	a kind of
+一切	-	everything
+一下	-	a moment; (softens a verb)
+一點	-	a little; one o’clock
+或	-	or
+或是	-	or
+或者	-	or; maybe
+還是	-	or (in questions); still; it would be better to
+還有	-	and also; there is still
+真的	-	really; real
+真是	-	really (shows feeling)
+怎麼樣	-	how is it, how about
+怎麼	-	how, why
+為了	-	in order to, for
+為什麼	-	why
+而已	-	only, that’s all
+已經	-	already
+可能	-	maybe; possible
+就	-	then, right away; just
+才	-	only then; just now; not until
+再	-	again; then
+又	-	again (already happened); and also
+把	-	(moves the object before the verb); (counter for umbrellas, chairs)
+給	-	to give; for, to
+跟	-	with, and; to follow
+從	-	from
+往	-	toward
+離	-	away from
+等	-	to wait; and so on
+吧	-	(suggests or guesses: “let’s”, “right?”)
+呢	-	(and you? / what about?); (still going on)
+啊	-	(shows feeling)
+啦	-	(friendly tone, softens a statement)
+喔	-	(gentle reminder or “I see”)
+耶	-	(cheerful tone); yay
+欸	ei4	hey; huh?
+唷	-	(friendly tone)
+哦	-	oh, I see
+囉	-	(cheerful tone: now it’s so)
+嘛	-	(shows something is obvious)
+哈	-	ha
+哈哈	-	haha
+嗯	-	mm, yes
+唉	-	sigh
+哇	-	wow
+咦	-	huh? oh?
+老師	-	teacher
+同學	-	classmate; (how teachers call students)
+先生	-	Mr.; husband; sir
+小姐	-	Miss; young lady
+太太	-	Mrs.; wife
+東西	-	thing, stuff
+地方	-	place
+事情	-	matter, thing to deal with
+時候	-	time, moment
+時間	-	time
+問題	-	question; problem
+意思	-	meaning
+辦法	-	way, solution
+消息	-	news, message
+聯絡	-	to contact
+通知	-	to notify; notice
+注意	-	to pay attention, to be careful
+小心	-	be careful
+方便	-	convenient
+麻煩	-	trouble; may I trouble you to
+辛苦	-	hard work; thanks for your effort
+加油	-	go for it, you can do it; to fill up with gas
+恭喜	-	congratulations
+謝謝	-	thank you
+感謝	-	to thank; grateful
+抱歉	-	sorry
+打擾	-	to disturb
+請問	-	may I ask
+記得	-	to remember
+忘記	-	to forget
+覺得	jue2 de5	to think, to feel
+值得	zhi2 de5	to be worth it
+決定	-	to decide; decision
+開始	-	to start
+結束	-	to end
+參加	-	to join, to take part in
+準備	-	to prepare, to get ready
+幫忙	-	to help
+告訴	-	to tell
+介紹	-	to introduce
+布希	-	Bush (surname)
+蘇州	-	Suzhou, a city in China
+祕	-	secret
+祕密	-	secret
+死	-	to die; (extremely, as in 餓死了)
+機車	-	scooter; (slang) annoying
+手機	-	cell phone
+電話	-	phone, phone call
+貼圖	-	sticker (in a chat app)
+照片	-	photo
+影片	-	video
+網路	-	internet
+下載	xia4 zai4	to download
+上網	-	to go online
+已讀	-	read (message seen)
+運費	-	shipping fee
+折扣	-	discount
+優惠	-	special offer
+免費	-	free of charge
+發票	-	receipt (also a lottery ticket)
+統編	-	company tax number for a receipt
+悠遊卡	-	EasyCard, the card for buses, the MRT and shops
+健保	-	national health insurance
+掛號	-	to register at a clinic; registered mail
+宅配	-	home delivery
+超商	-	convenience store
+超市	-	supermarket
+騎樓	-	covered sidewalk under buildings
+巷	-	lane
+弄	nong4	to do, to make, to fiddle with; alley (in addresses)
+樓	-	floor; building
+號	-	number; date
+站	-	station; to stand
+線	-	line
+段	-	section (of a road)
+區	-	district
+路	-	road
+街	-	street
+陳	-	(surname) Chen; old; to display
+林	-	(surname) Lin; woods
+黃	-	(surname) Huang; yellow
+張	-	(surname) Chang; (counter for paper, tickets, tables)
+李	-	(surname) Li or Lee; plum
+王	-	(surname) Wang; king
+吳	-	(surname) Wu
+劉	-	(surname) Liu
+蔡	-	(surname) Tsai
+楊	-	(surname) Yang; poplar tree
+鄭	-	(surname) Cheng
+謝	-	(surname) Hsieh; to thank
+郭	-	(surname) Kuo
+洪	-	(surname) Hung; flood
+邱	-	(surname) Chiu
+廖	-	(surname) Liao
+賴	-	(surname) Lai; to rely on; LINE (slang)
+周	-	(surname) Chou; week
+徐	-	(surname) Hsu; slowly
+蘇	-	(surname) Su
+葉	-	(surname) Yeh; leaf
+莊	-	(surname) Chuang; village
+呂	-	(surname) Lu
+江	-	(surname) Chiang; river
+蕭	-	(surname) Hsiao
+羅	-	(surname) Lo; net
+高	-	(surname) Kao; tall, high
+潘	-	(surname) Pan
+簡	-	(surname) Chien; simple
+朱	-	(surname) Chu; red
+鍾	-	(surname) Chung
+彭	-	(surname) Peng
+游	-	(surname) Yu; to swim
+詹	-	(surname) Chan
+胡	-	(surname) Hu
+施	-	(surname) Shih; to carry out
+沈	shen3	(surname) Shen
+余	-	(surname) Yu
+趙	-	(surname) Chao
+盧	-	(surname) Lu
+梁	-	(surname) Liang; beam
+顏	-	(surname) Yen; color; face
+柯	-	(surname) Ko
+孫	-	(surname) Sun; grandchild
+魏	-	(surname) Wei
+翁	-	(surname) Weng; old man
+戴	-	(surname) Tai; to wear (a hat, glasses, a mask)
+范	-	(surname) Fan
+宋	-	(surname) Sung
+鄧	-	(surname) Teng
+杜	-	(surname) Tu
+傅	-	(surname) Fu
+侯	-	(surname) Hou
+曹	-	(surname) Tsao
+薛	-	(surname) Hsueh
+丁	-	(surname) Ting; small cube
+馬	-	(surname) Ma; horse
+蔣	-	(surname) Chiang
+唐	-	(surname) Tang; Tang dynasty
+藍	-	(surname) Lan; blue
+石	-	(surname) Shih; stone
+董	-	(surname) Tung
+溫	-	(surname) Wen; warm
+田	-	(surname) Tien; field
+康	-	(surname) Kang; healthy
+袁	-	(surname) Yuan
+姚	-	(surname) Yao
+龔	-	(surname) Kung
+湯	-	(surname) Tang; soup
+姜	-	(surname) Chiang
+涂	-	(surname) Tu
+塞	sai1	-
+較	jiao4	-
+彈	tan2	-
+載	zai4	-
+吐	tu4	-
+扎	zha1	-
+盛	sheng4	-
+哄	hong3	-
+撒	sa3	-
+炸	zha2	to deep-fry; to explode
+曉得	xiao3 de5	-
+人們	ren2 men5	-
+咱們	zan2 men5	-
+它們	ta1 men5	-
+牠們	ta1 men5	-
+哥們	ge1 men5	-
+孩子們	hai2 zi5 men5	-
+那邊	na4 bian1	-
+那時候	na4 shi2 hou4	-
+那是	na4 shi4	-
+穿著	chuan1 zhe5	-
+炸雞	zha2 ji1	-
+油炸	you2 zha2	-
+餛飩	hun2 tun2	wonton
+皮蛋	pi2 dan4	century egg
+珍奶	zhen1 nai3	bubble tea (short)
+切仔麵	qie1 zai3 mian4	noodle soup with blanched noodles
+擔仔麵	dan4 zai3 mian4	Tainan-style noodles with minced pork
+蛤蜊	ge2 li4	clam
+米苔目	mi3 tai2 mu4	short thick rice noodles
+鹹酥雞	xian2 su1 ji1	popcorn chicken, a night market snack
+三杯雞	san1 bei1 ji1	three-cup chicken
+炸雞排	zha2 ji1 pai2	fried chicken cutlet
+雞排	ji1 pai2	chicken cutlet
+仙草	xian1 cao3	grass jelly
+薄荷	bo4 he2	mint
+滷肉飯	lu3 rou4 fan4	braised pork rice
+滷味	lu3 wei4	braised snacks
+刈包	gua4 bao1	pork belly bun
+蚵仔煎	e2 zai3 jian1	oyster omelet. In Taiwanese, ô-á-tsian, which is how people order it.
+蚵仔麵線	e2 zai3 mian4 xian4	oyster vermicelli. People say the first part in Taiwanese, ô-á.
+大腸包小腸	da4 chang2 bao1 xiao3 chang2	sausage in a sticky rice sausage
+手搖飲	shou3 yao2 yin3	hand-shaken drink, such as bubble tea
+微糖	wei2 tang2	a little sugar (30%)
+半糖	ban4 tang2	half sugar
+無糖	wu2 tang2	no sugar
+全糖	quan2 tang2	full sugar
+去冰	qu4 bing1	no ice
+少冰	shao3 bing1	less ice
+微冰	wei2 bing1	very little ice
+加珍珠	jia1 zhen1 zhu1	with tapioca pearls
+私訊	si1 xun4	private message; to message privately
+低消	di1 xiao1	minimum charge (short for 低消費)
+表單	biao3 dan1	form to fill in
+健保卡	jian4 bao3 ka3	health insurance card
+看診	kan4 zhen3	to see patients, to see a doctor
+回診	hui2 zhen3	follow-up visit to the doctor
+敬啟	jing4 qi3	respectfully yours (ends a notice)
+會後	hui4 hou4	after the meeting
+還錢	huan2 qian2	to pay money back
+還書	huan2 shu1	to return a book
+空位	kong4 wei4	empty seat, free space
+填空	tian2 kong4	to fill in the blanks
+打結	da3 jie2	to be tangled, to knot
+占領	zhan4 ling3	to occupy
+耳塞	er3 sai1	earplug
+區公所	qu1 gong1 suo3	district office
+公車站	gong1 che1 zhan4	bus stop
+東北部	dong1 bei3 bu4	the northeast
+里長	li3 zhang3	neighborhood chief
+行長	hang2 zhang3	head of a bank
+市長	shi4 zhang3	mayor
+貓熊	mao1 xiong2	giant panda
+小路	xiao3 lu4	small road, path
+上當	shang4 dang4	to be fooled
+人參	ren2 shen1	ginseng
+奇數	ji1 shu4	odd number
+看家	kan1 jia1	to look after the house
+和好	he2 hao3	to make up after a fight
+著想	zhuo2 xiang3	to consider someone’s interests
+歹勢	dai3 shi4	sorry, excuse me (from Taiwanese, pháinn-sè)
+撇步	pie3 bu4	handy trick (from Taiwanese, phiat-pōo)
+頭家	tou2 jia1	boss, shop owner (from Taiwanese, thâu-ke)
+古早味	gu3 zao3 wei4	old-time flavor
+外送	wai4 song4	food delivery; to deliver
+外送員	wai4 song4 yuan2	delivery rider
+取貨	qu3 huo4	to pick up an order
+貨到付款	huo4 dao4 fu4 kuan3	cash on delivery
+到貨	dao4 huo4	to arrive in stock
+團購	tuan2 gou4	group buy
+代購	dai4 gou4	to buy for someone else
+加賴	jia1 lai4	to add someone on LINE (slang)
+已讀不回	yi3 du2 bu4 hui2	left on read
+追劇	zhui1 ju4	to binge-watch a show
+打卡	da3 ka3	to check in; to clock in
+網紅	wang3 hong2	internet celebrity
+直播	zhi2 bo1	live stream
+貼文	tie1 wen2	post (on social media)
+按讚	an4 zan4	to like (a post)
+讚	zan4	great; to praise
+學測	xue2 ce4	college entrance test
+補習班	bu3 xi2 ban1	cram school
+房東	fang2 dong1	landlord
+套房	tao4 fang2	studio with its own bathroom
+雅房	ya3 fang2	room with a shared bathroom
+押金	ya1 jin1	deposit
+租屋	zu1 wu1	to rent a home
+水電	shui3 dian4	water and electricity
+管理費	guan3 li3 fei4	building management fee
+倒垃圾	dao4 le4 se4	to take out the trash
+垃圾車	le4 se4 che1	garbage truck
+行天宮	xing2 tian1 gong1	Xingtian Temple in Taipei
+區間車	qu1 jian1 che1	local train
+自強號	zi4 qiang2 hao4	Tze-Chiang express train
+對號座	dui4 hao4 zuo4	reserved seat
+自由座	zi4 you2 zuo4	non-reserved seat
+轉乘	zhuan3 cheng2	to transfer
+末班車	mo4 ban1 che1	last train or bus
+機慢車	ji1 man4 che1	scooters and bicycles (on road signs)
+待轉	dai4 zhuan3	to wait for a two-stage turn
+尾牙	wei3 ya2	year-end company party
+掃墓	sao3 mu4	to sweep the family graves
+拜拜	bai4 bai4	to pray at a temple with incense; (in chat, said ㄅㄞ ㄅㄞ) bye-bye
+廟口	miao4 kou3	area in front of a temple
+土地公	tu3 di4 gong1	the Earth God
+媽祖	ma1 zu3	Mazu, goddess of the sea
+普渡	pu3 du4	Ghost Month offering
+紅包	hong2 bao1	red envelope with money
+年糕	nian2 gao1	New Year rice cake
+守歲	shou3 sui4	to stay up on New Year’s Eve
+變天	bian4 tian1	the weather changes
+梅雨	mei2 yu3	plum rain, the rainy season in May and June
+東北季風	dong1 bei3 ji4 feng1	northeast monsoon
+停班停課	ting2 ban1 ting2 ke4	work and school are canceled
+颱風假	tai2 feng1 jia4	typhoon day off
+防曬	fang2 shai4	sun protection
+口罩	kou3 zhao4	face mask
+酒精	jiu3 jing1	alcohol (for cleaning)
+量體溫	liang2 ti3 wen1	to take someone’s temperature
+健檢	jian4 jian3	health check
+藥妝店	yao4 zhuang1 dian4	drugstore
+繳費單	jiao3 fei4 dan1	bill to pay
+電費	dian4 fei4	electricity bill
+水費	shui3 fei4	water bill
+載我	zai4 wo3	to give me a ride
+塞車	sai1 che1	traffic jam
+路邊攤	lu4 bian1 tan1	street food stall
+排隊	pai2 dui4	to line up
+滿額	man3 e2	spend a certain amount
+買一送一	mai3 yi1 song4 yi1	buy one, get one free
+好想	hao3 xiang3	to really want to
+好喔	hao3 o5	okay
+是喔	shi4 o5	oh really
+沒差	mei2 cha1	makes no difference
+超好吃	chao1 hao3 chi1	super delicious
+有夠	you3 gou4	really, so
+傻眼	sha3 yan3	speechless, stunned
+崩潰	beng1 kui4	to break down
+佛系	fo2 xi4	laid-back (slang)
+厲害	li4 hai4	amazing, impressive
+無言	wu2 yan2	speechless
+差勁	cha1 jin4	poor, terrible
+骨頭	gu3 tou5	bone
+結實	jie1 shi2	sturdy, solid
+一年半載	yi1 nian2 ban4 zai3	a year or so
+朝九晚五	zhao1 jiu3 wan3 wu3	nine to five
+猜著	cai1 zhao2	to guess right
+走不了	zou3 bu4 liao3	can’t leave
+受不了	shou4 bu4 liao3	can’t stand it
+忘不了	wang4 bu4 liao3	can’t forget
+睡著	shui4 zhao2	to fall asleep
+睡不著	shui4 bu4 zhao2	can’t fall asleep
+掰掰	bai1 bai1	bye-bye
+轉帳	zhuan3 zhang4	to transfer money
+菜刀	cai4 dao1	kitchen knife
+鞋櫃	xie2 gui4	shoe cabinet
+烏克麗麗	wu1 ke4 li4 li4	ukulele
+合歡山	he2 huan1 shan1	Hehuan Mountain
+大推	da4 tui1	(slang) highly recommend
+脫單	tuo1 dan1	(slang) to stop being single
+沒話說	mei2 hua4 shuo1	excellent, nothing to complain about
+著涼	zhao2 liang2	to catch a cold
+病假	bing4 jia4	sick leave
+事假	shi4 jia4	personal leave
+好勝心	hao4 sheng4 xin1	competitive spirit
+空地	kong4 di4	empty lot, open ground
+暈車	yun1 che1	carsick
+暈船	yun1 chuan2	seasick; (slang) to fall for someone
+好的	hao3 de5	okay
+慢慢來	man4 man4 lai2	take your time
+沒空	mei2 kong4	to have no time
+免運	mian3 yun4	free shipping
+揪團	jiu1 tuan2	to get a group together
+踩雷	cai3 lei2	(slang) to have a bad experience with a product or place
+躺平	tang3 ping2	(slang) to give up trying hard
+小確幸	xiao3 que4 xing4	a small, sure happiness
+白目	bai2 mu4	(slang) clueless, annoying
+鄉民	xiang1 min2	villager; (slang) people online
+出貨	chu1 huo4	to ship an order
+載具	zai4 ju4	carrier for e-receipts; vehicle
+夯	hang1	(slang) popular, hot
+揪	jiu1	to invite people along; to grab
+雷	lei2	thunder; (slang) awful, or a spoiler
+兩個人	liang3 ge5 ren2	two people
+三個人	san1 ge5 ren2	three people
+幾個人	ji3 ge5 ren2	how many people; a few people
+這個人	zhe4 ge5 ren2	this person
+改天	gai3 tian1	another day, some other time
+國中	guo2 zhong1	junior high school
+夏	-	(surname) Hsia; summer
+歐	-	(surname) Ou; Europe
+嚴	-	(surname) Yen; strict
+韓	-	(surname) Han; Korea
+古	-	(surname) Ku; ancient
+尤	-	(surname) Yu; especially
+史	-	(surname) Shih; history
+童	-	(surname) Tung; child

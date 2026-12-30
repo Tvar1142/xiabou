@@ -1,0 +1,1429 @@
+{
+ "levels": [
+  {
+   "id": 1,
+   "en": "Zhuyin",
+   "zh": "注音符號",
+   "goal": "Learn the 37 sound symbols and five tones that unlock every word.",
+   "lessons": [
+    {
+     "id": "z1",
+     "type": "zhuyin",
+     "title": "ㄅ ㄆ ㄇ ㄈ",
+     "sub": "Lip sounds",
+     "symbols": [
+      "ㄅ",
+      "ㄆ",
+      "ㄇ",
+      "ㄈ"
+     ]
+    },
+    {
+     "id": "z2",
+     "type": "zhuyin",
+     "title": "ㄉ ㄊ ㄋ ㄌ",
+     "sub": "Tongue-tip sounds",
+     "symbols": [
+      "ㄉ",
+      "ㄊ",
+      "ㄋ",
+      "ㄌ"
+     ]
+    },
+    {
+     "id": "z3",
+     "type": "zhuyin",
+     "title": "ㄍ ㄎ ㄏ",
+     "sub": "Throat sounds",
+     "symbols": [
+      "ㄍ",
+      "ㄎ",
+      "ㄏ"
+     ]
+    },
+    {
+     "id": "z4",
+     "type": "zhuyin",
+     "title": "ㄚ ㄛ ㄜ ㄝ",
+     "sub": "Simple finals",
+     "symbols": [
+      "ㄚ",
+      "ㄛ",
+      "ㄜ",
+      "ㄝ"
+     ]
+    },
+    {
+     "id": "z5",
+     "type": "tones",
+     "title": "The five tones",
+     "sub": "Pitch changes meaning",
+     "pass": 0.65
+    },
+    {
+     "id": "z6",
+     "type": "zhuyin",
+     "title": "ㄧ ㄨ ㄩ",
+     "sub": "Medials",
+     "symbols": [
+      "ㄧ",
+      "ㄨ",
+      "ㄩ"
+     ]
+    },
+    {
+     "id": "z7",
+     "type": "blend",
+     "title": "Joining sounds",
+     "sub": "Build your first syllables",
+     "words": [
+      "馬",
+      "八",
+      "土",
+      "你",
+      "路",
+      "魚",
+      "大",
+      "哥",
+      "喝",
+      "花",
+      "我",
+      "五"
+     ]
+    },
+    {
+     "id": "z8",
+     "type": "zhuyin",
+     "title": "ㄐ ㄑ ㄒ",
+     "sub": "Smiling sounds",
+     "symbols": [
+      "ㄐ",
+      "ㄑ",
+      "ㄒ"
+     ]
+    },
+    {
+     "id": "z9",
+     "type": "zhuyin",
+     "title": "ㄓ ㄔ ㄕ ㄖ",
+     "sub": "Curled-tongue sounds",
+     "symbols": [
+      "ㄓ",
+      "ㄔ",
+      "ㄕ",
+      "ㄖ"
+     ]
+    },
+    {
+     "id": "z10",
+     "type": "zhuyin",
+     "title": "ㄗ ㄘ ㄙ",
+     "sub": "Flat-tongue sounds",
+     "symbols": [
+      "ㄗ",
+      "ㄘ",
+      "ㄙ"
+     ]
+    },
+    {
+     "id": "z11",
+     "type": "zhuyin",
+     "title": "ㄞ ㄟ ㄠ ㄡ",
+     "sub": "Gliding finals",
+     "symbols": [
+      "ㄞ",
+      "ㄟ",
+      "ㄠ",
+      "ㄡ"
+     ]
+    },
+    {
+     "id": "z12",
+     "type": "zhuyin",
+     "title": "ㄢ ㄣ ㄤ ㄥ ㄦ",
+     "sub": "Finals with n, ng and r",
+     "symbols": [
+      "ㄢ",
+      "ㄣ",
+      "ㄤ",
+      "ㄥ",
+      "ㄦ"
+     ]
+    },
+    {
+     "id": "z15",
+     "type": "joined",
+     "title": "Sounds that change",
+     "sub": "ㄧㄢ ㄧㄥ ㄨㄥ and friends"
+    },
+    {
+     "id": "z13",
+     "type": "blend",
+     "title": "Full syllables",
+     "sub": "Longer syllables, with a tone",
+     "words": [
+      "貓",
+      "狗",
+      "山",
+      "水",
+      "天",
+      "鳥",
+      "牛",
+      "花",
+      "車",
+      "書",
+      "燈",
+      "糖"
+     ]
+    },
+    {
+     "id": "z14",
+     "type": "checkpoint",
+     "title": "Zhuyin checkpoint",
+     "sub": "All 37 symbols",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "en": "First characters",
+   "zh": "基本漢字",
+   "goal": "Recognize 110 characters by shape, sound and meaning.",
+   "lessons": [
+    {
+     "id": "c1",
+     "type": "characters",
+     "title": "You and me",
+     "sub": "我 你 他 她 人",
+     "chars": [
+      "我",
+      "你",
+      "他",
+      "她",
+      "人"
+     ]
+    },
+    {
+     "id": "c2",
+     "type": "characters",
+     "title": "Sun, moon, water",
+     "sub": "日 月 水 火 山",
+     "chars": [
+      "日",
+      "月",
+      "水",
+      "火",
+      "山"
+     ]
+    },
+    {
+     "id": "k1",
+     "type": "components",
+     "title": "Building blocks 1",
+     "sub": "亻 女 口 日 氵 木 艹 心",
+     "ids": [
+      "亻",
+      "女",
+      "口",
+      "日",
+      "氵",
+      "木",
+      "艹",
+      "心"
+     ]
+    },
+    {
+     "id": "c3",
+     "type": "characters",
+     "title": "One to five",
+     "sub": "一 二 三 四 五",
+     "chars": [
+      "一",
+      "二",
+      "三",
+      "四",
+      "五"
+     ]
+    },
+    {
+     "id": "c4",
+     "type": "characters",
+     "title": "Six to ten",
+     "sub": "六 七 八 九 十",
+     "chars": [
+      "六",
+      "七",
+      "八",
+      "九",
+      "十"
+     ]
+    },
+    {
+     "id": "c5",
+     "type": "characters",
+     "title": "Size and place",
+     "sub": "大 小 上 下 中",
+     "chars": [
+      "大",
+      "小",
+      "上",
+      "下",
+      "中"
+     ]
+    },
+    {
+     "id": "c6",
+     "type": "characters",
+     "title": "Family",
+     "sub": "爸 媽 哥 姊 家",
+     "chars": [
+      "爸",
+      "媽",
+      "哥",
+      "姊",
+      "家"
+     ]
+    },
+    {
+     "id": "c7",
+     "type": "characters",
+     "title": "The body",
+     "sub": "口 手 心 頭 耳",
+     "chars": [
+      "口",
+      "手",
+      "心",
+      "頭",
+      "耳"
+     ]
+    },
+    {
+     "id": "c8",
+     "type": "characters",
+     "title": "Good and love",
+     "sub": "好 愛 很 不 是",
+     "chars": [
+      "好",
+      "愛",
+      "很",
+      "不",
+      "是"
+     ]
+    },
+    {
+     "id": "c9",
+     "type": "characters",
+     "title": "Trees and sky",
+     "sub": "木 土 天 雨 花",
+     "chars": [
+      "木",
+      "土",
+      "天",
+      "雨",
+      "花"
+     ]
+    },
+    {
+     "id": "k2",
+     "type": "components",
+     "title": "Building blocks 2",
+     "sub": "宀 囗 言 飠 貝 金 辶 門",
+     "ids": [
+      "宀",
+      "囗",
+      "言",
+      "飠",
+      "貝",
+      "金",
+      "辶",
+      "門"
+     ]
+    },
+    {
+     "id": "c10",
+     "type": "characters",
+     "title": "Eating",
+     "sub": "吃 喝 飯 茶 肉",
+     "chars": [
+      "吃",
+      "喝",
+      "飯",
+      "茶",
+      "肉"
+     ]
+    },
+    {
+     "id": "c11",
+     "type": "characters",
+     "title": "Animals",
+     "sub": "貓 狗 魚 鳥 牛",
+     "chars": [
+      "貓",
+      "狗",
+      "魚",
+      "鳥",
+      "牛"
+     ]
+    },
+    {
+     "id": "c12",
+     "type": "characters",
+     "title": "Days and years",
+     "sub": "今 明 年 早 晚",
+     "chars": [
+      "今",
+      "明",
+      "年",
+      "早",
+      "晚"
+     ]
+    },
+    {
+     "id": "c13",
+     "type": "characters",
+     "title": "Coming and going",
+     "sub": "來 去 走 回 車",
+     "chars": [
+      "來",
+      "去",
+      "走",
+      "回",
+      "車"
+     ]
+    },
+    {
+     "id": "c14",
+     "type": "characters",
+     "title": "Having and being",
+     "sub": "有 沒 的 在 這",
+     "chars": [
+      "有",
+      "沒",
+      "的",
+      "在",
+      "這"
+     ]
+    },
+    {
+     "id": "c15",
+     "type": "characters",
+     "title": "Senses and speech",
+     "sub": "看 聽 說 讀 寫",
+     "chars": [
+      "看",
+      "聽",
+      "說",
+      "讀",
+      "寫"
+     ]
+    },
+    {
+     "id": "k3",
+     "type": "components",
+     "title": "Building blocks 3",
+     "sub": "雨 火 耳 目 子 糸 犭 土",
+     "ids": [
+      "雨",
+      "火",
+      "耳",
+      "目",
+      "子",
+      "糸",
+      "犭",
+      "土"
+     ]
+    },
+    {
+     "id": "c16",
+     "type": "characters",
+     "title": "Question words",
+     "sub": "嗎 什 麼 誰 哪",
+     "chars": [
+      "嗎",
+      "什",
+      "麼",
+      "誰",
+      "哪"
+     ]
+    },
+    {
+     "id": "c17",
+     "type": "characters",
+     "title": "Learning",
+     "sub": "學 生 書 字 文",
+     "chars": [
+      "學",
+      "生",
+      "書",
+      "字",
+      "文"
+     ]
+    },
+    {
+     "id": "c18",
+     "type": "characters",
+     "title": "Out in Taiwan",
+     "sub": "國 台 北 路 店",
+     "chars": [
+      "國",
+      "台",
+      "北",
+      "路",
+      "店"
+     ]
+    },
+    {
+     "id": "c19",
+     "type": "characters",
+     "title": "Buying and selling",
+     "sub": "買 賣 錢 多 少",
+     "chars": [
+      "買",
+      "賣",
+      "錢",
+      "多",
+      "少"
+     ]
+    },
+    {
+     "id": "c20",
+     "type": "characters",
+     "title": "Colors and heat",
+     "sub": "白 黑 紅 冷 熱",
+     "chars": [
+      "白",
+      "黑",
+      "紅",
+      "冷",
+      "熱"
+     ]
+    },
+    {
+     "id": "c21",
+     "type": "characters",
+     "title": "Wanting",
+     "sub": "想 要 會 們 個",
+     "chars": [
+      "想",
+      "要",
+      "會",
+      "們",
+      "個"
+     ]
+    },
+    {
+     "id": "c22",
+     "type": "characters",
+     "title": "Phone and door",
+     "sub": "了 電 話 門 開",
+     "chars": [
+      "了",
+      "電",
+      "話",
+      "門",
+      "開"
+     ]
+    },
+    {
+     "id": "c23",
+     "type": "checkpoint",
+     "title": "Character checkpoint",
+     "sub": "Everything so far",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "en": "Everyday words",
+   "zh": "生活詞彙",
+   "goal": "Learn the words you meet every day, topic by topic.",
+   "lessons": [
+    {
+     "id": "g-measure",
+     "type": "grammar",
+     "title": "Counting things: measure words",
+     "sub": "Number, then measure word, then the thing.",
+     "note": "measure"
+    },
+    {
+     "id": "w-numbers-1",
+     "type": "words",
+     "title": "Numbers and counting 1",
+     "sub": "零、兩、一百、一千",
+     "category": "numbers",
+     "words": [
+      "零",
+      "兩",
+      "一百",
+      "一千",
+      "一萬"
+     ]
+    },
+    {
+     "id": "w-numbers-2",
+     "type": "words",
+     "title": "Numbers and counting 2",
+     "sub": "一半、第一、幾、數字",
+     "category": "numbers",
+     "words": [
+      "一半",
+      "第一",
+      "幾",
+      "數字",
+      "號碼"
+     ]
+    },
+    {
+     "id": "w-colors-1",
+     "type": "words",
+     "title": "Colors 1",
+     "sub": "顏色、紅色、黃色、藍色",
+     "category": "colors",
+     "words": [
+      "顏色",
+      "紅色",
+      "黃色",
+      "藍色",
+      "綠色",
+      "白色"
+     ]
+    },
+    {
+     "id": "w-colors-2",
+     "type": "words",
+     "title": "Colors 2",
+     "sub": "黑色、橘色、紫色、粉紅色",
+     "category": "colors",
+     "words": [
+      "黑色",
+      "橘色",
+      "紫色",
+      "粉紅色",
+      "咖啡色",
+      "灰色"
+     ]
+    },
+    {
+     "id": "w-family-1",
+     "type": "words",
+     "title": "Family members 1",
+     "sub": "爸爸、媽媽、哥哥、姊姊",
+     "category": "family",
+     "words": [
+      "爸爸",
+      "媽媽",
+      "哥哥",
+      "姊姊",
+      "弟弟"
+     ]
+    },
+    {
+     "id": "w-family-2",
+     "type": "words",
+     "title": "Family members 2",
+     "sub": "妹妹、阿公、阿嬤、兒子",
+     "category": "family",
+     "words": [
+      "妹妹",
+      "阿公",
+      "阿嬤",
+      "兒子"
+     ]
+    },
+    {
+     "id": "w-family-3",
+     "type": "words",
+     "title": "Family members 3",
+     "sub": "女兒、先生、太太、家人",
+     "category": "family",
+     "words": [
+      "女兒",
+      "先生",
+      "太太",
+      "家人"
+     ]
+    },
+    {
+     "id": "w-animals-1",
+     "type": "words",
+     "title": "Animals 1",
+     "sub": "貓、狗、鳥、魚",
+     "category": "animals",
+     "words": [
+      "貓",
+      "狗",
+      "鳥",
+      "魚",
+      "豬",
+      "牛"
+     ]
+    },
+    {
+     "id": "w-animals-2",
+     "type": "words",
+     "title": "Animals 2",
+     "sub": "雞、兔子、老虎、猴子",
+     "category": "animals",
+     "words": [
+      "雞",
+      "兔子",
+      "老虎",
+      "猴子",
+      "熊",
+      "大象"
+     ]
+    },
+    {
+     "id": "w-food-1",
+     "type": "words",
+     "title": "Food and drinks 1",
+     "sub": "水、茶、咖啡、牛奶",
+     "category": "food",
+     "words": [
+      "水",
+      "茶",
+      "咖啡",
+      "牛奶",
+      "珍珠奶茶"
+     ]
+    },
+    {
+     "id": "w-food-2",
+     "type": "words",
+     "title": "Food and drinks 2",
+     "sub": "豆漿、飯、麵、麵包",
+     "category": "food",
+     "words": [
+      "豆漿",
+      "飯",
+      "麵",
+      "麵包",
+      "蛋"
+     ]
+    },
+    {
+     "id": "w-food-3",
+     "type": "words",
+     "title": "Food and drinks 3",
+     "sub": "肉、青菜、水果、便當",
+     "category": "food",
+     "words": [
+      "肉",
+      "青菜",
+      "水果",
+      "便當",
+      "湯"
+     ]
+    },
+    {
+     "id": "w-household-1",
+     "type": "words",
+     "title": "Household objects 1",
+     "sub": "桌子、椅子、床、門",
+     "category": "household",
+     "words": [
+      "桌子",
+      "椅子",
+      "床",
+      "門",
+      "窗戶"
+     ]
+    },
+    {
+     "id": "w-household-2",
+     "type": "words",
+     "title": "Household objects 2",
+     "sub": "燈、電視、冰箱、冷氣",
+     "category": "household",
+     "words": [
+      "燈",
+      "電視",
+      "冰箱",
+      "冷氣"
+     ]
+    },
+    {
+     "id": "w-household-3",
+     "type": "words",
+     "title": "Household objects 3",
+     "sub": "杯子、筷子、鑰匙、衛生紙",
+     "category": "household",
+     "words": [
+      "杯子",
+      "筷子",
+      "鑰匙",
+      "衛生紙"
+     ]
+    },
+    {
+     "id": "w-days-1",
+     "type": "words",
+     "title": "Today and tomorrow",
+     "sub": "今天、昨天、明天、週末",
+     "category": "days",
+     "words": [
+      "今天",
+      "昨天",
+      "明天",
+      "週末",
+      "今年",
+      "生日"
+     ]
+    },
+    {
+     "id": "w-days-2",
+     "type": "words",
+     "title": "Days of the week",
+     "sub": "星期一、星期二、星期三、星期四",
+     "category": "days",
+     "words": [
+      "星期一",
+      "星期二",
+      "星期三",
+      "星期四",
+      "星期五",
+      "星期六",
+      "星期天"
+     ]
+    },
+    {
+     "id": "w-days-3",
+     "type": "words",
+     "title": "January to June",
+     "sub": "一月、二月、三月、四月",
+     "category": "days",
+     "words": [
+      "一月",
+      "二月",
+      "三月",
+      "四月",
+      "五月",
+      "六月"
+     ]
+    },
+    {
+     "id": "w-days-4",
+     "type": "words",
+     "title": "July to December",
+     "sub": "七月、八月、九月、十月",
+     "category": "days",
+     "words": [
+      "七月",
+      "八月",
+      "九月",
+      "十月",
+      "十一月",
+      "十二月"
+     ]
+    },
+    {
+     "id": "w-time-1",
+     "type": "words",
+     "title": "Time 1",
+     "sub": "現在、早上、中午、下午",
+     "category": "time",
+     "words": [
+      "現在",
+      "早上",
+      "中午",
+      "下午",
+      "晚上",
+      "點"
+     ]
+    },
+    {
+     "id": "w-time-2",
+     "type": "words",
+     "title": "Time 2",
+     "sub": "分鐘、小時、半、每天",
+     "category": "time",
+     "words": [
+      "分鐘",
+      "小時",
+      "半",
+      "每天",
+      "等一下",
+      "常常"
+     ]
+    },
+    {
+     "id": "w-weather-1",
+     "type": "words",
+     "title": "Weather 1",
+     "sub": "天氣、太陽、下雨、風",
+     "category": "weather",
+     "words": [
+      "天氣",
+      "太陽",
+      "下雨",
+      "風",
+      "颱風",
+      "雲"
+     ]
+    },
+    {
+     "id": "w-weather-2",
+     "type": "words",
+     "title": "Weather 2",
+     "sub": "熱、冷、涼快、夏天",
+     "category": "weather",
+     "words": [
+      "熱",
+      "冷",
+      "涼快",
+      "夏天",
+      "冬天"
+     ]
+    },
+    {
+     "id": "w-transport-1",
+     "type": "words",
+     "title": "Transportation 1",
+     "sub": "捷運、公車、火車、高鐵",
+     "category": "transport",
+     "words": [
+      "捷運",
+      "公車",
+      "火車",
+      "高鐵",
+      "計程車",
+      "機車"
+     ]
+    },
+    {
+     "id": "w-transport-2",
+     "type": "words",
+     "title": "Transportation 2",
+     "sub": "腳踏車、飛機、船、車站",
+     "category": "transport",
+     "words": [
+      "腳踏車",
+      "飛機",
+      "船",
+      "車站",
+      "票"
+     ]
+    },
+    {
+     "id": "w-body-1",
+     "type": "words",
+     "title": "Body parts 1",
+     "sub": "頭、臉、眼睛、耳朵",
+     "category": "body",
+     "words": [
+      "頭",
+      "臉",
+      "眼睛",
+      "耳朵",
+      "鼻子",
+      "嘴巴"
+     ]
+    },
+    {
+     "id": "w-body-2",
+     "type": "words",
+     "title": "Body parts 2",
+     "sub": "牙齒、手、腳、肚子",
+     "category": "body",
+     "words": [
+      "牙齒",
+      "手",
+      "腳",
+      "肚子",
+      "頭髮"
+     ]
+    },
+    {
+     "id": "w-verbs-1",
+     "type": "words",
+     "title": "Common verbs 1",
+     "sub": "喜歡、睡覺、起床、上班",
+     "category": "verbs",
+     "words": [
+      "喜歡",
+      "睡覺",
+      "起床",
+      "上班",
+      "下班"
+     ]
+    },
+    {
+     "id": "w-verbs-2",
+     "type": "words",
+     "title": "Common verbs 2",
+     "sub": "回家、走路、工作、洗澡",
+     "category": "verbs",
+     "words": [
+      "回家",
+      "走路",
+      "工作",
+      "洗澡",
+      "等"
+     ]
+    },
+    {
+     "id": "w-verbs-3",
+     "type": "words",
+     "title": "Common verbs 3",
+     "sub": "找、問、幫忙、知道",
+     "category": "verbs",
+     "words": [
+      "找",
+      "問",
+      "幫忙",
+      "知道",
+      "做"
+     ]
+    },
+    {
+     "id": "w-adjectives-1",
+     "type": "words",
+     "title": "Common adjectives 1",
+     "sub": "新、舊、高、長",
+     "category": "adjectives",
+     "words": [
+      "新",
+      "舊",
+      "高",
+      "長",
+      "短"
+     ]
+    },
+    {
+     "id": "w-adjectives-2",
+     "type": "words",
+     "title": "Common adjectives 2",
+     "sub": "快、慢、好吃、好喝",
+     "category": "adjectives",
+     "words": [
+      "快",
+      "慢",
+      "好吃",
+      "好喝",
+      "漂亮"
+     ]
+    },
+    {
+     "id": "w-adjectives-3",
+     "type": "words",
+     "title": "Common adjectives 3",
+     "sub": "可愛、便宜、貴、遠",
+     "category": "adjectives",
+     "words": [
+      "可愛",
+      "便宜",
+      "貴",
+      "遠",
+      "近"
+     ]
+    },
+    {
+     "id": "w-emotions-1",
+     "type": "words",
+     "title": "Emotions and feelings 1",
+     "sub": "開心、難過、生氣、累",
+     "category": "emotions",
+     "words": [
+      "開心",
+      "難過",
+      "生氣",
+      "累",
+      "餓",
+      "飽"
+     ]
+    },
+    {
+     "id": "w-emotions-2",
+     "type": "words",
+     "title": "Emotions and feelings 2",
+     "sub": "渴、害怕、緊張、無聊",
+     "category": "emotions",
+     "words": [
+      "渴",
+      "害怕",
+      "緊張",
+      "無聊",
+      "舒服"
+     ]
+    },
+    {
+     "id": "w-places-1",
+     "type": "words",
+     "title": "Places and directions 1",
+     "sub": "學校、公司、醫院、銀行",
+     "category": "places",
+     "words": [
+      "學校",
+      "公司",
+      "醫院",
+      "銀行",
+      "便利商店"
+     ]
+    },
+    {
+     "id": "w-places-2",
+     "type": "words",
+     "title": "Places and directions 2",
+     "sub": "夜市、公園、廁所、餐廳",
+     "category": "places",
+     "words": [
+      "夜市",
+      "公園",
+      "廁所",
+      "餐廳",
+      "前面"
+     ]
+    },
+    {
+     "id": "w-places-3",
+     "type": "words",
+     "title": "Places and directions 3",
+     "sub": "後面、左邊、右邊、旁邊",
+     "category": "places",
+     "words": [
+      "後面",
+      "左邊",
+      "右邊",
+      "旁邊"
+     ]
+    },
+    {
+     "id": "w-check",
+     "type": "checkpoint",
+     "title": "Vocabulary checkpoint",
+     "sub": "A mix of every topic",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "en": "Simple phrases",
+   "zh": "簡單句",
+   "goal": "Say and read the phrases Taiwan runs on, and see how they are built.",
+   "lessons": [
+    {
+     "id": "p-greetings",
+     "type": "phrases",
+     "title": "Greetings",
+     "sub": "打招呼",
+     "group": "greetings"
+    },
+    {
+     "id": "g-order",
+     "type": "grammar",
+     "title": "Word order",
+     "sub": "Who, when, where, action, thing.",
+     "note": "order"
+    },
+    {
+     "id": "p-polite",
+     "type": "phrases",
+     "title": "Being polite",
+     "sub": "禮貌",
+     "group": "polite"
+    },
+    {
+     "id": "g-questions",
+     "type": "grammar",
+     "title": "Asking questions",
+     "sub": "Add 嗎, or put a question word where the answer goes.",
+     "note": "questions"
+    },
+    {
+     "id": "p-about-me",
+     "type": "phrases",
+     "title": "Talking about yourself",
+     "sub": "說自己",
+     "group": "about-me"
+    },
+    {
+     "id": "g-negation",
+     "type": "grammar",
+     "title": "Saying no: 不 and 沒",
+     "sub": "不 for now, habits and the future. 沒 for the past, and always with 有.",
+     "note": "negation"
+    },
+    {
+     "id": "p-questions",
+     "type": "phrases",
+     "title": "Asking questions",
+     "sub": "問問題",
+     "group": "questions"
+    },
+    {
+     "id": "p-eating-out",
+     "type": "phrases",
+     "title": "Eating and shopping",
+     "sub": "吃飯買東西",
+     "group": "eating-out"
+    },
+    {
+     "id": "g-de",
+     "type": "grammar",
+     "title": "Linking with 的",
+     "sub": "的 joins an owner or a description to a thing.",
+     "note": "de"
+    },
+    {
+     "id": "p-everyday",
+     "type": "phrases",
+     "title": "Everyday phrases",
+     "sub": "每天都會用",
+     "group": "everyday"
+    },
+    {
+     "id": "g-particles",
+     "type": "grammar",
+     "title": "Little endings: 了 吧 呢 喔",
+     "sub": "One small sound at the end sets the mood of the sentence.",
+     "note": "particles"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "en": "Full sentences",
+   "zh": "完整句子",
+   "goal": "Read, build and complete whole sentences.",
+   "lessons": [
+    {
+     "id": "s-plans",
+     "type": "sentences",
+     "title": "Plans and habits",
+     "sub": "今天和明天",
+     "group": "plans"
+    },
+    {
+     "id": "s-small-talk",
+     "type": "sentences",
+     "title": "Small talk",
+     "sub": "聊天",
+     "group": "small-talk"
+    },
+    {
+     "id": "g-small",
+     "type": "grammar",
+     "title": "Before, after, ever, than",
+     "sub": "先, 過, 比, 以前 and 以後.",
+     "note": "small"
+    },
+    {
+     "id": "s-getting-by",
+     "type": "sentences",
+     "title": "Getting by",
+     "sub": "生活",
+     "group": "getting-by"
+    },
+    {
+     "id": "g-linking",
+     "type": "grammar",
+     "title": "Joining two ideas",
+     "sub": "Because, if, although: Chinese likes them in pairs.",
+     "note": "linking"
+    },
+    {
+     "id": "s-longer",
+     "type": "sentences",
+     "title": "Longer sentences",
+     "sub": "長一點",
+     "group": "longer"
+    },
+    {
+     "id": "s-real-life",
+     "type": "sentences",
+     "title": "Real life",
+     "sub": "真的會用到",
+     "group": "real-life"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "en": "Conversations",
+   "zh": "日常對話",
+   "goal": "Follow real exchanges, line by line.",
+   "lessons": [
+    {
+     "id": "d-intro",
+     "type": "conversation",
+     "title": "Introducing yourself",
+     "sub": "自我介紹",
+     "ref": "intro"
+    },
+    {
+     "id": "d-breakfast",
+     "type": "conversation",
+     "title": "At the breakfast shop",
+     "sub": "早餐店",
+     "ref": "breakfast"
+    },
+    {
+     "id": "d-convenience",
+     "type": "conversation",
+     "title": "At the convenience store",
+     "sub": "便利商店",
+     "ref": "convenience"
+    },
+    {
+     "id": "d-night-market",
+     "type": "conversation",
+     "title": "At the night market",
+     "sub": "夜市",
+     "ref": "night-market"
+    },
+    {
+     "id": "d-mrt",
+     "type": "conversation",
+     "title": "Taking the MRT",
+     "sub": "坐捷運",
+     "ref": "mrt"
+    },
+    {
+     "id": "d-directions",
+     "type": "conversation",
+     "title": "Asking for directions",
+     "sub": "問路",
+     "ref": "directions"
+    },
+    {
+     "id": "d-family-visit",
+     "type": "conversation",
+     "title": "Visiting family",
+     "sub": "去阿嬤家",
+     "ref": "family-visit"
+    },
+    {
+     "id": "d-bubble-tea",
+     "type": "conversation",
+     "title": "Ordering bubble tea",
+     "sub": "買珍珠奶茶",
+     "ref": "bubble-tea"
+    },
+    {
+     "id": "d-plans",
+     "type": "conversation",
+     "title": "Making plans with friends",
+     "sub": "約朋友",
+     "ref": "plans"
+    },
+    {
+     "id": "d-texting",
+     "type": "conversation",
+     "title": "Reading text messages",
+     "sub": "傳訊息",
+     "ref": "texting"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "en": "Guided reading",
+   "zh": "引導閱讀",
+   "goal": "Read short passages. Tap any word for help.",
+   "lessons": [
+    {
+     "id": "r-my-cat",
+     "type": "reading",
+     "title": "My cat",
+     "sub": "我的貓",
+     "ref": "my-cat"
+    },
+    {
+     "id": "r-morning",
+     "type": "reading",
+     "title": "My morning",
+     "sub": "我的早上",
+     "ref": "morning"
+    },
+    {
+     "id": "r-signs",
+     "type": "reading",
+     "title": "Signs on the street",
+     "sub": "街上的標誌",
+     "ref": "signs"
+    },
+    {
+     "id": "r-menu",
+     "type": "reading",
+     "title": "A small eatery’s menu",
+     "sub": "小吃店菜單",
+     "ref": "menu"
+    },
+    {
+     "id": "r-dinner-chat",
+     "type": "reading",
+     "title": "What’s for dinner?",
+     "sub": "晚上吃什麼？",
+     "ref": "dinner-chat"
+    },
+    {
+     "id": "r-rainy-diary",
+     "type": "reading",
+     "title": "Diary: a rainy day",
+     "sub": "日記：下雨天",
+     "ref": "rainy-diary"
+    },
+    {
+     "id": "r-umbrella",
+     "type": "reading",
+     "title": "One umbrella",
+     "sub": "一把傘",
+     "ref": "umbrella"
+    },
+    {
+     "id": "r-garbage-truck",
+     "type": "reading",
+     "title": "The musical garbage truck",
+     "sub": "垃圾車來了",
+     "ref": "garbage-truck"
+    },
+    {
+     "id": "r-mid-autumn",
+     "type": "reading",
+     "title": "Mid-Autumn Festival",
+     "sub": "中秋節",
+     "ref": "mid-autumn"
+    },
+    {
+     "id": "r-news-weather",
+     "type": "reading",
+     "title": "News: a typhoon is coming",
+     "sub": "新聞：颱風要來了",
+     "ref": "news-weather"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "en": "On your own",
+   "zh": "獨立閱讀",
+   "goal": "Read longer texts in characters only.",
+   "lessons": [
+    {
+     "id": "r-first-night-market",
+     "type": "reading",
+     "title": "The first night market",
+     "sub": "第一次去夜市",
+     "ref": "first-night-market"
+    },
+    {
+     "id": "r-water-notice",
+     "type": "reading",
+     "title": "A notice in the elevator",
+     "sub": "停水通知",
+     "ref": "water-notice"
+    },
+    {
+     "id": "r-little-steps",
+     "type": "reading",
+     "title": "Little steps",
+     "sub": "小步",
+     "ref": "little-steps"
+    }
+   ]
+  }
+ ]
+}

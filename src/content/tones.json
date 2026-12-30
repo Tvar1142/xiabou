@@ -1,0 +1,7 @@
+[
+  {"n":1,"name":"First tone","zh":"第一聲","mark":"","shown":"no mark","shape":"High and level","feel":"Hold one high note, like singing “laaa”.","ex":"媽","place":"No mark is written. If you see a bare syllable, it is first tone.","contour":[[0,5],[100,5]]},
+  {"n":2,"name":"Second tone","zh":"第二聲","mark":"ˊ","shown":"ˊ","shape":"Rising","feel":"Go up, as in “Huh? What?”","ex":"麻","place":"Written to the right of the last symbol, slightly above it.","contour":[[0,3],[100,5]]},
+  {"n":3,"name":"Third tone","zh":"第三聲","mark":"ˇ","shown":"ˇ","shape":"Low, dipping","feel":"Drop low and stay there. It rises only when you pause after it.","ex":"馬","place":"Written to the right of the last symbol, slightly above it.","contour":[[0,2],[45,1],[70,1],[100,3]]},
+  {"n":4,"name":"Fourth tone","zh":"第四聲","mark":"ˋ","shown":"ˋ","shape":"Falling","feel":"Drop fast and firm, like “Stop!”","ex":"罵","place":"Written to the right of the last symbol, slightly above it.","contour":[[0,5],[100,1]]},
+  {"n":5,"name":"Neutral tone","zh":"輕聲","mark":"˙","shown":"˙","shape":"Short and light","feel":"No tone of its own. Say it quickly and softly after the syllable before it.","ex":"嗎","place":"A dot written on top of the syllable, before the first symbol.","contour":[[35,3],[60,2.6]]}
+]

@@ -1,0 +1,456 @@
+{
+ "還": [
+  {
+   "py": "hai2",
+   "en": "still; also"
+  },
+  {
+   "py": "huan2",
+   "en": "to give back, to return"
+  }
+ ],
+ "長": [
+  {
+   "py": "chang2",
+   "en": "long"
+  },
+  {
+   "py": "zhang3",
+   "en": "to grow; head, chief"
+  }
+ ],
+ "教": [
+  {
+   "py": "jiao1",
+   "en": "to teach"
+  },
+  {
+   "py": "jiao4",
+   "en": "(in words such as 教室, classroom)"
+  }
+ ],
+ "地": [
+  {
+   "py": "di4",
+   "en": "ground, land"
+  },
+  {
+   "py": "de5",
+   "en": "(turns a description into “-ly”)"
+  }
+ ],
+ "得": [
+  {
+   "py": "de5",
+   "en": "(links an action to how it goes)"
+  },
+  {
+   "py": "dei3",
+   "en": "must, have to"
+  },
+  {
+   "py": "de2",
+   "en": "to get, to win"
+  }
+ ],
+ "著": [
+  {
+   "py": "zhe5",
+   "en": "(shows something is going on)"
+  },
+  {
+   "py": "zhao2",
+   "en": "(shows an action works: 睡著, asleep)"
+  }
+ ],
+ "空": [
+  {
+   "py": "kong1",
+   "en": "empty; sky"
+  },
+  {
+   "py": "kong4",
+   "en": "free time; vacant"
+  }
+ ],
+ "中": [
+  {
+   "py": "zhong1",
+   "en": "middle, in"
+  },
+  {
+   "py": "zhong4",
+   "en": "to hit; to win (a prize)"
+  }
+ ],
+ "種": [
+  {
+   "py": "zhong3",
+   "en": "kind, type"
+  },
+  {
+   "py": "zhong4",
+   "en": "to plant, to grow"
+  }
+ ],
+ "數": [
+  {
+   "py": "shu4",
+   "en": "number"
+  },
+  {
+   "py": "shu3",
+   "en": "to count"
+  }
+ ],
+ "切": [
+  {
+   "py": "qie1",
+   "en": "to cut"
+  },
+  {
+   "py": "qie4",
+   "en": "(in words such as 一切, everything)"
+  }
+ ],
+ "塞": [
+  {
+   "py": "sai1",
+   "en": "to stuff; to be jammed"
+  }
+ ],
+ "處": [
+  {
+   "py": "chu4",
+   "en": "place; point"
+  },
+  {
+   "py": "chu3",
+   "en": "to get along; to deal with"
+  }
+ ],
+ "了": [
+  {
+   "py": "le5",
+   "en": "(shows a change or a finished action)"
+  },
+  {
+   "py": "liao3",
+   "en": "to finish; (can manage: 吃不了)"
+  }
+ ],
+ "為": [
+  {
+   "py": "wei2",
+   "en": "to be, to act as"
+  },
+  {
+   "py": "wei4",
+   "en": "for"
+  }
+ ],
+ "行": [
+  {
+   "py": "xing2",
+   "en": "okay; to go"
+  },
+  {
+   "py": "hang2",
+   "en": "row, line (of text); trade"
+  }
+ ],
+ "彈": [
+  {
+   "py": "tan2",
+   "en": "to play (piano, guitar)"
+  },
+  {
+   "py": "dan4",
+   "en": "bullet, ball"
+  }
+ ],
+ "量": [
+  {
+   "py": "liang4",
+   "en": "amount"
+  },
+  {
+   "py": "liang2",
+   "en": "to measure"
+  }
+ ],
+ "載": [
+  {
+   "py": "zai4",
+   "en": "to carry, to give a ride"
+  },
+  {
+   "py": "zai3",
+   "en": "to record; year"
+  }
+ ],
+ "吐": [
+  {
+   "py": "tu4",
+   "en": "to vomit"
+  },
+  {
+   "py": "tu3",
+   "en": "to spit out"
+  }
+ ],
+ "扎": [
+  {
+   "py": "zha1",
+   "en": "to prick"
+  }
+ ],
+ "盛": [
+  {
+   "py": "sheng4",
+   "en": "flourishing, grand"
+  },
+  {
+   "py": "cheng2",
+   "en": "to ladle, to dish up"
+  }
+ ],
+ "撒": [
+  {
+   "py": "sa3",
+   "en": "to sprinkle, to scatter"
+  },
+  {
+   "py": "sa1",
+   "en": "to let go"
+  }
+ ],
+ "哄": [
+  {
+   "py": "hong3",
+   "en": "to soothe, to coax"
+  }
+ ],
+ "好": [
+  {
+   "py": "hao3",
+   "en": "good, okay; very"
+  },
+  {
+   "py": "hao4",
+   "en": "to be fond of"
+  }
+ ],
+ "少": [
+  {
+   "py": "shao3",
+   "en": "few, little"
+  },
+  {
+   "py": "shao4",
+   "en": "young"
+  }
+ ],
+ "都": [
+  {
+   "py": "dou1",
+   "en": "all, both"
+  },
+  {
+   "py": "du1",
+   "en": "capital, big city"
+  }
+ ],
+ "覺": [
+  {
+   "py": "jue2",
+   "en": "to feel"
+  },
+  {
+   "py": "jiao4",
+   "en": "sleep (睡覺)"
+  }
+ ],
+ "樂": [
+  {
+   "py": "le4",
+   "en": "happy"
+  },
+  {
+   "py": "yue4",
+   "en": "music"
+  }
+ ],
+ "重": [
+  {
+   "py": "zhong4",
+   "en": "heavy; important"
+  },
+  {
+   "py": "chong2",
+   "en": "again"
+  }
+ ],
+ "相": [
+  {
+   "py": "xiang1",
+   "en": "each other"
+  },
+  {
+   "py": "xiang4",
+   "en": "photo; looks"
+  }
+ ],
+ "分": [
+  {
+   "py": "fen1",
+   "en": "minute; to divide; point"
+  },
+  {
+   "py": "fen4",
+   "en": "part, share"
+  }
+ ],
+ "乾": [
+  {
+   "py": "gan1",
+   "en": "dry"
+  }
+ ],
+ "便": [
+  {
+   "py": "bian4",
+   "en": "convenient"
+  },
+  {
+   "py": "pian2",
+   "en": "(in 便宜, cheap)"
+  }
+ ],
+ "會": [
+  {
+   "py": "hui4",
+   "en": "can, will; meeting"
+  },
+  {
+   "py": "kuai4",
+   "en": "(in 會計, accounting)"
+  }
+ ],
+ "倒": [
+  {
+   "py": "dao4",
+   "en": "to pour; upside down"
+  },
+  {
+   "py": "dao3",
+   "en": "to fall over"
+  }
+ ],
+ "假": [
+  {
+   "py": "jia4",
+   "en": "holiday"
+  },
+  {
+   "py": "jia3",
+   "en": "fake"
+  }
+ ],
+ "看": [
+  {
+   "py": "kan4",
+   "en": "to look, to watch"
+  },
+  {
+   "py": "kan1",
+   "en": "to look after"
+  }
+ ],
+ "和": [
+  {
+   "py": "han4",
+   "en": "and, with (Taiwan’s dictionary reading)"
+  },
+  {
+   "py": "he2",
+   "en": "and, with; peace"
+  }
+ ],
+ "上": [
+  {
+   "py": "shang4",
+   "en": "up, on; to get on"
+  }
+ ],
+ "炸": [
+  {
+   "py": "zha2",
+   "en": "to deep-fry"
+  },
+  {
+   "py": "zha4",
+   "en": "to explode"
+  }
+ ],
+ "差": [
+  {
+   "py": "cha1",
+   "en": "difference; to lack; poor"
+  },
+  {
+   "py": "chai1",
+   "en": "to send on an errand (出差, business trip)"
+  }
+ ],
+ "朝": [
+  {
+   "py": "chao2",
+   "en": "toward; dynasty"
+  },
+  {
+   "py": "zhao1",
+   "en": "morning"
+  }
+ ],
+ "曾": [
+  {
+   "py": "ceng2",
+   "en": "once, before"
+  },
+  {
+   "py": "zeng1",
+   "en": "(surname) Tseng"
+  }
+ ],
+ "應": [
+  {
+   "py": "ying1",
+   "en": "should"
+  },
+  {
+   "py": "ying4",
+   "en": "to answer, to respond"
+  }
+ ],
+ "轉": [
+  {
+   "py": "zhuan3",
+   "en": "to turn; to transfer"
+  },
+  {
+   "py": "zhuan4",
+   "en": "to spin"
+  }
+ ],
+ "傳": [
+  {
+   "py": "chuan2",
+   "en": "to pass on, to send"
+  },
+  {
+   "py": "zhuan4",
+   "en": "biography"
+  }
+ ]
+}

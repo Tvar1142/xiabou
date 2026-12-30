@@ -1,0 +1,291 @@
+[
+ {
+  "id": "plans",
+  "en": "Plans and habits",
+  "zh": "今天和明天",
+  "sentences": [
+   {
+    "zh": "我 今天 想 喝 珍珠奶茶。",
+    "en": "I want to drink bubble tea today.",
+    "alt": [
+     "今天 我 想 喝 珍珠奶茶"
+    ]
+   },
+   {
+    "zh": "明天 我們 要 去 台北。",
+    "en": "Tomorrow we are going to Taipei.",
+    "alt": [
+     "我們 明天 要 去 台北"
+    ],
+    "gloss": {
+     "要": "will"
+    }
+   },
+   {
+    "zh": "我 的 貓 在 椅子 上 睡覺。",
+    "en": "My cat is sleeping on the chair.",
+    "gloss": {
+     "在": "at",
+     "上": "on",
+     "的": "’s"
+    }
+   },
+   {
+    "zh": "她 每天 坐 捷運 上班。",
+    "en": "She takes the MRT to work every day.",
+    "alt": [
+     "每天 她 坐 捷運 上班",
+     "她 上班 每天 坐 捷運"
+    ],
+    "gloss": {
+     "坐": "to take, ride"
+    }
+   },
+   {
+    "zh": "你 要不要 一起 去？",
+    "en": "Do you want to go together?"
+   },
+   {
+    "zh": "我 爸爸 喜歡 喝 茶。",
+    "en": "My dad likes to drink tea."
+   }
+  ]
+ },
+ {
+  "id": "small-talk",
+  "en": "Small talk",
+  "zh": "聊天",
+  "sentences": [
+   {
+    "zh": "這 杯 咖啡 太 甜 了。",
+    "en": "This cup of coffee is too sweet.",
+    "gloss": {
+     "杯": "cup of",
+     "太": "too",
+     "了": "(goes with 太)"
+    }
+   },
+   {
+    "zh": "我們 星期六 去 夜市，好 嗎？",
+    "en": "Let’s go to the night market on Saturday, okay?",
+    "alt": [
+     "星期六 我們 去 夜市 好 嗎"
+    ],
+    "gloss": {
+     "好": "okay"
+    }
+   },
+   {
+    "zh": "外面 在 下雨，記得 帶 傘。",
+    "en": "It’s raining outside. Remember to bring an umbrella.",
+    "alt": [
+     "記得 帶 傘 外面 在 下雨"
+    ],
+    "gloss": {
+     "在": "is (doing)"
+    }
+   },
+   {
+    "zh": "他 沒有 錢，也 沒有 手機。",
+    "en": "He has no money and no phone.",
+    "alt": [
+     "他 沒有 手機 也 沒有 錢"
+    ]
+   },
+   {
+    "zh": "請 給 我 一 雙 筷子。",
+    "en": "Please give me a pair of chopsticks.",
+    "gloss": {
+     "雙": "pair of"
+    }
+   },
+   {
+    "zh": "這 本 書 是 誰 的？",
+    "en": "Whose book is this?",
+    "gloss": {
+     "本": "(counts books)",
+     "的": "’s"
+    }
+   }
+  ]
+ },
+ {
+  "id": "getting-by",
+  "en": "Getting by",
+  "zh": "生活",
+  "sentences": [
+   {
+    "zh": "我 正在 學 中文。",
+    "en": "I am learning Chinese."
+   },
+   {
+    "zh": "台灣 的 水果 又 甜 又 便宜。",
+    "en": "Taiwan’s fruit is both sweet and cheap.",
+    "alt": [
+     "台灣 的 水果 又 便宜 又 甜"
+    ],
+    "gloss": {
+     "又": "both… and…",
+     "的": "’s"
+    }
+   },
+   {
+    "zh": "我 昨天 晚上 十 點 睡覺。",
+    "en": "I went to bed at ten last night.",
+    "alt": [
+     "昨天 晚上 我 十 點 睡覺",
+     "昨天 晚上 十 點 我 睡覺"
+    ],
+    "gloss": {
+     "點": "o’clock"
+    }
+   },
+   {
+    "zh": "你 會 說 英文 嗎？",
+    "en": "Can you speak English?",
+    "alt": [
+     "英文 你 會 說 嗎"
+    ],
+    "gloss": {
+     "會": "can"
+    }
+   },
+   {
+    "zh": "便利商店 在 車站 對面。",
+    "en": "The convenience store is across from the station."
+   },
+   {
+    "zh": "我 弟弟 比 我 高。",
+    "en": "My little brother is taller than me."
+   }
+  ]
+ },
+ {
+  "id": "longer",
+  "en": "Longer sentences",
+  "zh": "長一點",
+  "sentences": [
+   {
+    "zh": "因為 下雨，所以 我們 沒 去 公園。",
+    "en": "Because it rained, we didn’t go to the park.",
+    "alt": [
+     "我們 因為 下雨 所以 沒 去 公園"
+    ],
+    "gloss": {
+     "沒": "didn’t"
+    }
+   },
+   {
+    "zh": "吃飯 以前 要 先 洗 手。",
+    "en": "Before eating, wash your hands first.",
+    "gloss": {
+     "要": "need to"
+    }
+   },
+   {
+    "zh": "她 一邊 走路，一邊 聽 音樂。",
+    "en": "She listens to music while she walks.",
+    "alt": [
+     "她 一邊 聽 音樂 一邊 走路"
+    ]
+   },
+   {
+    "zh": "我 沒 吃 過 臭豆腐。",
+    "en": "I have never eaten stinky tofu.",
+    "alt": [
+     "臭豆腐 我 沒 吃 過"
+    ],
+    "gloss": {
+     "沒": "never",
+     "過": "(have done before)"
+    }
+   },
+   {
+    "zh": "如果 明天 天氣 好，我們 就 去 爬山。",
+    "en": "If the weather is good tomorrow, we’ll go hiking.",
+    "alt": [
+     "明天 如果 天氣 好 我們 就 去 爬山",
+     "明天 天氣 如果 好 我們 就 去 爬山",
+     "我們 明天 如果 天氣 好 就 去 爬山",
+     "我們 如果 明天 天氣 好 就 去 爬山"
+    ],
+    "gloss": {
+     "好": "good",
+     "就": "then"
+    }
+   },
+   {
+    "zh": "這 家 店 的 牛肉麵 很 有名。",
+    "en": "This shop’s beef noodles are famous.",
+    "gloss": {
+     "家": "(counts shops)",
+     "的": "’s"
+    }
+   }
+  ]
+ },
+ {
+  "id": "real-life",
+  "en": "Real life",
+  "zh": "真的會用到",
+  "sentences": [
+   {
+    "zh": "請問，這裡 可以 拍照 嗎？",
+    "en": "Excuse me, can I take photos here?"
+   },
+   {
+    "zh": "我 到 家 以後 再 打電話 給 你。",
+    "en": "I’ll call you after I get home.",
+    "alt": [
+     "到 家 以後 我 再 打電話 給 你"
+    ],
+    "gloss": {
+     "到": "to get to",
+     "再": "then",
+     "給": "to"
+    }
+   },
+   {
+    "zh": "老闆，我 要 一 份 蛋餅 和 一 杯 豆漿。",
+    "en": "Hi, I’d like an egg crepe and a cup of soy milk.",
+    "alt": [
+     "老闆 我 要 一 杯 豆漿 和 一 份 蛋餅"
+    ],
+    "gloss": {
+     "份": "portion of",
+     "杯": "cup of",
+     "老闆": "(calling the shop owner)",
+     "要": "would like"
+    }
+   },
+   {
+    "zh": "雖然 他 很 累，但是 他 很 開心。",
+    "en": "Although he is tired, he is happy.",
+    "alt": [
+     "他 雖然 很 累 但是 他 很 開心"
+    ]
+   },
+   {
+    "zh": "你 知道 捷運站 在 哪裡 嗎？",
+    "en": "Do you know where the MRT station is?",
+    "alt": [
+     "捷運站 在 哪裡 你 知道 嗎"
+    ],
+    "gloss": {
+     "在": "at"
+    }
+   },
+   {
+    "zh": "慢慢來，一步一步 學 就 好。",
+    "en": "Take your time. Just learn step by step.",
+    "alt": [
+     "一步一步 學 就 好 慢慢來"
+    ],
+    "gloss": {
+     "就": "just",
+     "好": "fine"
+    }
+   }
+  ]
+ }
+]

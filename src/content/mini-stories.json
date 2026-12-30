@@ -1,0 +1,532 @@
+[
+ {
+  "after": "c2",
+  "pic": "volcano",
+  "lines": [
+   {
+    "zh": "火山",
+    "en": "volcano (fire + mountain)"
+   },
+   {
+    "zh": "山水",
+    "en": "scenery (mountains + water)"
+   }
+  ],
+  "q": "What do 火 (fire) and 山 (mountain) make together?",
+  "options": [
+   "a volcano",
+   "a campfire",
+   "a river"
+  ],
+  "a": 0,
+  "why": "火山: a mountain with fire in it."
+ },
+ {
+  "after": "c3",
+  "pic": "spiral-calendar",
+  "lines": [
+   {
+    "zh": "一月、二月、三月",
+    "en": "January, February, March"
+   },
+   {
+    "zh": "四月",
+    "en": "April"
+   }
+  ],
+  "q": "Months are just numbered. What is 五月?",
+  "options": [
+   "May",
+   "April",
+   "March"
+  ],
+  "a": 0,
+  "why": "五 is five, and May is the fifth month."
+ },
+ {
+  "after": "c4",
+  "pic": "spiral-calendar",
+  "lines": [
+   {
+    "zh": "十月 十 日",
+    "en": "October 10, Taiwan’s National Day"
+   },
+   {
+    "zh": "八月 八 日",
+    "en": "August 8, Father’s Day in Taiwan. 八八 sounds like 爸爸."
+   }
+  ],
+  "q": "Which date is 七月九日?",
+  "options": [
+   "July 9",
+   "September 7",
+   "June 9"
+  ],
+  "a": 0,
+  "why": "七 is seven and 九 is nine."
+ },
+ {
+  "after": "c5",
+  "pic": "snow-capped-mountain",
+  "lines": [
+   {
+    "zh": "三 人 上山。",
+    "en": "Three people go up the mountain."
+   },
+   {
+    "zh": "山 上 大火！",
+    "en": "On the mountain, a big fire!"
+   },
+   {
+    "zh": "三 人 下山。",
+    "en": "Three people come down."
+   }
+  ],
+  "q": "What is happening on the mountain?",
+  "options": [
+   "There is a big fire",
+   "It is raining",
+   "There is a big party"
+  ],
+  "a": 0,
+  "why": "大火 is a big fire."
+ },
+ {
+  "after": "c6",
+  "pic": "house-with-garden",
+  "lines": [
+   {
+    "zh": "我 家 四 人：爸、媽、哥、我。",
+    "en": "There are four of us at home: Dad, Mom, my older brother and me. (In speech, people say 四個人.)"
+   },
+   {
+    "zh": "爸 上山，媽 下山。",
+    "en": "Dad goes up the mountain. Mom comes down."
+   }
+  ],
+  "q": "Who is NOT in this family?",
+  "options": [
+   "an older sister",
+   "an older brother",
+   "a mother"
+  ],
+  "a": 0,
+  "why": "The list is 爸, 媽, 哥 and 我. There is no 姊."
+ },
+ {
+  "after": "c7",
+  "pic": "warning",
+  "lines": [
+   {
+    "zh": "大家 小心！",
+    "en": "Be careful, everyone!"
+   },
+   {
+    "zh": "小心 頭！",
+    "en": "Mind your head!"
+   },
+   {
+    "zh": "小心 手！",
+    "en": "Watch your hands!"
+   }
+  ],
+  "q": "You see 小心頭 above a low doorway. What should you do?",
+  "options": [
+   "Duck",
+   "Use your left hand",
+   "Be quiet"
+  ],
+  "a": 0,
+  "why": "小心 (small + heart) means be careful, and 頭 is head."
+ },
+ {
+  "after": "c8",
+  "pic": "red-heart",
+  "lines": [
+   {
+    "zh": "他 是 我 爸。",
+    "en": "He is my dad."
+   },
+   {
+    "zh": "他 很 好。",
+    "en": "He is very good."
+   },
+   {
+    "zh": "我 很 愛 他。",
+    "en": "I love him very much."
+   }
+  ],
+  "q": "Who is this about?",
+  "options": [
+   "Dad",
+   "a friend",
+   "an older brother"
+  ],
+  "a": 0,
+  "why": "他是我爸: he is my dad."
+ },
+ {
+  "after": "c9",
+  "pic": "hibiscus",
+  "lines": [
+   {
+    "zh": "山 上 下雨。",
+    "en": "It’s raining on the mountain."
+   },
+   {
+    "zh": "花 愛 雨。",
+    "en": "Flowers love rain."
+   },
+   {
+    "zh": "我 不 愛 雨。",
+    "en": "I don’t love rain."
+   }
+  ],
+  "q": "Who loves the rain?",
+  "options": [
+   "the flowers",
+   "the writer",
+   "everyone"
+  ],
+  "a": 0,
+  "why": "花愛雨: flowers love rain. The writer says 我不愛雨."
+ },
+ {
+  "after": "c10",
+  "pic": "teacup-without-handle",
+  "lines": [
+   {
+    "zh": "大家 吃飯！",
+    "en": "Time to eat, everyone!"
+   },
+   {
+    "zh": "爸 吃 肉，媽 不 吃 肉。",
+    "en": "Dad eats meat. Mom doesn’t."
+   },
+   {
+    "zh": "媽 愛 喝 茶。",
+    "en": "Mom loves drinking tea."
+   }
+  ],
+  "q": "What does Mom not eat?",
+  "options": [
+   "meat",
+   "rice",
+   "soup"
+  ],
+  "a": 0,
+  "why": "媽不吃肉."
+ },
+ {
+  "after": "c11",
+  "pic": "cat",
+  "lines": [
+   {
+    "zh": "我 家 小 貓 愛 吃 魚。",
+    "en": "Our kitten loves to eat fish."
+   },
+   {
+    "zh": "大 狗 不 吃 魚。",
+    "en": "The big dog doesn’t eat fish."
+   },
+   {
+    "zh": "大 狗 愛 吃 肉。",
+    "en": "The big dog loves meat."
+   }
+  ],
+  "q": "Who likes fish?",
+  "options": [
+   "the kitten",
+   "the big dog",
+   "both of them"
+  ],
+  "a": 0,
+  "why": "小貓愛吃魚. The dog wants 肉."
+ },
+ {
+  "after": "c12",
+  "pic": "umbrella-with-rain-drops",
+  "lines": [
+   {
+    "zh": "今天 早上 下雨。",
+    "en": "This morning it’s raining."
+   },
+   {
+    "zh": "晚上 不 下雨。",
+    "en": "This evening it won’t rain."
+   },
+   {
+    "zh": "我 晚上 吃 魚！",
+    "en": "I’m having fish this evening!"
+   }
+  ],
+  "q": "When does it rain?",
+  "options": [
+   "this morning",
+   "this evening",
+   "all day"
+  ],
+  "a": 0,
+  "why": "今天早上下雨: this morning, rain."
+ },
+ {
+  "after": "c13",
+  "pic": "locomotive",
+  "lines": [
+   {
+    "zh": "火車 不 來。",
+    "en": "The train isn’t coming."
+   },
+   {
+    "zh": "爸 不 來。",
+    "en": "Dad isn’t coming."
+   },
+   {
+    "zh": "我 走 回家。",
+    "en": "I’m walking home."
+   }
+  ],
+  "q": "How does the writer get home?",
+  "options": [
+   "on foot",
+   "by train",
+   "in Dad’s car"
+  ],
+  "a": 0,
+  "why": "走 means walk: 我走回家."
+ },
+ {
+  "after": "c14",
+  "pic": "cat-face",
+  "lines": [
+   {
+    "zh": "這 是 我 的 貓。",
+    "en": "This is my cat."
+   },
+   {
+    "zh": "貓 在 車 上。",
+    "en": "The cat is in the car."
+   },
+   {
+    "zh": "車 上 沒有 魚。",
+    "en": "There is no fish in the car."
+   }
+  ],
+  "q": "Where is the cat?",
+  "options": [
+   "in the car",
+   "at home",
+   "on the mountain"
+  ],
+  "a": 0,
+  "why": "貓在車上: the cat is in the car."
+ },
+ {
+  "after": "c15",
+  "pic": "bird",
+  "lines": [
+   {
+    "zh": "我 在 山 上 看 花。",
+    "en": "I’m on the mountain, looking at flowers."
+   },
+   {
+    "zh": "哥 說：「你 聽！」",
+    "en": "“Listen!” says my brother."
+   },
+   {
+    "zh": "是 小 鳥！",
+    "en": "It’s a little bird!"
+   }
+  ],
+  "q": "What do they hear?",
+  "options": [
+   "a little bird",
+   "the rain",
+   "a car"
+  ],
+  "a": 0,
+  "why": "是小鳥."
+ },
+ {
+  "after": "c16",
+  "pic": "dog",
+  "lines": [
+   {
+    "zh": "這 是 誰 的 狗？",
+    "en": "Whose dog is this?"
+   },
+   {
+    "zh": "是 你 的 嗎？",
+    "en": "Is it yours?"
+   },
+   {
+    "zh": "不 是，是 他 的。",
+    "en": "No, it’s his."
+   }
+  ],
+  "q": "Whose dog is it?",
+  "options": [
+   "his",
+   "yours",
+   "mine"
+  ],
+  "a": 0,
+  "why": "是他的: it’s his."
+ },
+ {
+  "after": "c17",
+  "pic": "open-book",
+  "lines": [
+   {
+    "zh": "我 是 學生。",
+    "en": "I’m a student."
+   },
+   {
+    "zh": "我 早上 看 書，晚上 寫 字。",
+    "en": "I read in the morning and write characters in the evening."
+   },
+   {
+    "zh": "這 是 什麼 字？",
+    "en": "What character is this?"
+   }
+  ],
+  "q": "What does the student do in the evening?",
+  "options": [
+   "writes characters",
+   "reads",
+   "drinks tea"
+  ],
+  "a": 0,
+  "why": "晚上寫字."
+ },
+ {
+  "after": "c18",
+  "pic": "books",
+  "lines": [
+   {
+    "zh": "我 家 在 台北。",
+    "en": "My home is in Taipei."
+   },
+   {
+    "zh": "路 上 有 書店。",
+    "en": "There’s a bookstore on the road."
+   },
+   {
+    "zh": "我 去 書店 看 書。",
+    "en": "I go to the bookstore to read."
+   }
+  ],
+  "q": "Where is the writer’s home?",
+  "options": [
+   "in Taipei",
+   "on a mountain",
+   "in the bookstore"
+  ],
+  "a": 0,
+  "why": "我家在台北."
+ },
+ {
+  "after": "c19",
+  "pic": "bouquet",
+  "lines": [
+   {
+    "zh": "他 在 路 上 賣 花。",
+    "en": "He sells flowers on the street."
+   },
+   {
+    "zh": "「這 花 多少 錢？」",
+    "en": "“How much are these flowers?”"
+   },
+   {
+    "zh": "我 沒有 錢，明天 來 買。",
+    "en": "I have no money. I’ll come and buy some tomorrow."
+   }
+  ],
+  "q": "Why does the writer not buy flowers today?",
+  "options": [
+   "no money",
+   "no flowers left",
+   "it is raining"
+  ],
+  "a": 0,
+  "why": "我沒有錢."
+ },
+ {
+  "after": "c20",
+  "pic": "hot-beverage",
+  "lines": [
+   {
+    "zh": "今天 很 冷，我 喝 熱 茶。",
+    "en": "It’s cold today, so I’m drinking hot tea."
+   },
+   {
+    "zh": "白 貓 在 看 黑 貓。",
+    "en": "The white cat is watching the black cat."
+   },
+   {
+    "zh": "黑 貓 在 吃 魚。",
+    "en": "The black cat is eating fish."
+   }
+  ],
+  "q": "Which cat is eating?",
+  "options": [
+   "the black one",
+   "the white one",
+   "both"
+  ],
+  "a": 0,
+  "why": "黑貓在吃魚."
+ },
+ {
+  "after": "c21",
+  "pic": "fork-and-knife-with-plate",
+  "lines": [
+   {
+    "zh": "你們 想 吃 什麼？",
+    "en": "What do you all want to eat?"
+   },
+   {
+    "zh": "我們 要 吃 魚。",
+    "en": "We’ll have fish."
+   },
+   {
+    "zh": "他 不 想 吃 魚，他 要 吃 肉。",
+    "en": "He doesn’t want fish. He wants meat."
+   }
+  ],
+  "q": "What does he want?",
+  "options": [
+   "meat",
+   "fish",
+   "rice"
+  ],
+  "a": 0,
+  "why": "他要吃肉."
+ },
+ {
+  "after": "c22",
+  "pic": "door",
+  "lines": [
+   {
+    "zh": "「開 門！」",
+    "en": "“Open the door!”"
+   },
+   {
+    "zh": "門 開 了。是 媽！",
+    "en": "The door opens. It’s Mom!"
+   },
+   {
+    "zh": "她 買 了 很多 肉，大家 很 開心。",
+    "en": "She bought lots of meat, and everyone is happy."
+   }
+  ],
+  "q": "Who was at the door?",
+  "options": [
+   "Mom",
+   "Dad",
+   "a neighbor"
+  ],
+  "a": 0,
+  "why": "是媽."
+ }
+]

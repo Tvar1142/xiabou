@@ -1,0 +1,92 @@
+[
+ {
+  "part": "Endings that shift",
+  "about": "When ㄧ, ㄨ or ㄩ joins an ending, the two melt into one new sound.",
+  "items": [
+   {
+    "z": "ㄧㄢ",
+    "like": "yen",
+    "ex": "天",
+    "note": "Not “yahn”. The “a” turns into “e”."
+   },
+   {
+    "z": "ㄧㄣ",
+    "like": "een, as in seen",
+    "ex": "今",
+    "note": "The un sound almost disappears."
+   },
+   {
+    "z": "ㄧㄥ",
+    "like": "eeng",
+    "ex": "明",
+    "note": "Like ㄧㄣ, but the sound ends at the back of the mouth."
+   },
+   {
+    "z": "ㄨㄣ",
+    "like": "won",
+    "ex": "文",
+    "note": "After another symbol it tightens to “oon”, as in 春."
+   }
+  ]
+ },
+ {
+  "part": "More that shift",
+  "about": "These four start with round lips.",
+  "items": [
+   {
+    "z": "ㄨㄥ",
+    "like": "oong",
+    "ex": "中",
+    "note": "After another symbol it is “oong”. Alone it is closer to “wung”."
+   },
+   {
+    "z": "ㄩㄢ",
+    "like": "yoo-en",
+    "ex": "遠",
+    "note": "Round lips first, then the “en” of ㄧㄢ."
+   },
+   {
+    "z": "ㄩㄣ",
+    "like": "ee-n with rounded lips",
+    "ex": "雲",
+    "note": "Hold your lips round until the n."
+   },
+   {
+    "z": "ㄩㄥ",
+    "like": "yoong",
+    "ex": "用",
+    "note": "Start with “y”, then “oong”."
+   }
+  ]
+ },
+ {
+  "part": "Symbols that stand alone",
+  "about": "These seven can be a whole syllable with nothing after them: ㄓ ㄔ ㄕ ㄖ ㄗ ㄘ ㄙ. Just hold the buzz or hiss.",
+  "items": [
+   {
+    "z": "ㄔ",
+    "like": "“chrr”, a ch that buzzes",
+    "ex": "吃",
+    "note": "No vowel is written. Your tongue stays curled."
+   },
+   {
+    "z": "ㄕ",
+    "like": "“shrr”, a sh that buzzes",
+    "ex": "十",
+    "note": "The same for ㄓ, as in 隻."
+   },
+   {
+    "z": "ㄖ",
+    "like": "“rrr”, a long buzzing r",
+    "ex": "日",
+    "note": "A buzz with the tongue curled back."
+   },
+   {
+    "z": "ㄙ",
+    "like": "“sss”, a long flat hiss",
+    "ex": "四",
+    "note": "The same for ㄗ, as in 字: a flat buzz behind the teeth."
+   }
+  ]
+ }
+]

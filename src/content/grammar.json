@@ -1,0 +1,431 @@
+[
+ {
+  "id": "order",
+  "title": "Word order",
+  "point": "Who, when, where, action, thing.",
+  "body": [
+   "A basic sentence runs in the same order as English: subject, verb, object.",
+   "Time and place come before the verb, not at the end. Verbs never change form."
+  ],
+  "examples": [
+   {
+    "zh": "我 喝 茶。",
+    "en": "I drink tea."
+   },
+   {
+    "zh": "我 今天 喝 茶。",
+    "en": "I’m drinking tea today.",
+    "alt": [
+     "今天 我 喝 茶"
+    ]
+   },
+   {
+    "zh": "我 今天 在 家 喝 茶。",
+    "en": "I’m drinking tea at home today.",
+    "alt": [
+     "今天 我 在 家 喝 茶"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "q": "Where does “today” go in “I’m going to Taipei today”?",
+    "options": [
+     "我 今天 去 台北。",
+     "我 去 台北 今天。",
+     "去 我 今天 台北。"
+    ],
+    "a": 0,
+    "why": "Time words go before the verb, either right after the subject or at the very start."
+   },
+   {
+    "q": "Which sentence means “He eats at home”?",
+    "options": [
+     "他 吃飯 在 家。",
+     "他 在 家 吃飯。",
+     "在 他 吃飯 家。"
+    ],
+    "a": 1,
+    "why": "The place (在家) comes before the action (吃飯)."
+   }
+  ]
+ },
+ {
+  "id": "questions",
+  "title": "Asking questions",
+  "point": "Add 嗎, or put a question word where the answer goes.",
+  "body": [
+   "For a yes or no question, take a statement and add 嗎 at the end.",
+   "For what, who, where: keep the same word order and put the question word where the answer would be.",
+   "You can also ask by saying the verb both ways: 要不要, 是不是, 有沒有."
+  ],
+  "examples": [
+   {
+    "zh": "你 是 學生 嗎？",
+    "en": "Are you a student?"
+   },
+   {
+    "zh": "你 想 吃 什麼？",
+    "en": "What do you want to eat?"
+   },
+   {
+    "zh": "你 要不要 喝 水？",
+    "en": "Do you want some water?"
+   }
+  ],
+  "checks": [
+   {
+    "q": "How do you turn 他是老師 into “Is he a teacher?”",
+    "options": [
+     "是 他 老師？",
+     "他 是 老師 嗎？",
+     "嗎 他 是 老師？"
+    ],
+    "a": 1,
+    "why": "嗎 goes at the very end. Nothing else moves."
+   },
+   {
+    "q": "Which one asks “Who is she?”",
+    "options": [
+     "她 是 誰？",
+     "她 是 哪裡？",
+     "她 是 什麼？"
+    ],
+    "a": 0,
+    "why": "誰 means who. It sits where the answer would go."
+   }
+  ]
+ },
+ {
+  "id": "negation",
+  "title": "Saying no: 不 and 沒",
+  "point": "不 for now, habits and the future. 沒 for the past, and always with 有.",
+  "body": [
+   "不 goes in front of most verbs and adjectives: 不喝, 不貴, 不想.",
+   "有 is never used with 不. Say 沒有.",
+   "For something that did not happen, use 沒 (or 沒有) before the verb."
+  ],
+  "examples": [
+   {
+    "zh": "我 不 喝 咖啡。",
+    "en": "I don’t drink coffee."
+   },
+   {
+    "zh": "我 沒有 錢。",
+    "en": "I have no money."
+   },
+   {
+    "zh": "他 昨天 沒 來。",
+    "en": "He didn’t come yesterday.",
+    "alt": [
+     "昨天 他 沒 來"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "q": "Which means “I don’t have a car”?",
+    "options": [
+     "我 不 有 車。",
+     "我 沒有 車。",
+     "我 不 車。"
+    ],
+    "a": 1,
+    "why": "有 always takes 沒, never 不."
+   },
+   {
+    "q": "Which means “I don’t like it” (a general feeling)?",
+    "options": [
+     "我 不 喜歡。",
+     "我 喜歡 不。",
+     "我 不 有 喜歡。"
+    ],
+    "a": 0,
+    "why": "不 goes directly before the verb."
+   }
+  ]
+ },
+ {
+  "id": "measure",
+  "title": "Counting things: measure words",
+  "point": "Number, then measure word, then the thing.",
+  "body": [
+   "Chinese counts everything the way English counts “two cups of tea”. You need a small word between the number and the noun.",
+   "Different things take different words. When unsure, use 個: people will understand.",
+   "Two of something is 兩, not 二."
+  ],
+  "examples": [
+   {
+    "zh": "一 個 人",
+    "en": "one person (個: general)"
+   },
+   {
+    "zh": "兩 杯 茶",
+    "en": "two cups of tea (杯: cups)"
+   },
+   {
+    "zh": "三 隻 貓",
+    "en": "three cats (隻: animals)"
+   },
+   {
+    "zh": "四 本 書",
+    "en": "four books (本: books)"
+   },
+   {
+    "zh": "五 張 票",
+    "en": "five tickets (張: flat things)"
+   },
+   {
+    "zh": "一 碗 麵",
+    "en": "one bowl of noodles (碗: bowls)"
+   },
+   {
+    "zh": "一 雙 鞋子",
+    "en": "a pair of shoes (雙: pairs)"
+   }
+  ],
+  "checks": [
+   {
+    "q": "Which one correctly says “two dogs”?",
+    "options": [
+     "二 隻 狗",
+     "兩 狗",
+     "兩 隻 狗"
+    ],
+    "a": 2,
+    "why": "Use 兩 when counting things, and 隻 for animals."
+   },
+   {
+    "q": "Which measure word goes in 一＿咖啡 (a cup of coffee)?",
+    "options": [
+     "杯",
+     "隻",
+     "雙"
+    ],
+    "a": 0,
+    "why": "杯 counts cups of a drink."
+   }
+  ]
+ },
+ {
+  "id": "de",
+  "title": "Linking with 的",
+  "point": "的 joins an owner or a description to a thing.",
+  "body": [
+   "Between an owner and a thing, 的 works like ’s: 我的貓 is “my cat”.",
+   "It also joins a description to a noun: 紅色的花 is “a red flower”.",
+   "With close family you can leave it out: 我媽媽."
+  ],
+  "examples": [
+   {
+    "zh": "這 是 我 的 書。",
+    "en": "This is my book."
+   },
+   {
+    "zh": "她 喜歡 白色 的 貓。",
+    "en": "She likes white cats."
+   },
+   {
+    "zh": "我 媽媽 是 老師。",
+    "en": "My mom is a teacher."
+   }
+  ],
+  "checks": [
+   {
+    "q": "Which means “your phone”?",
+    "options": [
+     "手機 的 你",
+     "你 的 手機",
+     "的 你 手機"
+    ],
+    "a": 1,
+    "why": "Owner first, then 的, then the thing."
+   },
+   {
+    "q": "Which means “black shoes”?",
+    "options": [
+     "鞋子 的 黑色",
+     "的 黑色 鞋子",
+     "黑色 的 鞋子"
+    ],
+    "a": 2,
+    "why": "The description comes first, then 的, then the noun."
+   }
+  ]
+ },
+ {
+  "id": "particles",
+  "title": "Little endings: 了 吧 呢 喔",
+  "point": "One small sound at the end sets the mood of the sentence.",
+  "body": [
+   "了 shows that something has happened or changed.",
+   "吧 makes a suggestion: “let’s…”.",
+   "呢 bounces the question back: “and you?”",
+   "喔 softens a reminder. You will hear it all day in Taiwan."
+  ],
+  "examples": [
+   {
+    "zh": "公車 來 了。",
+    "en": "The bus is here (now)."
+   },
+   {
+    "zh": "我們 走 吧。",
+    "en": "Let’s go."
+   },
+   {
+    "zh": "我 很 好，你 呢？",
+    "en": "I’m well. And you?"
+   },
+   {
+    "zh": "外面 很 冷 喔。",
+    "en": "It’s cold outside, you know."
+   }
+  ],
+  "checks": [
+   {
+    "q": "Which one suggests “Let’s eat”?",
+    "options": [
+     "我們 吃飯 嗎？",
+     "我們 吃飯 了。",
+     "我們 吃飯 吧。"
+    ],
+    "a": 2,
+    "why": "吧 turns a statement into a suggestion."
+   },
+   {
+    "q": "You answered a question and want to ask the same thing back. What do you add?",
+    "options": [
+     "你 呢？",
+     "你 吧？",
+     "你 了？"
+    ],
+    "a": 0,
+    "why": "呢 returns the question to the other person."
+   }
+  ]
+ },
+ {
+  "id": "small",
+  "title": "Before, after, ever, than",
+  "point": "先, 過, 比, 以前 and 以後.",
+  "body": [
+   "先 goes before the verb and means “first”: 先吃飯 is “eat first”.",
+   "過 right after a verb means you have done it at some point: 吃過 is “have eaten (it) before”. With 沒 it means “never”.",
+   "比 compares two things: A 比 B, then the describing word.",
+   "以前 (before) and 以後 (after) come after the event, the opposite of English: 吃飯以前 is “before eating”."
+  ],
+  "examples": [
+   {
+    "zh": "我 先 洗 手。",
+    "en": "I’ll wash my hands first."
+   },
+   {
+    "zh": "我 去 過 台北。",
+    "en": "I have been to Taipei.",
+    "alt": [
+     "台北 我 去 過"
+    ]
+   },
+   {
+    "zh": "哥哥 比 我 高。",
+    "en": "My older brother is taller than me."
+   },
+   {
+    "zh": "下班 以後 我 去 運動。",
+    "en": "After work I go and exercise.",
+    "alt": [
+     "我 下班 以後 去 運動"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "q": "Which means “The cat is bigger than the dog”?",
+    "options": [
+     "貓 比 狗 大。",
+     "狗 比 貓 大。",
+     "貓 大 比 狗。"
+    ],
+    "a": 0,
+    "why": "The first one named is the one that has more of it: 貓 比 狗 大."
+   },
+   {
+    "q": "Which means “before sleeping”?",
+    "options": [
+     "以前 睡覺",
+     "睡覺 以前",
+     "睡覺 以後"
+    ],
+    "a": 1,
+    "why": "以前 follows the event. 睡覺以後 would be “after sleeping”."
+   }
+  ]
+ },
+ {
+  "id": "linking",
+  "title": "Joining two ideas",
+  "point": "Because, if, although: Chinese likes them in pairs.",
+  "body": [
+   "因為…所以… is “because… so…”. English uses one of the two; Chinese often uses both.",
+   "如果…就… is “if… then…”. 就 goes right after the person in the second half.",
+   "雖然…但是… is “although… (but)…”.",
+   "一邊…一邊… is doing two things at once. 又…又… is “both… and…”."
+  ],
+  "examples": [
+   {
+    "zh": "因為 下雨，所以 我 沒 去。",
+    "en": "Because it rained, I didn’t go.",
+    "alt": [
+     "我 因為 下雨 所以 沒 去"
+    ]
+   },
+   {
+    "zh": "如果 你 去，我 就 去。",
+    "en": "If you go, I’ll go.",
+    "alt": [
+     "你 如果 去 我 就 去"
+    ]
+   },
+   {
+    "zh": "雖然 很 貴，但是 很 好吃。",
+    "en": "Although it’s expensive, it’s delicious."
+   },
+   {
+    "zh": "我 一邊 吃飯，一邊 看 電視。",
+    "en": "I watch TV while I eat.",
+    "alt": [
+     "我 一邊 看 電視 一邊 吃飯"
+    ]
+   },
+   {
+    "zh": "這 隻 貓 又 大 又 白。",
+    "en": "This cat is both big and white.",
+    "alt": [
+     "這 隻 貓 又 白 又 大"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "q": "因為 我 很 累，＿ 我 要 睡覺。 (I’m tired, so I want to sleep.) What fits?",
+    "options": [
+     "所以",
+     "但是",
+     "如果"
+    ],
+    "a": 0,
+    "why": "因為 (because) pairs with 所以 (so)."
+   },
+   {
+    "q": "Which means “If it rains, I won’t go”?",
+    "options": [
+     "因為 下雨，所以 我 不 去。",
+     "如果 下雨，我 就 不 去。",
+     "雖然 下雨，但是 我 去。"
+    ],
+    "a": 1,
+    "why": "如果…就… is if… then…."
+   }
+  ]
+ }
+]

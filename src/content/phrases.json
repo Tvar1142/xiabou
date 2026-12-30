@@ -1,0 +1,67 @@
+[
+  {"id":"greetings","en":"Greetings","zh":"打招呼","phrases":[
+    {"zh":"你好","en":"Hello","note":"Works any time of day. With friends, people often just say 嗨."},
+    {"zh":"早安","en":"Good morning","note":"The usual morning greeting in Taiwan."},
+    {"zh":"晚安","en":"Good night","note":"Said before bed or when parting late in the evening."},
+    {"zh":"再見","en":"Goodbye","note":"Literally “see again”. Many people also say 掰掰 (bye-bye)."},
+    {"zh":"你 好 嗎？","en":"How are you?","note":"你好 plus 嗎 turns the greeting into a real question."},
+    {"zh":"好久不見","en":"Long time no see"},
+    {"zh":"你 吃 飽 了 嗎？","en":"Have you eaten?","note":"A friendly greeting, especially from older people. You can answer 吃飽了 even if you are only being polite."},
+    {"zh":"明天 見","en":"See you tomorrow","note":"Swap the time: 下午見, 星期一見."}
+  ]},
+  {"id":"polite","en":"Being polite","zh":"禮貌","phrases":[
+    {"zh":"謝謝","en":"Thank you"},
+    {"zh":"不客氣","en":"You’re welcome"},
+    {"zh":"對不起","en":"I’m sorry","note":"For a real apology."},
+    {"zh":"不好意思","en":"Excuse me; sorry to bother you","note":"The most useful phrase in Taiwan. Use it to get attention, squeeze past someone, or apologize lightly."},
+    {"zh":"沒關係","en":"It’s okay; never mind"},
+    {"zh":"請問","en":"Excuse me, may I ask…","note":"Put it in front of any question to a stranger."},
+    {"zh":"麻煩 你 了","en":"Thank you for your trouble","note":"Said when someone does something for you."},
+    {"zh":"辛苦 了","en":"You’ve worked hard","note":"Said to people who have been working, such as a coworker or a delivery driver."}
+  ]},
+  {"id":"about-me","en":"Talking about yourself","zh":"說自己","phrases":[
+    {"zh":"我 愛 你","en":"I love you"},
+    {"zh":"我 不 知道","en":"I don’t know"},
+    {"zh":"我 想 回家","en":"I want to go home"},
+    {"zh":"我 聽 不 懂","en":"I don’t understand (what I hear)","note":"For something written, say 我看不懂."},
+    {"zh":"我 肚子 餓 了","en":"I’m hungry"},
+    {"zh":"我 吃 飽 了","en":"I’m full; I’ve finished eating"},
+    {"zh":"我 要 這個","en":"I’d like this one","note":"Point at a menu and say this. It always works."},
+    {"zh":"我 到 了","en":"I’ve arrived"},
+    {"zh":"我 是 美國人","en":"I’m American","note":"Country name plus 人 gives the nationality."}
+  ]},
+  {"id":"questions","en":"Asking questions","zh":"問問題","phrases":[
+    {"zh":"多少 錢？","en":"How much is it?"},
+    {"zh":"這 是 什麼？","en":"What is this?"},
+    {"zh":"廁所 在 哪裡？","en":"Where is the restroom?"},
+    {"zh":"你 叫 什麼 名字？","en":"What is your name?"},
+    {"zh":"現在 幾 點？","en":"What time is it?"},
+    {"zh":"你 是 哪裡 人？","en":"Where are you from?"},
+    {"zh":"可以 刷卡 嗎？","en":"Can I pay by card?"},
+    {"zh":"為什麼？","en":"Why?"},
+    {"zh":"真的 嗎？","en":"Really?"}
+  ]},
+  {"id":"eating-out","en":"Eating and shopping","zh":"吃飯買東西","phrases":[
+    {"zh":"內用 還是 外帶？","en":"For here or to go?","note":"You will hear this at almost every counter."},
+    {"zh":"我 要 外帶","en":"I’d like it to go"},
+    {"zh":"有 英文 菜單 嗎？","en":"Do you have an English menu?"},
+    {"zh":"要 袋子 嗎？","en":"Do you need a bag?","note":"Shops in Taiwan charge NT$1 or 2 for a plastic bag."},
+    {"zh":"不 用，謝謝","en":"No need, thank you"},
+    {"zh":"太 貴 了","en":"That’s too expensive"},
+    {"zh":"很 好吃","en":"It’s delicious"},
+    {"zh":"一共 多少 錢？","en":"How much is it altogether?"},
+    {"zh":"買單","en":"The bill, please"}
+  ]},
+  {"id":"everyday","en":"Everyday phrases","zh":"每天都會用","phrases":[
+    {"zh":"等 一下","en":"Wait a moment"},
+    {"zh":"加油","en":"You can do it! Keep going!","note":"Literally “add oil”. Shouted at games, written on exam notes, said to friends."},
+    {"zh":"小心","en":"Be careful"},
+    {"zh":"沒 問題","en":"No problem"},
+    {"zh":"慢慢來","en":"Take your time; no rush"},
+    {"zh":"怎麼 了？","en":"What’s wrong?"},
+    {"zh":"你 在 哪裡？","en":"Where are you?"},
+    {"zh":"好 啊","en":"Sure; okay!","note":"啊 at the end makes it warm and relaxed."},
+    {"zh":"生日 快樂","en":"Happy birthday"},
+    {"zh":"新年 快樂","en":"Happy New Year"}
+  ]}
+]

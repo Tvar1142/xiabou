@@ -1,0 +1,21 @@
+[
+  {"id": "t12", "kind": "tone", "a": "1st tone", "b": "2nd tone", "tip": "Level against rising."},
+  {"id": "t14", "kind": "tone", "a": "1st tone", "b": "4th tone", "tip": "Level against falling."},
+  {"id": "t23", "kind": "tone", "a": "2nd tone", "b": "3rd tone", "tip": "Rising against low. The hardest pair for most people."},
+  {"id": "t34", "kind": "tone", "a": "3rd tone", "b": "4th tone", "tip": "Low against falling."},
+  {"id": "bp", "kind": "sound", "a": "ㄅ", "b": "ㄆ", "tip": "ㄆ has a puff of air."},
+  {"id": "dt", "kind": "sound", "a": "ㄉ", "b": "ㄊ", "tip": "ㄊ has a puff of air."},
+  {"id": "gk", "kind": "sound", "a": "ㄍ", "b": "ㄎ", "tip": "ㄎ has a puff of air."},
+  {"id": "jq", "kind": "sound", "a": "ㄐ", "b": "ㄑ", "tip": "ㄑ has a puff of air."},
+  {"id": "zhch", "kind": "sound", "a": "ㄓ", "b": "ㄔ", "tip": "ㄔ has a puff of air."},
+  {"id": "zc", "kind": "sound", "a": "ㄗ", "b": "ㄘ", "tip": "ㄘ has a puff of air."},
+  {"id": "zhz", "kind": "sound", "a": "ㄓ", "b": "ㄗ", "tip": "Tongue curled back against tongue flat. Many people in Taiwan say these almost alike."},
+  {"id": "chc", "kind": "sound", "a": "ㄔ", "b": "ㄘ", "tip": "Curled against flat."},
+  {"id": "shs", "kind": "sound", "a": "ㄕ", "b": "ㄙ", "tip": "Curled against flat."},
+  {"id": "xsh", "kind": "sound", "a": "ㄒ", "b": "ㄕ", "tip": "Smiling lips against a curled tongue.", "swap": ["ㄒㄧ", "ㄕ"]},
+  {"id": "nl", "kind": "sound", "a": "ㄋ", "b": "ㄌ", "tip": "ㄋ goes through the nose."},
+  {"id": "anang", "kind": "sound", "a": "ㄢ", "b": "ㄤ", "tip": "ㄢ ends at the front of the mouth, ㄤ at the back."},
+  {"id": "eneng", "kind": "sound", "a": "ㄣ", "b": "ㄥ", "tip": "ㄣ ends at the front, ㄥ at the back. Many people in Taiwan say ㄧㄣ and ㄧㄥ alike, so those aren’t asked here."},
+  {"id": "oe", "kind": "sound", "a": "ㄡ", "b": "ㄠ", "tip": "“Go” against “cow”."},
+  {"id": "eiai", "kind": "sound", "a": "ㄟ", "b": "ㄞ", "tip": "“Day” against “my”."}
+]

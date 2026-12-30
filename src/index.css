@@ -1,0 +1,121 @@
+@import 'tailwindcss';
+
+/*
+  Look: a Taiwanese primary-school writing book (生字簿). Characters sit in
+  green-ruled squares with a narrow column beside them for Zhuyin. That cell is
+  the one strong motif; everything around it stays quiet.
+*/
+
+@font-face { font-family: 'XB Sans TC'; src: url('/fonts/noto-sans-tc.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'XB Kai TC'; src: url('/fonts/iansui-tc.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'XB Text'; src: url('/fonts/alegreya-sans-regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'XB Text'; src: url('/fonts/alegreya-sans-medium.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'XB Text'; src: url('/fonts/alegreya-sans-bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'XB Text'; src: url('/fonts/alegreya-sans-extrabold.woff2') format('woff2'); font-weight: 800; font-display: swap; }
+
+@theme inline {
+  --color-bg: var(--bg); --color-paper: var(--paper); --color-ink: var(--ink); --color-soft: var(--soft);
+  --color-jade: var(--jade); --color-jade-deep: var(--jade-deep); --color-on-jade: var(--on-jade);
+  --color-sage: var(--sage); --color-mist: var(--mist); --color-line: var(--line);
+  --color-terra: var(--terra); --color-on-terra: var(--on-terra); --color-blush: var(--blush); --color-rule: var(--rule);
+  --font-sans: 'XB Text', 'XB Sans TC', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f5efdf; --paper: #fffcf3; --ink: #20342b; --soft: #55685d;
+  --jade: #2c7560; --jade-deep: #1c5344; --on-jade: #fffdf5; --sage: #a5bd9c; --mist: #e1e9d3; --line: #ddd7c2;
+  --terra: #b24e2a; --on-terra: #fffaf3; --blush: #f6decd; --rule: #86b9a1;
+  --shadow: 0 1px 2px rgb(60 50 20 / .06), 0 6px 18px -8px rgb(60 50 20 / .16);
+  --sky-a: #f9e7c9; --sky-b: #dfe9d2; --hill-1: #c6d6b8; --hill-2: #98b898; --hill-3: #5f957f; --hill-4: #2c7560; --hill-5: #1c5344;
+  --sun: #d9774c; --glow: #f3c79b; --cloud: #fffaf0; --brick: #b9613d; --lamp: #e9b45c;
+}
+:root.dark {
+  color-scheme: dark;
+  --bg: #14211c; --paper: #1c2c26; --ink: #edf0e3; --soft: #a6b8ab;
+  --jade: #7ec6aa; --jade-deep: #a8dcc6; --on-jade: #10211a; --sage: #6d8b73; --mist: #263a31; --line: #31463c;
+  --terra: #eb9470; --on-terra: #2a130a; --blush: #46302a; --rule: #437562;
+  --shadow: 0 1px 2px rgb(0 0 0 / .25), 0 8px 20px -10px rgb(0 0 0 / .5);
+  --sky-a: #24382f; --sky-b: #1a2a24; --hill-1: #2f4a3f; --hill-2: #2a4a3e; --hill-3: #235143; --hill-4: #1b4336; --hill-5: #12302a;
+  --sun: #e9c48a; --glow: #51624d; --cloud: #3b5247; --brick: #8a4a32; --lamp: #eebc6a;
+}
+
+@layer base {
+  html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 17px; line-height: 1.45; font-feature-settings: 'lnum'; overflow-x: clip; -webkit-tap-highlight-color: transparent; }
+  h1, h2, h3 { text-wrap: balance; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 3px solid var(--terra); outline-offset: 2px; }
+  ::selection { background: var(--blush); }
+}
+
+@layer components {
+  .card { background: var(--paper); border-radius: 20px; box-shadow: var(--shadow); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 52px; padding: .6rem 1.4rem; border-radius: 16px; font-weight: 700; font-size: 1.1rem; line-height: 1.15; transition: background-color .15s, transform .1s, opacity .15s; }
+  .btn:active:not(:disabled) { transform: scale(.98); }
+  .btn-main { background: var(--jade); color: var(--on-jade); }
+  .btn-main:hover:not(:disabled) { background: var(--jade-deep); }
+  .btn-main:disabled { background: var(--line); color: var(--soft); }
+  .btn-plain { background: var(--mist); color: var(--jade-deep); }
+  .btn-line { border: 1.5px solid var(--line); color: var(--ink); background: var(--paper); }
+  .icon-btn { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 14px; color: var(--jade-deep); transition: background-color .15s; }
+  .icon-btn:hover { background: var(--mist); }
+  .link { color: var(--jade-deep); font-weight: 700; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; min-height: 44px; }
+
+  .zh { font-family: 'XB Sans TC', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif; font-weight: 500; }
+  .kai .zh, .zh.kai { font-family: 'XB Kai TC', 'BiauKai', 'Kaiti TC', 'DFKai-SB', 'XB Sans TC', sans-serif; font-weight: 400; }
+}
+
+/* ---- Characters with Zhuyin standing at their right side ---- */
+.zt { line-height: 1.5; font-size: calc(var(--z, 1.5rem) * var(--zscale, 1)); }
+.zt-w { max-width: 100%; display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; border-radius: 8px; padding: 0 .04em; }
+.zt-row { display: inline-flex; flex-wrap: wrap; justify-content: center; }
+.zt-g { white-space: nowrap; }
+.zt-o { vertical-align: bottom; }
+.zy + .zt-o, .zt-w + .zt-o { margin-left: -.12em; }
+button.zt-w { position: relative; cursor: pointer; transition: background-color .12s; }
+/* Reaches past the text so short words are still easy to hit */
+button.zt-w::after { content: ''; position: absolute; inset: -6px -2px; min-height: 44px; }
+button.zt-w:hover { background: var(--mist); }
+button.zt-w[data-on='true'] { background: var(--blush); }
+.zt-p { font-family: 'XB Text', sans-serif; font-size: max(.44em, 14px); line-height: 1.1; color: var(--soft); font-weight: 500; white-space: nowrap; padding: 0 .3em; }
+.hz { display: inline-flex; align-items: center; min-height: 1.5em; }
+.zy { display: inline-flex; flex-direction: column; justify-content: center; align-items: center; position: relative; font-family: 'XB Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; font-weight: 500; font-size: max(.42em, 14px); line-height: .94; width: 1.05em; margin-right: .6em; margin-left: .06em; color: var(--jade-deep); }
+.zy > i { font-style: normal; position: relative; display: block; }
+.zy .tone { position: absolute; left: .88em; top: -.34em; font-size: 1.1em; line-height: 1; }
+.zy .dot { height: .42em; line-height: .5em; margin-bottom: .02em; font-size: 1.2em; }
+
+/* Street signs keep their own colors */
+.sign .zy { color: inherit; } .sign button.zt-w:hover { background: rgb(128 128 128 / .25); }
+
+/* ---- The writing-book cell ---- */
+.cell { display: inline-grid; grid-template-columns: 1fr .42fr; background: var(--paper); border: 2px solid var(--rule); border-radius: 4px; overflow: hidden; width: calc(var(--c) * 1.42); height: var(--c); flex: none; }
+.cell[data-solo='true'] { grid-template-columns: 1fr; width: var(--c); }
+.cell-box { position: relative; display: grid; place-items: center; }
+.cell-box::before, .cell-box::after { content: ''; position: absolute; border: 0 dashed color-mix(in srgb, var(--rule) 55%, transparent); }
+.cell-box::before { left: 0; right: 0; top: 50%; border-top-width: 1px; }
+.cell-box::after { top: 0; bottom: 0; left: 50%; border-left-width: 1px; }
+.cell-box > span { position: relative; z-index: 1; font-size: calc(var(--c) * .74); line-height: 1; }
+.cell-side { border-left: 2px solid var(--rule); display: grid; place-items: center; }
+.cell-side .zy { font-size: max(calc(var(--c) * .235), 14px); margin: 0 .5em 0 0; }
+.tile { font-size: calc(1.55rem * var(--zscale, 1)); }
+
+/* ---- Motion, only as an answer to an action ---- */
+@keyframes rise { from { transform: translateY(14px); opacity: 0 } }
+@keyframes sheet { from { transform: translateY(100%) } }
+@keyframes fade { from { opacity: 0 } }
+@keyframes pop { 40% { transform: scale(1.12) } }
+@keyframes shake { 25% { transform: translateX(-5px) } 75% { transform: translateX(5px) } }
+.a-rise { animation: rise .26s ease-out; }
+.a-sheet { animation: sheet .26s cubic-bezier(.2, .8, .3, 1); }
+.a-fade { animation: fade .18s ease-out; }
+.a-pop { animation: pop .3s ease-out; }
+.a-shake { animation: shake .16s ease-in-out 2; }
+@media (min-width: 700px) { .a-sheet { animation-name: rise; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+
+.safe-t { padding-top: max(.75rem, env(safe-area-inset-top)); }
+.safe-b { padding-bottom: max(.75rem, env(safe-area-inset-bottom)); }
+.no-bar { scrollbar-width: none; } .no-bar::-webkit-scrollbar { display: none; }
+input[type='range'] { accent-color: var(--jade); }
