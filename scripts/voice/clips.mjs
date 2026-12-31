@@ -1,7 +1,7 @@
 /**
  * Lists everything the app says aloud, each with its exact reading, for record.py.
  *   node scripts/voice/clips.mjs > clips.json          everything
- *   node scripts/voice/clips.mjs --new > clips.json    only what has no recording yet
+ *   node scripts/voice/clips.mjs --new > clips.json    only what is missing or weak
  */
 import fs from 'node:fs'
 import { allSentences, blockSentences, conversations, isMan, lessons, lexicon, readings, symbols, tones } from '../../src/lib/content.ts'
@@ -62,9 +62,11 @@ for (const l of lessons) for (let seed = 0; seed < 3; seed++) need(buildLesson(l
 for (const c of conversations) for (const l of c.lines) for (const k of [clipKey(plain(l.zh)), manKey(plain(l.zh))]) if (said.has(k)) said.get(k).at ??= turn++
 // In the order lessons use them, so a new learner's first lessons need only the first pack
 list.sort((a, b) => (a.at ?? 1e9) - (b.at ?? 1e9)); list.forEach((c) => delete c.at)
-// With --new, only what has no recording yet
+// With --new, only what has no recording yet, or one that could be better
+const file = new URL('report.json', import.meta.url), report = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).clips : {}
 const done = process.argv.includes('--new') && fs.existsSync('public/audio/index.json') ? JSON.parse(fs.readFileSync('public/audio/index.json', 'utf8')).clips : {}
-process.stdout.write(JSON.stringify(list.filter((c) => !c.keys.some((k) => done[k]))))
+const weak = (c) => { const s = report[c.keys[0]]?.score; return s !== undefined && s < (c.kind === 'char' ? 0.5 : 1) }
+process.stdout.write(JSON.stringify(list.filter((c) => !c.keys.some((k) => done[k]) || weak(c)).map((c) => (c.keys.some((k) => done[k]) ? { ...c, have: report[c.keys[0]].score } : c))))
 if (lost.size) console.error(`Played in lessons but not listed: ${[...lost].join('、')}`)
 const n = (k) => list.filter((x) => x.kind === k).length
 console.error(`${list.length} clips: ${n('char')} characters, ${n('word')} words, ${n('sentence')} sentences. ${clash.length} spellings with a second reading keep the first. Not spoken: ${skipped.join('、')}`)

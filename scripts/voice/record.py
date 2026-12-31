@@ -2,10 +2,12 @@
 
   python scripts/voice/record.py models            download and prepare the models once
   python scripts/voice/record.py run clips.json out --shard 0 --of 20
+  python scripts/voice/record.py check clips.json public/audio    score finished recordings again
 
 Each clip is recorded several times. A take is kept only if a speech recogniser hears the right
-syllables and, for single characters, the pitch has the shape of the right tone. A clip with no
-good take is left out, and the app falls back to the phone's own voice for it.
+syllables and, for single characters, the pitch has the shape of the right tone. Words and sentences
+lose points when a syllable was heard in another tone or its pitch goes the wrong way, and are asked
+for again. A clip with no good take is left out, and the app falls back to the phone's own voice for it.
 
 Voice: female_zh from gnehs/BreezyVoice-ONNX, designed by a model, not copied from a person.
 """
@@ -142,6 +144,71 @@ def tone_score(p, tone):
     if tone == 4: return min(max(p[:3]) - 1.8, max(p[:3]) - z - 4, 3)
     return 1.0  # a light tone has no shape of its own
 
+def register(w, voice):
+    """How far, in semitones, a take sits from the voice's middle. Now and then the model slips into someone else's voice."""
+    t, f = track(w, voice); f = f[~np.isnan(f)]
+    return float(np.median(f)) if len(f) > 12 else 0.0
+
+def track(w, voice):
+    import parselmouth
+    ref, lo, hi = PITCH[voice]
+    if len(w) < .09 * SR: return np.zeros(0), np.zeros(0)
+    q = parselmouth.Sound(np.asarray(w, float), SR).to_pitch_ac(time_step=.005, pitch_floor=lo, pitch_ceiling=hi, voicing_threshold=.35); f = q.selected_array['frequency'].copy()
+    m = np.median(f[f > 0]) if (f > 0).any() else 1; f[(f < m * .5) | (f > m * 2)] = 0
+    return q.xs(), np.where(f > 0, 12 * np.log2(np.maximum(f, 1) / ref), np.nan)
+
+def off_tone(w, zy, text, voice):
+    """The worst miss of a tone inside a word, in semitones. Rough, because syllables are cut by time, so only clear misses count."""
+    i = loud(w); n = len(zy)
+    if not len(i) or n > 4: return 0
+    t, f = track(w, voice); a, b = i[0] / SR, i[-1] / SR; worst = 0
+    for j, z in enumerate(zy):
+        g = f[(t >= a + (b - a) * j / n) & (t < a + (b - a) * (j + 1) / n)]; g = g[~np.isnan(g)]; last = j == n - 1; tone = z[-1]
+        if len(g) < 8 or (text[j:j + 1] in '一不' and zy[j] != 'ㄧ1'): continue
+        p, q, r, d = (float(np.median(x)) for x in np.array_split(g, 4)); hi = max(p, q)
+        if tone == '1': miss = max(-1.2 - (p + q + r + d) / 4, hi - d - 4, d - min(p, q) - 4.5)
+        # At the end of a word Taiwan's second tone often stays low instead of rising.
+        elif tone == '2': miss = 0 if d - min(q, r) > 1.2 else max(hi - d - (3.5 if last else 2.5), -4.5 - d)
+        elif tone == '3': miss = 0 if not last and zy[j + 1][-1] == '3' else min(r, d) - (-.6 if last else .6)
+        elif tone == '4': miss = max((.8 if last else -.6) - (hi - min(r, d)), -1.2 - hi)
+        else: miss = 0
+        worst = max(worst, miss)
+    return worst
+
+DIGIT = '零一二三四五六七八九'
+def spell(n):
+    """65 as 六十五: recognisers like digits."""
+    out, n = '', int(n)
+    if n >= 10000: return ''.join(DIGIT[int(c)] for c in str(n))
+    if n < 10: return DIGIT[n]
+    for u, name in ((1000, '千'), (100, '百'), (10, '十')):
+        q, n = divmod(n, u)
+        if q: out += ('' if u == 10 and q == 1 and not out else DIGIT[q]) + name
+        elif out and n and not out.endswith('零'): out += '零'
+    return out + (DIGIT[n] if n else '')
+# Single letters a recogniser writes for a Mandarin syllable
+LETTER = dict(zip('ABCDEGIKOPTUY', '欸逼西低衣雞愛剋歐批踢優歪'))
+def plain(text):
+    text = re.sub(r'(?i)mark', '馬克', re.sub(r'\d{1,6}', lambda m: spell(m[0]), text))
+    return LETTER.get(text.strip(' .。!?').upper(), text)
+
+def slips(text, c):
+    """Characters the recogniser wrote with a different tone from the one meant."""
+    from pypinyin import pinyin, Style
+    a, b = (re.sub(r'[^\u3400-\u9fff]', '', x) for x in (c['text'], plain(text))); zy = c['zy']; n = 0
+    if not len(a) == len(b) == len(zy): return 0
+    for i, (x, y, z) in enumerate(zip(a, b, zy)):
+        if x == y or z[-1] == '5' or x in '一不掰': continue
+        t = {'5' if r[0] == '˙' else {'ˊ': '2', 'ˇ': '3', 'ˋ': '4'}.get(r[-1], '1') for r in pinyin(y, style=Style.BOPOMOFO, heteronym=True)[0]}
+        ok = {z[-1], '5'} | ({'2'} if z[-1] == '3' and i + 1 < len(zy) and zy[i + 1][-1] == '3' else set())
+        n += not t & ok
+    return n
+
+def phrase_score(w, c, text, voice):
+    """1 when nothing is wrong. 0 when it isn't this voice at all."""
+    if abs(register(w, voice)) > 5.5: return 0
+    return 1 - (.4 if slips(text, c) else 0) - (.3 if off_tone(w, c['zy'], c['text'], voice) > .55 else 0)
+
 def readings_of(text):
     """Every possible toneless reading of each character the recogniser wrote."""
     from pypinyin import pinyin, Style
@@ -155,7 +222,7 @@ def fold(z):
 # Characters whose Taiwanese reading the pinyin library may not list
 EXTRA = {'垃': 'ㄌㄜ', '圾': 'ㄙㄜ', '和': 'ㄏㄢ', '喔': 'ㄛ', '欸': 'ㄟ', '嬤': 'ㄇㄚ', '蚵': 'ㄜ'}
 def heard(text, zy, soft=False):
-    got = readings_of(text); han = re.sub(r'[^\u3400-\u9fff]', '', text); want = [z[:-1] for z in zy]
+    text = plain(text); got = readings_of(text); han = re.sub(r'[^\u3400-\u9fff]', '', text); want = [z[:-1] for z in zy]
     if len(got) != len(want): return False
     f = fold if soft else (lambda x: x)
     return all(any(f(g) == f(w) for g in r | ({EXTRA[c]} if c in EXTRA else set())) for r, w, c in zip(got, want, han))
@@ -188,10 +255,10 @@ def mp3(w, path):
 SPELL = {'ㄝ': '欸', 'ㄟ': '欸', 'ㄥ': '鞥'}
 def prompts(c, turn, other):
     """What to ask the model for. A lead-in keeps short words steady, and spelled readings settle characters with two."""
-    t, z = c['text'], c['zy']
+    t, z = re.sub('[「」]', '', c['text']).replace('：', '，'), c['zy']
     if c['kind'] == 'char':
         ch = [k for k in c['keys'] if re.match('[\u3400-\u9fff]$', k)][:3] or [SPELL.get(t, t)]; ch = ch[turn % len(ch)]; tag = f'{ch}[:{z[0]}]'
-        return ['這個字唸，' + tag + '。', '第一個，' + tag + '。', '我說，' + tag + '！', '請跟我唸，' + tag + '。'][turn % 4], True
+        return ['這個字唸，' + tag + '。', '第一個，' + tag + '。', '我說，' + tag + '！', '請跟我唸，' + tag + '。', '他說，' + tag + '？', '再唸一次，' + tag + '。', '這是，' + tag + '。'][turn % 7], True
     if turn % 3 == 1 or (turn % 3 == 0 and any(x in other for x in t)):  # spell out only what could be misread
         out, i = '', 0
         for x in t:
@@ -208,6 +275,7 @@ def record(mine, name, v, ear, rng, other, a, until):
     """The best good take of each clip: {position: (score, sound, what was heard)}."""
     v.use(name); best, log, todo = {}, [], list(range(len(mine)))
     char = lambda i: mine[i]['kind'] == 'char'
+    beat = lambda i: max(best.get(i, (0,))[0], mine[i].get('have', 0))  # a new take must be better than the one there is
     for turn in range(a.turns):
         ask = [(i, *prompts(mine[i], turn * 3 + k if char(i) else turn, other)) for i in todo for k in range(3 if char(i) else 1)]
         for at in range(0, len(ask), 12):
@@ -216,17 +284,17 @@ def record(mine, name, v, ear, rng, other, a, until):
             for (i, _, lead), w in zip(part, v.say([p[1] for p in part], rng)):
                 c = mine[i]; w = after_pause(w) if lead else trim(w); sec = len(w) / SR; n = 1 if char(i) else len(c['zy'])
                 if not (.16 if n == 1 else .13 * n) < sec < (.95 if n == 1 else .6 + .55 * n): log.append((c['text'], f'{sec:.2f} s')); continue
-                score = 1.0
                 if char(i):
                     p, voiced = contour(w, name); score = tone_score(p, int(c['zy'][0][-1])) + min(0, voiced - .16) * 10
                     if score <= 0: log.append((c['text'] + c['zy'][0], 'tone ' + ' '.join(f'{x:.1f}' for x in p or []))); continue
-                if score <= best.get(i, (0,))[0]: continue
+                    if score <= beat(i): continue
                 if char(i): some = ear.guesses(w); text = next((x for x in some if heard(x, c['zy'], soft=True)), ''); ok = bool(text)
                 else: text = some = ear(w); ok = heard(text, c['zy'])
                 if not ok: log.append((c['text'], some)); continue
-                best[i] = (score, w, text)
-        # One good take is enough for a word or sentence. A single character is asked for again until its tone is clear.
-        todo = [i for i in todo if i not in best or (char(i) and best[i][0] < .8 and turn < 3)]
+                if not char(i): score = phrase_score(w, c, text, name)
+                if score > beat(i): best[i] = (score, w, text)
+        # Asked for again until it is clear, or after a while until it is good enough.
+        todo = [i for i in todo if i not in best or best[i][0] < ((.8 if turn < 5 else .5) if char(i) else (1 if turn < 8 else .6))]
         print(f'{name} turn {turn + 1}: {len(best)} of {len(mine)} good, {len(todo)} to go, {round((time.time() - a.start) / 60, 1)} min', flush=True)
         if not todo or time.time() > until: break
     print('rejected, for example:', log[:30], flush=True)
@@ -240,14 +308,30 @@ def run(a):
     for name in dict.fromkeys(c.get('voice', a.voice) for c in clips):
         mine = [c for c in clips if c.get('voice', a.voice) == name]; best = record(mine, name, v, ear, rng, other, a, a.start + a.minutes * 60)
         for i, c in enumerate(mine):
-            if i not in best: missing.append(c['text'] + ' ' + ' '.join(c['zy'])); continue
+            if i not in best: missing.append(c['text'] + ' ' + ' '.join(c['zy']) + (' (keeps the old take)' if c.get('have') else '')); continue
             score, w, text = best[i]; f = f'{a.shard:02d}-{name[0]}{i:04d}.mp3'; mp3(w, f'{a.out}/{f}')
             index.append({'keys': c['keys'], 'kind': c['kind'], 'text': c['text'], 'file': f, 'score': round(float(score), 2), 'heard': text})
     json.dump({'clips': index, 'missing': missing}, open(f'{a.out}/{a.shard:02d}.json', 'w'), ensure_ascii=False); print('missing:', missing)
 
 
+def check(a):
+    """Scores recordings again from what was heard and their pitch, and drops any that slipped into another voice."""
+    here = os.path.dirname(os.path.abspath(__file__)); index = json.load(open(a.out + '/index.json')); report = json.load(open(here + '/report.json')); packs = [open(f'{a.out}/{p}', 'rb').read() for p in index['packs']]; dropped = []
+    for c in json.load(open(a.clips)):
+        k = c['keys'][0]
+        if k not in index['clips'] or k not in report['clips'] or c['kind'] == 'char': continue
+        p, at, n = index['clips'][k]; w = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', '-', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-'], input=packs[p][at:at + n], capture_output=True).stdout, np.float32)
+        report['clips'][k]['score'] = s = round(phrase_score(w, c, report['clips'][k]['heard'], c.get('voice', a.voice)), 2)
+        if s <= 0:
+            dropped.append(c['text']); report['missing'].append(c['text'] + ' ' + ' '.join(c['zy'])); del report['clips'][k]
+            for x in c['keys']: del index['clips'][x]
+    json.dump(index, open(a.out + '/index.json', 'w'), ensure_ascii=False, separators=(',', ':')); json.dump(report, open(here + '/report.json', 'w'), ensure_ascii=False, indent=0)
+    print('dropped:', dropped); print('to improve:', [v['text'] for v in report['clips'].values() if v['score'] < .5 or (len(v['text']) > 1 and v['score'] < 1)])
+
+
 if __name__ == '__main__':
     p = argparse.ArgumentParser(); s = p.add_subparsers(dest='do', required=True); s.add_parser('models')
+    k = s.add_parser('check'); k.add_argument('clips'); k.add_argument('out'); k.add_argument('--voice', default='female_zh', choices=list(PITCH))
     r = s.add_parser('run'); r.add_argument('clips'); r.add_argument('out'); r.add_argument('--shard', type=int, default=0); r.add_argument('--of', type=int, default=1)
-    r.add_argument('--voice', default='female_zh', choices=list(PITCH)); r.add_argument('--threads', type=int, default=os.cpu_count()); r.add_argument('--turns', type=int, default=7); r.add_argument('--minutes', type=float, default=300); r.add_argument('--most', type=int, default=0)
-    a = p.parse_args(); models() if a.do == 'models' else run(a)
+    r.add_argument('--voice', default='female_zh', choices=list(PITCH)); r.add_argument('--threads', type=int, default=os.cpu_count()); r.add_argument('--turns', type=int, default=14); r.add_argument('--minutes', type=float, default=300); r.add_argument('--most', type=int, default=0)
+    a = p.parse_args(); {'models': lambda _: models(), 'run': run, 'check': check}[a.do](a)
